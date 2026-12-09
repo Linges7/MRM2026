@@ -141,12 +141,12 @@ const qMain = [
   },
   {
     question_text: "A baseball pitcher complains of lateral elbow pain provoked by wrist extension against resistance. What is the diagnosis?",
-    option_a: "Biceps Tendinitis",
-    option_b: "Lateral Epicondylitis (Tennis Elbow)",
-    option_c: "Medial Epicondylitis (Golfer's Elbow)",
-    option_d: "Olecranon Bursitis",
+    option_a: "Ulnar collateral ligament sprain",
+    option_b: "Tennis elbow",
+    option_c: "Golfer's elbow",
+    option_d: "Radial tunnel syndrome",
     correct_option: "B",
-    explanation: "Rationale: Lateral epicondylitis involves tendinopathy of the extensor carpi radialis brevis origin, presenting with pain at the lateral epicondyle exacerbated by resisted wrist extension.\nReference: Magee's Orthopedic Physical Assessment, 7th Edition.",
+    explanation: "Rationale: Tennis elbow (lateral epicondylitis) is a tendinopathy of the common extensor origin, mainly extensor carpi radialis brevis. It causes pain and tenderness at the lateral epicondyle that is reproduced by resisted wrist extension (Cozen test) or resisted middle-finger extension.\n\nThe trap is the sport: throwing athletes such as baseball pitchers more often injure the MEDIAL elbow, but the site of pain and the provoking movement make the diagnosis.\n\nThe other options:\nA. Ulnar collateral ligament sprain causes medial elbow pain during the late cocking phase of throwing, with valgus instability (moving valgus stress test).\nC. Golfer's elbow (medial epicondylitis) causes medial epicondyle pain on resisted wrist flexion and forearm pronation.\nD. Radial tunnel syndrome (posterior interosseous nerve compression at the supinator) causes aching about 4-5 cm distal to the lateral epicondyle, worse with resisted supination, with little tenderness over the epicondyle itself.\n\nReference: Magee's Orthopedic Physical Assessment, 7th Edition.",
     tag: "Past Year Question"
   },
   {
@@ -1107,12 +1107,13 @@ const qMain = [
   },
   {
     question_text: "The diagnosis of a joint motion contracture is established primarily through which diagnostic assessment?",
-    option_a: "Plain radiograph of the joint",
-    option_b: "MRI of the joint and periarticular soft tissues",
-    option_c: "Dynamic musculoskeletal ultrasound of the muscle-tendon unit",
-    option_d: "Clinical physical examination (goniometric measurement of passive ROM)",
-    correct_option: "D",
-    explanation: "Rationale: A contracture is defined clinically as a fixed loss of passive range of motion, so the diagnosis is made and quantified on examination with goniometric measurement of passive ROM (compared with the opposite side or normative values). Imaging has a supporting role only: plain radiographs exclude bony block or ankylosis, and MRI or ultrasound can show soft-tissue causes, but none of them establishes or measures the contracture itself.\nReference: Kisner & Colby's Therapeutic Exercise; Braddom's Physical Medicine and Rehabilitation.",
+    option_a: "Plain radiograph of the joint to look for a bony block",
+    option_b: "Goniometric measurement of active range of motion",
+    option_c: "Goniometric measurement of passive range of motion, compared with the other side or normal values",
+    option_d: "Dynamic ultrasound of the muscle-tendon unit",
+    option_e: "Isokinetic dynamometry of the muscles crossing the joint",
+    correct_option: "C",
+    explanation: "Rationale: A contracture is defined as a fixed loss of PASSIVE range of motion, so it is diagnosed and quantified on examination by goniometric measurement of passive ROM, compared with the opposite side or normal values.\n\nWhy the other options are wrong:\nA. Plain radiographs can exclude a bony block or ankylosis, but they do not establish or measure a soft-tissue contracture.\nB. Active ROM can be reduced by weakness, pain or poor effort; only a loss of passive ROM defines a contracture.\nD. Ultrasound can show muscle or tendon changes that cause a contracture, but it does not establish the diagnosis.\nE. Dynamometry measures muscle strength, not joint range.\n\nReference: Kisner & Colby's Therapeutic Exercise; Braddom's Physical Medicine and Rehabilitation.",
     tag: "Past Year Question"
   },
   {
@@ -1166,13 +1167,15 @@ const qMain = [
     tag: "Past Year Question"
   },
   {
-    question_text: "Clinical manifestations of primary secondary Lymphedema of the upper limb include all of the following EXCEPT:",
+    id: "qu3krtr",
+    question_text: "Clinical manifestations of secondary lymphoedema of the upper limb (for example, after axillary lymph node clearance and radiotherapy for breast cancer) include all of the following EXCEPT:",
     option_a: "Sensation of heaviness and tightness in the limb",
-    option_b: "Non-pitting woody edema in chronic stages",
+    option_b: "Non-pitting, 'woody' oedema in chronic stages",
     option_c: "Severe acute lancinating neuropathic pain",
     option_d: "Restricted joint range of motion",
+    option_e: "Inability to pinch up the skin on the dorsum of the fingers (positive Stemmer sign)",
     correct_option: "C",
-    explanation: "Lymphedema causes painless heaviness, fullness, and swelling. Sharp neuropathic pain is atypical and suggests nerve compression or acute infection.\nReference: Foldi's Textbook of Lymphology.",
+    explanation: "Rationale: Secondary lymphoedema follows damage to the lymphatics (surgery, radiotherapy, tumour, infection or trauma); primary lymphoedema is caused by a developmental abnormality of the lymphatics. Upper-limb lymphoedema after breast cancer treatment is typically painless or only mildly uncomfortable: heaviness, tightness and fullness, pitting oedema early, then non-pitting 'woody' oedema as fibrosis develops, reduced joint range from limb bulk and skin changes, and a positive Stemmer sign.\n\nSevere, sharp neuropathic pain is NOT a feature of lymphoedema. In this setting it should prompt a search for tumour recurrence in the axilla or brachial plexus, radiation-induced brachial plexopathy, or acute infection (cellulitis).\n\nReference: Foldi's Textbook of Lymphology; International Society of Lymphology Consensus Document.",
     tag: "Past Year Question"
   },
   {
@@ -2434,7 +2437,7 @@ const qMain = [
     option_c: "Ondansetron",
     option_d: "Domperidone",
     correct_option: "A",
-    explanation: "Metoclopramide crosses the blood-brain barrier and blocks central dopamine D2 receptors, frequently causing acute dystonia, parkinsonism, and tardive dyskinesia.\nReference: Goodman & Gilman's Pharmacological Basis of Therapeutics.",
+    explanation: "Rationale: Metoclopramide crosses the blood-brain barrier and blocks central dopamine D2 receptors (and is also a 5-HT4 agonist, giving its prokinetic effect). Central D2 blockade in the basal ganglia causes acute dystonia, drug-induced parkinsonism and tardive dyskinesia, especially in older people and with prolonged use.\n\nThe other options:\nB. Hyoscine (scopolamine) is an antimuscarinic. It blocks muscarinic receptors in the vestibular nuclei and vomiting centre, so it is useful for motion sickness. Side effects are anticholinergic (dry mouth, blurred vision, urinary retention, confusion), not parkinsonism.\nC. Ondansetron is a 5-HT3 receptor antagonist acting at the chemoreceptor trigger zone and on vagal afferents in the gut. Side effects include headache, constipation and QT prolongation; it has no dopamine-blocking effect.\nD. Domperidone is also a D2 antagonist, but it acts peripherally: it barely crosses the blood-brain barrier, so extrapyramidal effects are rare (it reaches the chemoreceptor trigger zone, which lies outside the barrier). Its main risks are QT prolongation and raised prolactin. It is the antiemetic of choice in Parkinson's disease.\n\nReference: Goodman & Gilman's Pharmacological Basis of Therapeutics; BNF.",
     tag: "Past Year Question"
   },
   {
@@ -2839,12 +2842,12 @@ const qMain = [
   },
   {
     question_text: "Which oral-motor skill developmental milestone is CORRECT in pediatric feeding?",
-    option_a: "Ability to eat solid steak at 4 months",
-    option_b: "Absence of tongue protrusion reflex at 1 week",
-    option_c: "Complete labial seal around a cup at 2 months",
-    option_d: "Mature rotary chewing and coordinated jaw movement during swallowing",
+    option_a: "The tongue extrusion (tongue-thrust) reflex should disappear by 1 month of age",
+    option_b: "Lip closure on the rim of a cup, drinking without spillage, is achieved by 3 months",
+    option_c: "Vertical 'munching' of soft solids begins at about 2 months",
+    option_d: "Rotary chewing with coordinated jaw and tongue movement develops between 12 and 24 months",
     correct_option: "D",
-    explanation: "Rotary chewing and coordinated jaw/tongue movements mature progressively between 12 and 24 months, enabling safe handling of varied food textures.\nReference: Nelson Textbook of Pediatrics.",
+    explanation: "Rationale: Rotary chewing, with coordinated lateral and rotary jaw movement and lateral tongue transfer of food, develops between about 12 and 24 months and continues to refine into early childhood. It allows a child to manage harder and more varied textures safely.\n\nTypical oral-motor feeding milestones:\n- Birth to 4 months: suckling, rooting and tongue extrusion reflexes\n- 4 to 6 months: tongue extrusion reflex fades (so A is wrong), allowing spoon feeding\n- 6 to 9 months: upper lip clears the spoon; vertical munching of soft solids begins (so C is wrong)\n- 9 to 12 months: lateral tongue movement; drinking from a held cup\n- 12 to 18 months: lip closure on the cup rim with little spillage (so B is wrong)\n- 12 to 24 months: rotary chewing develops (D)\n\nReference: Nelson Textbook of Pediatrics; Arvedson JC, Brodsky L. Pediatric Swallowing and Feeding.",
     tag: "Past Year Question"
   },
   {
@@ -3074,7 +3077,7 @@ const qMain = [
     option_c: "Neurofibromatosis Type 1 is autosomal recessive",
     option_d: "The clinical disease phenotype is expressed only when the individual is homozygous for the mutant allele",
     correct_option: "D",
-    explanation: "Autosomal recessive diseases require two copies of the mutated gene (homozygous state) to express the clinical phenotype. Two heterozygous carrier parents have a 25% chance per pregnancy of having an affected child.\nReference: Emery's Elements of Medical Genetics, 15th Edition.",
+    explanation: "Rationale: In autosomal recessive conditions, the clinical phenotype is expressed only when both copies of the gene are mutated (homozygous or compound heterozygous). Carriers, with one mutant copy, are usually unaffected.\n\nWhy the other options are wrong:\nA. 'Affected mothers pass the disease to all of their sons' describes X-linked recessive inheritance (for example, Duchenne muscular dystrophy or haemophilia), not autosomal recessive.\nB. Two carrier parents have a 25% (1 in 4) chance of an affected child in each pregnancy, a 50% chance of a carrier child and a 25% chance of an unaffected non-carrier.\nC. Neurofibromatosis type 1 is AUTOSOMAL DOMINANT. It is caused by mutations in the NF1 gene on chromosome 17q11.2, which encodes neurofibromin, a tumour suppressor that switches off RAS signalling. An affected parent has a 50% chance of passing it to each child, and about half of all cases arise from a new (de novo) mutation. Penetrance is essentially complete, but expressivity is highly variable, even within one family. Clinical diagnosis rests on features such as 6 or more cafe-au-lait macules, axillary or inguinal freckling, 2 or more neurofibromas or 1 plexiform neurofibroma, Lisch nodules, optic pathway glioma, typical bone lesions (e.g. sphenoid dysplasia, tibial pseudarthrosis) and an affected first-degree relative.\n\nReference: Emery's Elements of Medical Genetics, 15th Edition; Legius E et al. Revised diagnostic criteria for NF1. Genet Med 2021.",
     tag: "Past Year Question"
   },
   {
@@ -4232,13 +4235,13 @@ const qMain = [
     tag: "Past Year Question"
   },
   {
-    "question_text": "The normal process of micturition requires coordinated activity between the detrusor muscle and urethral sphincters. Which neural mechanism is primarily responsible for initiating detrusor muscle contraction during normal voiding?",
-    "option_a": "Activation of parasympathetic fibres from S2 to S4 causing detrusor contraction",
-    "option_b": "Activation of sympathetic fibres from T11 to L2 causing detrusor contraction",
-    "option_c": "Activation of somatic fibres from the pudendal nerve, causing external sphincter contraction",
-    "option_d": "Inhibition of parasympathetic outflow from the sacral spinal cord",
-    "correct_option": "A",
-    "explanation": "Voiding is parasympathetic. Preganglionic fibres from the sacral intermediolateral cell column (S2–S4) travel in the pelvic splanchnic nerves (nervi erigentes), synapse in the bladder wall ganglia, and release acetylcholine acting on M3 muscarinic receptors to contract the detrusor. This occurs simultaneously with pontine-coordinated relaxation of the external urethral sphincter (withdrawal of pudendal somatic output) and of the internal sphincter. B. Sympathetic T11–L2 causing detrusor contraction — sympathetic activity is the storage mechanism: β3-adrenergic detrusor relaxation plus α1-mediated bladder neck contraction. The option states the opposite effect. C. Pudendal-mediated external sphincter contraction — that is continence/storage; during voiding, pudendal output is inhibited so the sphincter relaxes. D. Inhibition of parasympathetic outflow — this is what happens during storage, preventing detrusor contraction. Backwards. Memory aid: S2, 3, 4 keeps the urine off the floor — and empties the bladder when it's time.\nReference: Braddom Ch. 21 \"Neurogenic Bladder\"; StatPearls, \"Physiology, Micturition\"; Fowler CJ, Griffiths D, de Groat WC. \"The neural control of micturition,\" Nat Rev Neurosci 2008 (PubMed).",
+    question_text: "The normal process of micturition requires coordinated activity between the detrusor muscle and urethral sphincters. Which neural mechanism is primarily responsible for initiating detrusor muscle contraction during normal voiding?",
+    option_a: "Activation of parasympathetic fibres from S2 to S4 causing detrusor contraction",
+    option_b: "Activation of sympathetic fibres from T11 to L2 causing detrusor contraction",
+    option_c: "Activation of somatic fibres from the pudendal nerve, causing external sphincter contraction",
+    option_d: "Inhibition of parasympathetic outflow from the sacral spinal cord",
+    correct_option: "A",
+    explanation: "Rationale: Voiding is parasympathetic. Preganglionic fibres from the sacral spinal cord (S2-S4) travel in the pelvic splanchnic nerves (nervi erigentes), synapse in ganglia in the bladder wall, and release acetylcholine onto M3 muscarinic receptors, which contracts the detrusor. At the same time, the pontine micturition centre coordinates relaxation of the internal sphincter and of the external sphincter (by withdrawing pudendal output).\n\nWhy the other options are wrong:\nB. Sympathetic fibres (T11-L2) are the STORAGE system: beta-3 receptors relax the detrusor and alpha-1 receptors contract the bladder neck. They do not contract the detrusor.\nC. Pudendal (somatic) contraction of the external sphincter maintains continence during storage. During voiding, pudendal output is inhibited so the sphincter relaxes.\nD. Inhibition of sacral parasympathetic outflow is what happens during storage, preventing detrusor contraction. It is the opposite of voiding.\n\nMemory aid: 'S2, 3, 4 keeps the urine off the floor', and empties the bladder when it is time.\n\nReference: Braddom's Physical Medicine and Rehabilitation, Neurogenic Bladder chapter; StatPearls, Physiology, Micturition; Fowler CJ, Griffiths D, de Groat WC. The neural control of micturition. Nat Rev Neurosci 2008.",
     tag: "Past Year Question"
   },
   {
