@@ -423,6 +423,35 @@
       .btn { height: 48px; padding: 0 20px; }
       .actionbar .btn-ghost .lbl { display: none; }
     }
+
+    /* ---------- Account ---------- */
+    .acct-card { padding: 34px; max-width: 520px; margin: 0 auto; }
+    .acct-form { display: grid; gap: 16px; }
+    .acct-field { display: grid; gap: 8px; }
+    .acct-field span { font-family: var(--font-display); font-size: 13px; font-weight: 500; color: var(--ink-2); }
+    .acct-note { margin: 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+    .acct-msg { margin: 0; padding: 12px 14px; border-radius: var(--r-sm); font-size: 15px; line-height: 1.45; background: var(--accent-soft); color: var(--ink); }
+    .acct-msg.bad { background: var(--bad-soft); color: var(--bad); }
+    .acct-msg.ok { background: var(--ok-soft); color: var(--ok); }
+    .acct-switch { margin: 18px 0 0; text-align: center; color: var(--ink-2); font-size: 15px; }
+    .acct-switch + .acct-switch { margin-top: 8px; }
+    .acct-link { background: none; border: 0; padding: 4px 2px; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+    .acct-who { display: flex; align-items: center; gap: 14px; }
+    .acct-who div { display: grid; }
+    .acct-who strong { font-family: var(--font-display); font-size: 18px; font-weight: 600; }
+    .acct-who span:not(.acct-avatar) { color: var(--ink-2); font-size: 15px; overflow-wrap: anywhere; }
+    .acct-avatar { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font-family: var(--font-display); font-weight: 600; font-size: 20px; }
+    .acct-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 24px 0 14px; }
+    .acct-stat { padding: 14px; border-radius: var(--r-sm); border: 1px solid var(--line); background: rgba(255,255,255,.55); }
+    .acct-stat b { display: block; font-family: var(--font-display); font-size: 24px; font-weight: 600; }
+    .acct-stat span { font-size: 13px; color: var(--ink-2); line-height: 1.35; display: block; }
+    .acct-sync { min-height: 1.4em; margin: 0 0 12px; font-size: 14.5px; color: var(--ink-2); }
+    .acct-sync.ok { color: var(--ok); } .acct-sync.bad { color: var(--bad); }
+    .acct-more { margin: 8px 0 18px; }
+    .acct-more summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 8px 0; }
+    .acct-more .acct-form { margin-top: 12px; }
+    .acct-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    @media (max-width: 640px) { .acct-card { padding: 24px 20px; } .acct-stats { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body data-route="">
@@ -467,6 +496,7 @@
       </a>
       <nav class="navlinks" aria-label="Secondary">
         <a href="#/about" data-nav="about">About</a>
+        <a href="#/account" data-nav="account" data-account-label>Log in</a>
       </nav>
       <button class="menu-btn" id="menu-btn" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
     </div>
@@ -775,6 +805,16 @@
       </article>
     </section>
 
+    <!-- ACCOUNT -->
+    <section id="screen-account" class="screen wrap" hidden>
+      <div class="page-head">
+        <a class="link-btn" href="#/"><svg><use href="#i-back"/></svg>Home</a>
+        <h1 class="display" id="account-title">Log in</h1>
+        <p id="account-sub"></p>
+      </div>
+      <div class="glass acct-card" id="account-body"></div>
+    </section>
+
     <!-- DEFINITIONS -->
     <section id="screen-definitions" class="screen wrap" hidden>
       <div class="page-head">
@@ -816,6 +856,7 @@
       <nav class="menu-links">
         <a href="#/" data-nav="">Home</a>
         <a href="#/about" data-nav="about">About</a>
+        <a href="#/account" data-nav="account" data-account-label>Log in</a>
       </nav>
       <div class="menu-foot">© L&amp;L 2026</div>
     </aside>
@@ -827,6 +868,7 @@
   <script src="questions.js?v=20261208a"></script>
   <script src="cpg_questions.js?v=20261102d"></script>
   <script src="definitions.js?v=20261101a"></script>
+  <script src="account.js?v=20261209a"></script>
 
   <script>
     const $ = s => document.querySelector(s);
@@ -894,9 +936,11 @@
     const getAnsweredIDs = () => JSON.parse(localStorage.getItem('answered_mcq_ids') || '[]');
     function saveAnsweredID(id) {
       const h = getAnsweredIDs();
-      if (!h.includes(id)) { h.push(id); localStorage.setItem('answered_mcq_ids', JSON.stringify(h)); }
+      if (!h.includes(id)) { h.push(id); localStorage.setItem('answered_mcq_ids', JSON.stringify(h)); progressChanged(); }
     }
     const getFlags = () => JSON.parse(localStorage.getItem('question_flags') || '[]');
+    // Tell the account module that progress changed, so it is saved to the user's account (if logged in).
+    const progressChanged = kind => { if (window.Account) Account.changed(kind); };
     const optionsOf = q => LETTERS.map(k => ({ k, t: q[`option_${k.toLowerCase()}`] })).filter(o => o.t !== undefined && o.t !== null && o.t !== '');
 
     // ---------- Router ----------
@@ -907,7 +951,7 @@
       let r = location.hash.replace(/^#\/?/, '');
       if (r === 'quiz' && !session) return go('qbank');
       if (r === 'results' && !(session && session.finished)) return go(session ? bankOf(session).route : 'qbank');
-      if (!['', 'qbank', 'cpg', 'quiz', 'results', 'reports', 'about', 'definitions'].includes(r) && !BLANK_TITLES[r]) r = '';
+      if (!['', 'qbank', 'cpg', 'quiz', 'results', 'reports', 'about', 'definitions', 'account'].includes(r) && !BLANK_TITLES[r]) r = '';
 
       closeDrawer();
       closeMenu();
@@ -929,10 +973,12 @@
       if (r === 'results') renderResults();
       if (r === 'reports') renderReports();
       if (r === 'definitions') renderDefinitions();
+      if (r === 'account' && window.Account) Account.render();
       if (BLANK_TITLES[r]) { $('#blank-title').textContent = BLANK_TITLES[r]; document.title = `${BLANK_TITLES[r]} · MRM 2026`; }
       else if (r === 'about') document.title = 'About · MRM 2026';
       else if (r === 'cpg') document.title = 'CPG-MCQs · MRM 2026';
       else if (r === 'definitions') document.title = 'Definitions · MRM 2026';
+      else if (r === 'account') document.title = 'Account · MRM 2026';
       else document.title = 'MRM 2026 · Rehab Medicine Review';
       window.scrollTo(0, 0);
     }
@@ -1007,6 +1053,7 @@
       if (!confirm(`Reset your answered-questions history for ${bank.title}?`)) return;
       const ids = new Set(bank.qs.map(q => q.id));
       localStorage.setItem('answered_mcq_ids', JSON.stringify(getAnsweredIDs().filter(id => !ids.has(id))));
+      progressChanged('answered');
       renderSetup();
     };
     $('#resume-btn').onclick = () => go('quiz');
@@ -1021,7 +1068,8 @@
       if (!session) return;
       try {
         const { qs, ...rest } = session;
-        localStorage.setItem(SESSION_KEY, JSON.stringify({ ...rest, ids: qs.map(q => q.id) }));
+        localStorage.setItem(SESSION_KEY, JSON.stringify({ ...rest, ids: qs.map(q => q.id), savedAt: Date.now() }));
+        progressChanged();
       } catch (e) { /* storage full or blocked — session just won't survive a refresh */ }
     }
     function loadSession() {
@@ -1030,7 +1078,7 @@
         if (!s || !Array.isArray(s.ids)) return null;
         const qs = s.ids.map(id => questionById.get(id));
         if (qs.some(q => !q)) { localStorage.removeItem(SESSION_KEY); return null; } // questions changed since
-        const { ids, ...rest } = s;
+        const { ids, savedAt, ...rest } = s;
         return { ...rest, qs, i: Math.min(Math.max(0, rest.i || 0), qs.length - 1) };
       } catch (e) { return null; }
     }
@@ -1271,9 +1319,10 @@
       if (!reviewText) { $('#flag-review-text').focus(); return; }
       // provided_answer = the answer key (this is what the team's Google Form receives);
       // user_answer = what this user picked, kept on the device for "My reports".
-      const flag = { user_name: userName, question_text: q.question_text, provided_answer: q.correct_option, user_answer: session.ans[session.i], user_review: reviewText, ts: new Date().toISOString() };
+      const flag = { user_name: (window.Account && Account.name()) || userName, question_text: q.question_text, provided_answer: q.correct_option, user_answer: session.ans[session.i], user_review: reviewText, ts: new Date().toISOString() };
       const flags = getFlags(); flags.push(flag);
       localStorage.setItem('question_flags', JSON.stringify(flags));
+      progressChanged();
 
       const formData = new FormData();
       formData.append(FEEDBACK_FORM_ENTRIES.user_name, flag.user_name);
@@ -1309,7 +1358,7 @@
       a.href = url; a.download = 'flagged_questions.json'; a.click(); URL.revokeObjectURL(url);
     };
     $('#clear-flags-btn').onclick = () => {
-      if (confirm('Clear all reports stored on this device?')) { localStorage.removeItem('question_flags'); renderReports(); }
+      if (confirm('Clear all your reports?')) { localStorage.removeItem('question_flags'); progressChanged('flags'); renderReports(); }
     };
 
     // ---------- Definitions ----------
@@ -1393,6 +1442,15 @@
     window.addEventListener('scroll', () => {
       if (!navTicking) { navTicking = true; requestAnimationFrame(updateNavFade); }
     }, { passive: true });
+
+    // ---------- Accounts ----------
+    // Called when progress arrives from the user's account, or when they log in or out.
+    window.onAccountDataChanged = () => {
+      if (document.body.dataset.route === 'quiz') return; // never disturb a question being answered
+      session = loadSession();
+      render();
+    };
+    if (window.Account) Account.init();
 
     render();
   </script>
