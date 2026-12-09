@@ -424,6 +424,22 @@
       .actionbar .btn-ghost .lbl { display: none; }
     }
 
+    /* ---------- Account nudge (Question Bank) ---------- */
+    .acct-nudge { display: flex; align-items: center; gap: 18px; padding: 20px 24px; margin: -8px 0 22px; border-left: 4px solid var(--accent); }
+    .acct-nudge .an-icon { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
+    .acct-nudge .an-icon svg { width: 22px; height: 22px; }
+    .acct-nudge .an-text { flex: 1 1 auto; }
+    .acct-nudge h2 { margin: 0 0 4px; font-family: var(--font-display); font-size: 17px; font-weight: 600; }
+    .acct-nudge p { margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.5; }
+    .acct-nudge .an-actions { flex: none; display: flex; gap: 8px; }
+    .acct-nudge .btn { height: 44px; padding: 0 18px; }
+    @media (max-width: 760px) {
+      .acct-nudge { flex-wrap: wrap; padding: 18px; }
+      .acct-nudge .an-icon { display: none; }
+      .acct-nudge .an-actions { width: 100%; }
+      .acct-nudge .an-actions .btn { flex: 1; }
+    }
+
     /* ---------- Account ---------- */
     .acct-card { padding: 34px; max-width: 520px; margin: 0 auto; }
     .acct-form { display: grid; gap: 16px; }
@@ -583,6 +599,18 @@
         <a class="link-btn" href="#/"><svg><use href="#i-back"/></svg>Home</a>
         <h1 class="display" id="setup-title">Question Bank</h1>
         <p id="setup-sub">Build a session. Answers are revealed after each question.</p>
+      </div>
+
+      <div class="glass acct-nudge" id="acct-nudge" hidden>
+        <span class="an-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span>
+        <div class="an-text">
+          <h2>We advise creating a free account to save your progress</h2>
+          <p>Without an account, your answered questions and quiz in progress are kept only in this browser, and are lost if you clear it or switch devices.</p>
+        </div>
+        <div class="an-actions">
+          <button class="btn btn-primary" type="button" id="nudge-signup">Create account</button>
+          <button class="btn btn-ghost" type="button" id="nudge-login">Log in</button>
+        </div>
       </div>
 
       <div class="setup">
@@ -868,7 +896,7 @@
   <script src="questions.js?v=20261208a"></script>
   <script src="cpg_questions.js?v=20261102d"></script>
   <script src="definitions.js?v=20261101a"></script>
-  <script src="account.js?v=20261209a"></script>
+  <script src="account.js?v=20261209b"></script>
 
   <script>
     const $ = s => document.querySelector(s);
@@ -998,6 +1026,7 @@
 
     function renderSetup() {
       const bank = BANKS[setup.bank];
+      $('#acct-nudge').hidden = !window.Account || Account.isLoggedIn();
       $('#setup-title').textContent = bank.title;
       $('#setup-sub').textContent = bank.qs.length ? bank.sub : 'No questions have been added to this section yet.';
       const src = $('#sources'); src.innerHTML = '';
@@ -1057,6 +1086,8 @@
       renderSetup();
     };
     $('#resume-btn').onclick = () => go('quiz');
+    $('#nudge-signup').onclick = () => { if (window.Account) Account.setMode('signup'); go('account'); };
+    $('#nudge-login').onclick = () => { if (window.Account) Account.setMode('signin'); go('account'); };
 
     // ---------- Session ----------
     let session = null;

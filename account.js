@@ -317,6 +317,7 @@
   window.Account = {
     name: displayName,
     isLoggedIn: () => !!uid(),
+    setMode(m) { if (!uid()) { mode = m; msg = { text: '', kind: '' }; } },
     changed,
     render() { bindAccountScreen(); renderAccount(); },
     init() {
