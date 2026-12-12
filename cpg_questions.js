@@ -1421,14 +1421,17 @@ const cpgBank = [
     "tag": "CPG Asthma 2024"
   },
   {
-    "question_text": "A 58-year-old man has just been diagnosed with type 2 diabetes mellitus. He has no foot symptoms and has never had his feet examined. Which is the most appropriate plan for foot screening?",
-    "option_a": "Screen for peripheral neuropathy and PAD now, then repeat at least annually",
-    "option_b": "Screen only when he reports numbness or pain in the feet",
-    "option_c": "Screen for neuropathy now, and for PAD only after five years of diabetes",
-    "option_d": "Screen now, then every three years if the first examination is normal",
-    "correct_option": "A",
-    "explanation": "Rationale: Recommendation 1 states that screening for diabetic peripheral neuropathy and PAD is done in all patients at diagnosis and repeated at least annually. About half of patients with peripheral neuropathy are asymptomatic, so waiting for symptoms (B) misses many at-risk feet. C delays PAD screening and D lengthens the interval; neither is in the CPG.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.1; Recommendation 1.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-q1bs8wpt",
+    "question_text": "A 58-year-old man has just been diagnosed with type 2 diabetes mellitus. He has no foot symptoms and has never had his feet examined. Which statements about foot screening are consistent with the CPG?\n\nI. Screening for diabetic peripheral neuropathy and PAD is done at diagnosis.\nII. Screening is repeated at least annually.\nIII. About half of patients with peripheral neuropathy are asymptomatic.\nIV. Screening should wait until he reports numbness or pain.\nV. PAD screening can be deferred until five years after diagnosis.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "I, II and III only",
+    "option_c": "II, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ · II ✔ (Recommendation 1) · III ✔ · IV ✘ Waiting for symptoms misses many at-risk feet · V ✘.\nRationale: Recommendation 1 states that screening for diabetic peripheral neuropathy and PAD is done in all patients at diagnosis and repeated at least annually. About half of patients with peripheral neuropathy are asymptomatic, so waiting for symptoms (B) misses many at-risk feet. C delays PAD screening and D lengthens the interval; neither is in the CPG.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.1; Recommendation 1.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A practice nurse screens a 61-year-old woman with diabetes for peripheral neuropathy using a 10-g monofilament. She is considering whether the monofilament is enough on its own. Which is the most appropriate approach according to the CPG?",
@@ -1451,12 +1454,13 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-quitkaa",
     "question_text": "A house officer examines the feet of a 67-year-old man with diabetes and records only the dorsalis pedis pulses. According to the CPG, which pulses must be palpated as part of the vascular assessment?",
-    "option_a": "Dorsalis pedis and posterior tibial only",
-    "option_b": "Popliteal and dorsalis pedis only",
-    "option_c": "Femoral and posterior tibial only",
-    "option_d": "Femoral, popliteal, posterior tibial and dorsalis pedis",
-    "correct_option": "D",
+    "option_a": "Dorsalis pedis and posterior tibial pulses only, as these are the accessible pedal pulses",
+    "option_b": "Femoral, popliteal, posterior tibial and dorsalis pedis pulses together",
+    "option_c": "Popliteal and dorsalis pedis pulses only, as these cover the main arterial segments",
+    "option_d": "Femoral and posterior tibial pulses only, as these are the proximal and distal landmarks",
+    "correct_option": "B",
     "explanation": "Rationale: The CPG states that vascular assessment includes mandatory palpation of the femoral, popliteal, posterior tibial and dorsalis pedis pulses. A, B and C each omit one or two of these four.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Vascular.",
     "tag": "CPG Diabetic Foot 2018"
   },
@@ -1471,14 +1475,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 70-year-old man with long-standing diabetes and chronic kidney disease has a cold right foot and absent pedal pulses. His ankle brachial index is 1.4. Which statement is most accurate?",
-    "option_a": "An ABI of 1.4 confirms normal arterial perfusion",
-    "option_b": "Arterial calcification may falsely raise the ABI, so PAD is not excluded",
-    "option_c": "ABI is more sensitive than continuous wave Doppler for detecting PAD",
-    "option_d": "An ABI above 1.3 defines critical limb ischaemia",
-    "correct_option": "B",
-    "explanation": "Rationale: The CPG warns that ABI may be misleading because arterial calcification gives a higher pressure ratio; the normal range is 0.9 to 1.3. His absent pulses and cold foot mean PAD is still likely. Against colour flow duplex, continuous wave Doppler had higher sensitivity (74.19%) than ABI (45.16%), so C is wrong. Critical limb ischaemia is a clinical definition (rest pain with ulcer or tissue loss), not an ABI cut-off.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Vascular.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-q2ymq1f",
+    "question_text": "A 70-year-old man with long-standing diabetes and chronic kidney disease has a cold right foot and absent pedal pulses. His ankle brachial index is 1.4. Which statements are correct?\n\nI. Arterial calcification may falsely raise the ABI.\nII. The normal ABI range is 0.9 to 1.3.\nIII. With absent pulses and a cold foot, PAD remains likely despite an ABI of 1.4.\nIV. ABI is more sensitive than continuous wave Doppler for detecting PAD.\nV. An ABI above 1.3 defines critical limb ischaemia.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "II, IV and V only",
+    "option_c": "I, II and III only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "C",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Continuous wave Doppler had higher sensitivity (74.19%) than ABI (45.16%) · V ✘ CLI is a clinical definition.\nRationale: The CPG warns that ABI may be misleading because arterial calcification gives a higher pressure ratio; the normal range is 0.9 to 1.3. His absent pulses and cold foot mean PAD is still likely. Against colour flow duplex, continuous wave Doppler had higher sensitivity (74.19%) than ABI (45.16%), so C is wrong. Critical limb ischaemia is a clinical definition (rest pain with ulcer or tissue loss), not an ABI cut-off.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Vascular.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A nurse applies an indicator pad to both soles of a 55-year-old man at the level of the first and second metatarsal heads. The colour takes 14 minutes to change from blue to uniform pink. What does this result indicate?",
@@ -1501,31 +1508,36 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q1yn78v0",
     "question_text": "A foot clinic reviews predictors of ulceration in patients with diabetes. All of the following are associated with foot ulceration. Which has the strongest association (highest odds ratio)?",
-    "option_a": "Longer duration of diabetes",
-    "option_b": "Previous ulceration or lower extremity amputation",
-    "option_c": "At least one absent pedal pulse",
-    "option_d": "Inability to feel a 10-g monofilament",
-    "correct_option": "B",
+    "option_a": "Inability to feel a 10-g monofilament during neuropathy screening",
+    "option_b": "At least one absent pedal pulse on vascular examination",
+    "option_c": "A previous foot ulcer or a lower extremity amputation",
+    "option_d": "Longer duration of diabetes since the original diagnosis",
+    "correct_option": "C",
     "explanation": "Rationale: The reported odds ratios are 6.59 for previous ulceration or amputation, 3.18 for inability to feel the 10-g monofilament, 1.97 for at least one absent pedal pulse, and 1.02 for longer duration of diabetes. All four are genuine predictors, but a previous ulcer or amputation is strongest.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(a).",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 55-year-old man has an infected deep plantar ulcer. A sterile blunt metal probe touches a hard, gritty substance at the base of the wound. Which statement about the probe-to-bone test is most accurate?",
-    "option_a": "A positive test is a useful clinical indicator of osteomyelitis",
-    "option_b": "A negative test excludes osteomyelitis",
-    "option_c": "The test is only valid if the ESR is raised",
-    "option_d": "A positive test indicates acute Charcot neuroarthropathy",
-    "correct_option": "A",
-    "explanation": "Rationale: A positive probe-to-bone test (palpating hard, gritty bone or joint) is a useful modality for assessing osteomyelitis, with sensitivity 87% and specificity 83% against MRI, histopathology or culture. B is wrong because the CPG notes osteomyelitis may be present despite normal inflammatory markers, plain radiographs or probe-to-bone testing. C and D have no basis in the CPG.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Musculoskeletal; Section 2.3(b).",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-q8o0s0m",
+    "question_text": "A 55-year-old man has an infected deep plantar ulcer. A sterile blunt metal probe touches a hard, gritty substance at the base of the wound. Which statements about the probe-to-bone test are correct?\n\nI. A positive test is a useful clinical indicator of osteomyelitis.\nII. A negative test does not exclude osteomyelitis.\nIII. The test is valid only if the ESR is raised.\nIV. A positive test indicates acute Charcot neuroarthropathy.\nV. Osteomyelitis may be present despite normal inflammatory markers.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and IV only",
+    "option_b": "II, III and V only",
+    "option_c": "I, IV and V only",
+    "option_d": "I, II and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "D",
+    "explanation": "Statement check: I ✔ (sensitivity 87%, specificity 83%) · II ✔ · III ✘ · IV ✘ · V ✔.\nRationale: A positive probe-to-bone test (palpating hard, gritty bone or joint) is a useful modality for assessing osteomyelitis, with sensitivity 87% and specificity 83% against MRI, histopathology or culture. B is wrong because the CPG notes osteomyelitis may be present despite normal inflammatory markers, plain radiographs or probe-to-bone testing. C and D have no basis in the CPG.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Musculoskeletal; Section 2.3(b).",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
+    "id": "cpg-ql6k9b5",
     "question_text": "A 60-year-old man has had an infected forefoot ulcer for five days. The plain radiograph is normal and the clinician is considering osteomyelitis. Which statement is most accurate?",
-    "option_a": "A normal radiograph excludes osteomyelitis",
-    "option_b": "Radiographic features of osteomyelitis appear within 48 hours",
-    "option_c": "Osteomyelitis cannot coexist with normal inflammatory markers",
-    "option_d": "Radiographic features may not appear until 10 to 21 days after the initial infection",
+    "option_a": "A normal radiograph at day five excludes osteomyelitis in a diabetic forefoot ulcer",
+    "option_b": "Radiographic changes of osteomyelitis appear within 48 hours of infection starting",
+    "option_c": "Osteomyelitis cannot coexist with normal inflammatory markers in diabetic patients",
+    "option_d": "Radiographic features may not appear until 10 to 21 days after infection onset",
     "correct_option": "D",
     "explanation": "Rationale: Features of osteomyelitis may not be visible on plain radiographs until 10 to 21 days after the initial infection, so a normal film at day 5 does not exclude it. The CPG also notes osteomyelitis may be present despite normal inflammatory markers, radiographs or probe-to-bone testing, which rules out A and C.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.3(b), Conventional radiography.",
     "tag": "CPG Diabetic Foot 2018"
@@ -1541,14 +1553,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 59-year-old man has a long-standing discharging sinus over the midfoot. A radiologist asks what role CT would play. For which purpose is CT most useful in diabetic foot osteomyelitis?",
-    "option_a": "Demonstrating sequestrum, cloaca and involucrum in chronic osteomyelitis",
-    "option_b": "Detecting bone marrow oedema at an early stage of infection",
-    "option_c": "Serving as the primary imaging modality for infection",
-    "option_d": "Differentiating Charcot neuroarthropathy from osteomyelitis",
-    "correct_option": "A",
-    "explanation": "Rationale: CT is useful in chronic osteomyelitis because sequestrum, cloaca and involucrum can be seen. It cannot detect early bone marrow oedema (B), MRI is the primary modality for infection (C), and CT has no additional value over conventional radiography in diagnosing Charcot neuroarthropathy (D).\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.3(b), Computed tomography; Section 7.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-qi3fxsl",
+    "question_text": "A 59-year-old man has a long-standing discharging sinus over the midfoot. A radiologist asks what role CT would play. Which statements about CT in diabetic foot osteomyelitis are correct?\n\nI. CT can demonstrate sequestrum, cloaca and involucrum in chronic osteomyelitis.\nII. MRI, not CT, is the primary imaging modality for infection.\nIII. CT can detect bone marrow oedema at an early stage.\nIV. CT adds value over conventional radiography in diagnosing Charcot neuroarthropathy.\nV. CT is the primary imaging modality for diabetic foot infection.\n\nWhich of the following statements are correct?",
+    "option_a": "I and III only",
+    "option_b": "II and IV only",
+    "option_c": "III and V only",
+    "option_d": "IV and V only",
+    "option_e": "I and II only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✘ · V ✘.\nRationale: CT is useful in chronic osteomyelitis because sequestrum, cloaca and involucrum can be seen. It cannot detect early bone marrow oedema (B), MRI is the primary modality for infection (C), and CT has no additional value over conventional radiography in diagnosing Charcot neuroarthropathy (D).\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.3(b), Computed tomography; Section 7.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A 68-year-old man with diabetes has rest pain in his left foot and a non-healing ulcer on the heel. Foot pulses are absent. The ulcer is attributed to arterial occlusive disease. Which is the most appropriate classification and action?",
@@ -1561,12 +1576,13 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-qdfhvv0",
     "question_text": "A 66-year-old man has shiny, thin skin over the dorsum of both feet, atrophic nails, absent pedal hair, cool skin and prolonged capillary refill. Which is the most likely underlying cause?",
-    "option_a": "Autonomic neuropathy",
-    "option_b": "Peripheral arterial disease",
-    "option_c": "Charcot neuroarthropathy",
-    "option_d": "Osteomyelitis",
-    "correct_option": "B",
+    "option_a": "Peripheral arterial disease causing skin and nail atrophy, hair loss and cooling",
+    "option_b": "Autonomic neuropathy causing dry, thin skin with loss of sweating",
+    "option_c": "Charcot neuroarthropathy causing a warm, swollen and deformed foot",
+    "option_d": "Chronic osteomyelitis with a draining sinus and underlying bone destruction",
+    "correct_option": "A",
     "explanation": "Rationale: Skin atrophy, nail atrophy, diminished pedal hair, prolonged capillary refill and reduced skin temperature are skin changes due to vascular insufficiency. Autonomic neuropathy causes dry skin and loss of sweating but not hair and nail atrophy with cooling, Charcot foot is warm and swollen, and osteomyelitis does not produce this picture.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Skin.",
     "tag": "CPG Diabetic Foot 2018"
   },
@@ -1621,14 +1637,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 56-year-old man with type 2 diabetes and profound neuropathy presents with a unilateral hot, red, swollen foot. He is afebrile and a general practitioner has diagnosed cellulitis. How should this presentation be categorised and managed?",
-    "option_a": "High risk foot; referral within two weeks to foot protection services",
-    "option_b": "Active diabetic foot problem; urgent referral to be seen within 24 hours in secondary or tertiary care",
-    "option_c": "Moderate risk foot; referral within three months",
-    "option_d": "Mild infection; oral antibiotics in primary care for 1 to 2 weeks",
-    "correct_option": "B",
-    "explanation": "Rationale: An unexplained hot, red, swollen foot, with or without pain, or suspected acute Charcot neuroarthropathy, is an active diabetic foot problem. These patients should be referred urgently and seen within 24 hours by the multidisciplinary foot care team, which in hospital is led by an orthopaedic surgeon and/or physician and includes rehabilitation physicians. Charcot is easily mistaken for cellulitis, so D is the trap.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.4, Table 1; Section 3; Algorithm A.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-qchscc9",
+    "question_text": "A 56-year-old man with type 2 diabetes and profound neuropathy presents with a unilateral hot, red, swollen foot. He is afebrile and a general practitioner has diagnosed cellulitis. Which statements about his categorisation and management are correct?\n\nI. An unexplained hot, red, swollen foot is an active diabetic foot problem.\nII. He should be referred urgently and seen within 24 hours.\nIII. Referral within two weeks to foot protection services is sufficient.\nIV. Charcot neuroarthropathy is easily mistaken for cellulitis.\nV. He can be treated as a mild infection with oral antibiotics for 1 to 2 weeks.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and IV only",
+    "option_b": "I, III and V only",
+    "option_c": "II, III and V only",
+    "option_d": "I, IV and V only",
+    "option_e": "II, III and IV only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ That applies to high-risk feet without an active problem · IV ✔ · V ✘ Antibiotics for presumed cellulitis is the trap.\nRationale: An unexplained hot, red, swollen foot, with or without pain, or suspected acute Charcot neuroarthropathy, is an active diabetic foot problem. These patients should be referred urgently and seen within 24 hours by the multidisciplinary foot care team, which in hospital is led by an orthopaedic surgeon and/or physician and includes rehabilitation physicians. Charcot is easily mistaken for cellulitis, so D is the trap.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.4, Table 1; Section 3; Algorithm A.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A 59-year-old man is classed as high risk after a healed ulcer last year. At his current visit there is no immediate concern about his feet. How often should he be monitored?",
@@ -1661,34 +1680,39 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q2i0yw7",
     "question_text": "A hospital is choosing one classification system for all diabetic foot ulcers. The committee notes that Meggitt-Wagner and University of Texas are the simplest to use. Which system does the CPG prefer, and why?",
-    "option_a": "Meggitt-Wagner, because it is the simplest",
-    "option_b": "PEDIS, because it has the highest inter-observer reliability",
-    "option_c": "SINBAD, because it includes the most variables",
-    "option_d": "University of Texas, because including stage makes it a better predictor of outcome",
-    "correct_option": "D",
+    "option_a": "Meggitt-Wagner, because it is the simplest to use at the bedside",
+    "option_b": "University of Texas, because including stage improves outcome prediction",
+    "option_c": "PEDIS, because it has the highest inter-observer reliability of all systems",
+    "option_d": "SINBAD, because it includes the largest number of clinical variables",
+    "correct_option": "B",
     "explanation": "Rationale: Recommendation 2 prefers the University of Texas classification. Both UT and MW are simple and easy to use, but including stage (infection, ischaemia) in UT makes it a better predictor of outcome. PEDIS and SINBAD are alternatives and are not preferred.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.5; Recommendation 2.",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q112z3qv",
     "question_text": "A 63-year-old man has a healed plantar ulcer and is enrolled in an integrated foot care programme to prevent recurrence. How often should education be given as part of this programme?",
-    "option_a": "Annually",
-    "option_b": "One to three monthly",
-    "option_c": "Six monthly",
-    "option_d": "Once at enrolment",
-    "correct_option": "B",
+    "option_a": "Annually, as for all patients with diabetes, with a written leaflet at each visit",
+    "option_b": "Six-monthly, aligned with his routine diabetes clinic review appointments",
+    "option_c": "One to three monthly, alongside life-long observation and professional foot care",
+    "option_d": "Once at enrolment, with written material for later reference at home",
+    "correct_option": "C",
     "explanation": "Rationale: To prevent ulcer recurrence, education as part of an integrated foot care programme, together with life-long observation, professional foot treatment and adequate footwear, should be done one to three monthly. Annual education is the minimum for patients generally (Recommendation 4) and should be more frequent in higher risk patients.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.1; Recommendation 4.",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 59-year-old man with a high-risk foot is offered a skin temperature monitoring device to use at home. Which statement is most accurate?",
-    "option_a": "It has shown no benefit over standard care",
-    "option_b": "It replaces the need for the annual foot examination",
-    "option_c": "It reduced foot ulceration compared with standard therapy and structured foot examination, but more evidence is needed",
-    "option_d": "It is recommended for all low-risk patients",
-    "correct_option": "C",
-    "explanation": "Rationale: Temperature monitoring as a self-assessment tool in high-risk diabetic foot significantly decreased the risk of ulceration compared with standard therapy and structured foot examination, but the CPG notes more evidence is needed. It does not replace professional examination, and it was studied in high-risk patients, not low-risk ones.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.1.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-q1uamaou",
+    "question_text": "A 59-year-old man with a high-risk foot is offered a skin temperature monitoring device to use at home. Which statements are correct?\n\nI. It reduced foot ulceration compared with standard therapy and structured foot examination.\nII. The CPG notes more evidence is needed.\nIII. It replaces the need for the annual foot examination.\nIV. It is recommended for all low-risk patients.\nV. It was studied in high-risk diabetic feet.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and IV only",
+    "option_b": "I, II and V only",
+    "option_c": "II, III and V only",
+    "option_d": "I, IV and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ It does not replace professional examination · IV ✘ · V ✔.\nRationale: Temperature monitoring as a self-assessment tool in high-risk diabetic foot significantly decreased the risk of ulceration compared with standard therapy and structured foot examination, but the CPG notes more evidence is needed. It does not replace professional examination, and it was studied in high-risk patients, not low-risk ones.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.1.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "Two patients are reviewed. Patient 1 is 35 years old, newly diagnosed, with no cardiovascular disease and a low risk of hypoglycaemia. Patient 2 is 76 years old with heart failure and recurrent hypoglycaemia. Which HbA1c targets are most appropriate for patients 1 and 2 respectively?",
@@ -1701,14 +1725,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 55-year-old man with type 2 diabetes asks whether very tight control (HbA1c below 7%) will prevent neuropathy and foot disease. Which statement is most accurate?",
-    "option_a": "Intensive control significantly reduces neuropathy in type 2 diabetes with no added risk",
-    "option_b": "Intensive control significantly reduces neuropathy in both type 1 and type 2 diabetes",
-    "option_c": "Intensive control increases the risk of amputation",
-    "option_d": "Intensive control did not reduce neuropathy in type 2 diabetes at 12 months or more and increased severe hypoglycaemia",
-    "correct_option": "D",
-    "explanation": "Rationale: A Cochrane review found intensive control (HbA1c below 7.0%) reduced the risk of neuropathy in type 1 but not type 2 diabetes, and was associated with more severe hypoglycaemia, weight gain, hospitalisation and death in both. Hence control should be individualised with hypoglycaemia minimised (Recommendation 5). A separate review of intensive control (HbA1c 6 to 7.5%) reduced amputation risk (RR 0.65), so C is wrong.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.2; Recommendation 5.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-qsns252",
+    "question_text": "A 55-year-old man with type 2 diabetes asks whether very tight control (HbA1c below 7%) will prevent neuropathy and foot disease. Which statements reflect the evidence in the CPG?\n\nI. Intensive control (HbA1c below 7.0%) reduced neuropathy in type 1 but not type 2 diabetes.\nII. It was associated with more severe hypoglycaemia, weight gain, hospitalisation and death.\nIII. Control should be individualised, with hypoglycaemia minimised.\nIV. Intensive control increases the risk of amputation.\nV. Intensive control significantly reduces neuropathy in type 2 diabetes with no added risk.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "II, IV and V only",
+    "option_c": "I, II and III only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "C",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ (Recommendation 5) · IV ✘ A separate review of intensive control (HbA1c 6–7.5%) reduced amputation risk (RR 0.65) · V ✘.\nRationale: A Cochrane review found intensive control (HbA1c below 7.0%) reduced the risk of neuropathy in type 1 but not type 2 diabetes, and was associated with more severe hypoglycaemia, weight gain, hospitalisation and death in both. Hence control should be individualised with hypoglycaemia minimised (Recommendation 5). A separate review of intensive control (HbA1c 6 to 7.5%) reduced amputation risk (RR 0.65), so C is wrong.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.2; Recommendation 5.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A 60-year-old man with claw toes and pre-ulcerative callosities on the toe tips is classed as high risk. He asks about footwear. Which is the most appropriate prescription?",
@@ -1721,24 +1748,28 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q1fldt3x",
     "question_text": "A 58-year-old man with neuropathy receives custom-made footwear with in-shoe plantar pressure reduction but wears it only occasionally. Which statement about the evidence is most accurate?",
-    "option_a": "Custom footwear is equally effective regardless of how often it is worn",
-    "option_b": "Standard insoles are better than custom-made insoles for recurrent metatarsal head ulcers",
-    "option_c": "Custom footwear with in-shoe plantar pressure reduction significantly reduces ulcer incidence when worn more than 80% of the day",
-    "option_d": "Ready-made footwear is as effective as intensive prescribed footwear",
-    "correct_option": "C",
+    "option_a": "Custom footwear is equally effective regardless of how many hours a day it is actually worn",
+    "option_b": "Standard insoles give fewer recurrent metatarsal head ulcers than custom-made insoles",
+    "option_c": "Ready-made footwear is as effective as intensive prescribed footwear in neuropathic feet",
+    "option_d": "Custom footwear with plantar pressure reduction cuts ulcers when worn over 80% of the day",
+    "correct_option": "D",
     "explanation": "Rationale: Custom-made footwear with in-shoe plantar pressure reduction worn more than 80% daily reduced foot ulcer incidence compared with custom footwear without pressure reduction (25.7% vs 47.8%). Custom-made insoles gave fewer recurrent metatarsal head ulcers than standard insoles, and intensive prescribed footwear outperformed ready-made footwear. Wearing time matters, so A is wrong.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.3.",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 52-year-old woman with diabetes wears thong slippers around the house and at work. She asks what to wear. Which advice is most appropriate?",
-    "option_a": "Covered shoes with breathable material that fit well, checking inside the shoes before and after wearing",
-    "option_b": "Thong slippers are acceptable indoors if her feet are checked daily",
-    "option_c": "Walk barefoot at home so that she can feel any injury",
-    "option_d": "Choose shoes with a snug, narrow toe box for support",
-    "correct_option": "A",
-    "explanation": "Rationale: Patients and caregivers should be educated on covered shoes with breathable material, and should check each time before and after wearing for foreign objects and signs of abnormal pressure, trauma or ulceration. Thong slippers and shoes with a toe box that is too tight or too loose are not advisable, and patients should never walk barefoot indoors or outdoors.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.3; Appendix 6; Appendix 7.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-q1hy4dwn",
+    "question_text": "A 52-year-old woman with diabetes wears thong slippers around the house and at work. She asks what to wear. Which statements about footwear advice are consistent with the CPG?\n\nI. Covered shoes with breathable material that fit well are advised.\nII. The inside of shoes should be checked before and after wearing for foreign objects and pressure signs.\nIII. She should never walk barefoot, indoors or outdoors.\nIV. Thong slippers are acceptable indoors if her feet are checked daily.\nV. A snug, narrow toe box gives helpful support.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "II, IV and V only",
+    "option_c": "I, II and IV only",
+    "option_d": "I, II and III only",
+    "option_e": "III, IV and V only",
+    "correct_option": "D",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ · V ✘ A toe box that is too tight or too loose is not advisable.\nRationale: Patients and caregivers should be educated on covered shoes with breathable material, and should check each time before and after wearing for foreign objects and signs of abnormal pressure, trauma or ulceration. Thong slippers and shoes with a toe box that is too tight or too loose are not advisable, and patients should never walk barefoot indoors or outdoors.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 4.3; Appendix 6; Appendix 7.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A 54-year-old man has neuropathy, a healed forefoot ulcer, ankle dorsiflexion limited to 15 degrees and good vascularity. Which preventive procedure has been associated with no ulcer recurrence and improved function in patients like him?",
@@ -1761,22 +1792,24 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q5eoy50",
     "question_text": "A 61-year-old man has a painful diabetic foot ulcer. Paracetamol alone no longer controls his pain, which is now moderate. What is the most appropriate next step?",
-    "option_a": "Start a strong opioid such as morphine",
-    "option_b": "Add a weak opioid such as tramadol or dihydrocodeine",
-    "option_c": "Stop analgesia and start antibiotics",
-    "option_d": "Start oxycodone controlled release",
-    "correct_option": "B",
+    "option_a": "Add a weak opioid such as tramadol or dihydrocodeine, following the WHO analgesic ladder",
+    "option_b": "Start a strong opioid such as morphine, since paracetamol has failed to control pain",
+    "option_c": "Start oxycodone controlled release, which is first-line for neuropathic ulcer pain",
+    "option_d": "Stop analgesia and start antibiotics, as the pain must reflect underlying infection",
+    "correct_option": "A",
     "explanation": "Rationale: According to the WHO analgesic ladder, simple analgesics (paracetamol, NSAIDs) are used for mild to moderate pain, weak opioids should be added for moderate pain, and strong opioids are offered for moderate to severe pain. Oxycodone is third-line in neuropathic pain and is used with caution.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.1(a); Recommendation 8.",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q1enke05",
     "question_text": "A 66-year-old man has burning pain in both feet. Other causes of neuropathy have been excluded and glycaemic control has been optimised. He had a myocardial infarction three weeks ago. Which first-line drug is contraindicated?",
-    "option_a": "Amitriptyline",
-    "option_b": "Duloxetine",
-    "option_c": "Pregabalin",
-    "option_d": "Gabapentin",
-    "correct_option": "A",
+    "option_a": "Duloxetine, which must be avoided after a recent myocardial infarction",
+    "option_b": "Amitriptyline, because tricyclics are contraindicated after recent MI",
+    "option_c": "Pregabalin, which is contraindicated in all forms of cardiovascular disease",
+    "option_d": "Gabapentin, which is contraindicated within three months of a myocardial infarction",
+    "correct_option": "B",
     "explanation": "Rationale: First-line agents for painful neuropathy are pregabalin, gabapentin, amitriptyline and duloxetine. Tricyclic antidepressants such as amitriptyline are contraindicated in cardiovascular disease including recent myocardial infarction, heart failure and abnormal cardiac conduction. The others can be used, with pregabalin and gabapentin needing caution in heart failure and renal impairment.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.1(a); Appendix 8.",
     "tag": "CPG Diabetic Foot 2018"
   },
@@ -1791,14 +1824,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 58-year-old woman has a clean, uninfected neuropathic ulcer with no local or systemic signs of infection. A colleague wants to start oral antibiotics to prevent infection. Which is the most appropriate response?",
-    "option_a": "Start amoxicillin/clavulanate to prevent infection",
-    "option_b": "Start topical antibiotics and review in a month",
-    "option_c": "Do not give antibiotics, as they should not be used for prevention of infection",
-    "option_d": "Start broad-spectrum intravenous antibiotics",
-    "correct_option": "C",
-    "explanation": "Rationale: Antibiotics should not be used unless there are local or systemic symptoms of infection, and should not be given for prevention of infections in diabetic foot. Local treatment including debridement is important. Antibiotics should be based on the most recent culture and sensitivity report.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.1(c); Appendix 9.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-qp5zff6",
+    "question_text": "A 58-year-old woman has a clean, uninfected neuropathic ulcer with no local or systemic signs of infection. A colleague wants to start oral antibiotics to prevent infection. Which statements are consistent with the CPG?\n\nI. Antibiotics should not be used unless there are local or systemic symptoms of infection.\nII. Antibiotics should not be given for prevention of infection in the diabetic foot.\nIII. Local treatment, including debridement, is important.\nIV. Topical antibiotics with review in a month are advised for clean ulcers.\nV. Amoxicillin/clavulanate should be started to prevent infection.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "II, IV and V only",
+    "option_c": "I, II and IV only",
+    "option_d": "III, IV and V only",
+    "option_e": "I, II and III only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ · V ✘.\nRationale: Antibiotics should not be used unless there are local or systemic symptoms of infection, and should not be given for prevention of infections in diabetic foot. Local treatment including debridement is important. Antibiotics should be based on the most recent culture and sensitivity report.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.1(c); Appendix 9.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A 52-year-old man has a plantar ulcer with 1.5 cm of surrounding erythema, no systemic signs, and a palpable dorsalis pedis pulse. Which is the most appropriate antibiotic treatment?",
@@ -1811,12 +1847,13 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q1nbcqg8",
     "question_text": "A 47-year-old woman has acute osteomyelitis of the great toe with no open wound. Gram stain shows gram-positive cocci. Which is the most appropriate antibiotic plan?",
-    "option_a": "Intravenous cloxacillin for 2 to 4 weeks, followed by oral therapy to complete at least 6 weeks",
-    "option_b": "Intravenous cloxacillin for 3 to 5 days only",
-    "option_c": "Oral cephalexin for 1 to 2 weeks",
-    "option_d": "Ciprofloxacin alone for 2 weeks",
-    "correct_option": "A",
+    "option_a": "IV cloxacillin for 3 to 5 days only, regardless of whether infected bone remains",
+    "option_b": "Oral cephalexin for 1 to 2 weeks, as for a mild soft tissue infection",
+    "option_c": "IV cloxacillin for 2 to 4 weeks, then oral therapy to complete at least 6 weeks",
+    "option_d": "Ciprofloxacin alone for 2 weeks, to cover gram-negative bacilli in the bone",
+    "correct_option": "C",
     "explanation": "Rationale: For acute osteomyelitis with no open wound, cloxacillin 2 g IV q6h is preferred (Staphylococcus aureus accounts for about 80%), with initial IV therapy for 2 to 4 weeks followed by oral therapy to complete a minimum of six weeks. B is too short: 3 to 5 days may be enough only if all the infected bone has been removed. C is a mild soft tissue regimen, and D (ciprofloxacin) is for gram-negative bacilli and is too short.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Appendix 9, Osteomyelitis.",
     "tag": "CPG Diabetic Foot 2018"
   },
@@ -1831,14 +1868,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 61-year-old man has a clean, exudative plantar wound with poor granulation that has not healed after 8 weeks of standard care. There is no necrotic tissue and his vascularity is good. Which adjuvant therapy is most appropriate?",
-    "option_a": "Maggot debridement therapy",
-    "option_b": "Skin grafting as first-line",
-    "option_c": "Negative pressure wound therapy",
-    "option_d": "Topical antibiotics",
-    "correct_option": "C",
-    "explanation": "Rationale: Negative pressure wound therapy is used for clean exudative wounds with poor granulation, and compared with advanced moist wound therapy it gave better healing, shorter therapy and fewer amputations (RR 0.35). Maggot debridement is for necrotic tissue, and adjuvant therapy is offered when healing is delayed in a foot with good vascularity (Recommendation 10).\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.2(a)(ii); Recommendation 10.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-qc8sh0q",
+    "question_text": "A 61-year-old man has a clean, exudative plantar wound with poor granulation that has not healed after 8 weeks of standard care. There is no necrotic tissue and his vascularity is good. Which statements about adjuvant therapy are correct?\n\nI. Negative pressure wound therapy is used for clean exudative wounds with poor granulation.\nII. Compared with advanced moist wound therapy, it gave better healing, shorter therapy and fewer amputations.\nIII. Maggot debridement is intended for necrotic tissue, not this wound.\nIV. Topical antibiotics are the adjuvant therapy of choice.\nV. Skin grafting is first-line therapy.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and III only",
+    "option_b": "I, IV and V only",
+    "option_c": "II, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ (RR 0.35 for amputation) · III ✔ · IV ✘ · V ✘.\nRationale: Negative pressure wound therapy is used for clean exudative wounds with poor granulation, and compared with advanced moist wound therapy it gave better healing, shorter therapy and fewer amputations (RR 0.35). Maggot debridement is for necrotic tissue, and adjuvant therapy is offered when healing is delayed in a foot with good vascularity (Recommendation 10).\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.2(a)(ii); Recommendation 10.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A 66-year-old man has an ischaemic heel ulcer and PAD. He has severe heart disease and is judged high surgical risk. Which approach is most appropriate?",
@@ -1851,12 +1891,13 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-qiyf386",
     "question_text": "A 57-year-old man presents with a deep infected plantar ulcer. Which is the most appropriate management?",
-    "option_a": "Antibiotics alone",
-    "option_b": "Surgical debridement by a trained healthcare provider, with antibiotics as an adjunct",
-    "option_c": "Autolytic debridement with hydrogel",
-    "option_d": "Topical antibiotics alone",
-    "correct_option": "B",
+    "option_a": "Antibiotics alone, chosen by culture and sensitivity, with review in a week",
+    "option_b": "Autolytic debridement with hydrogel dressings and daily review of the wound",
+    "option_c": "Topical antibiotics alone applied under an occlusive dressing and left in place",
+    "option_d": "Surgical debridement by a trained provider, with antibiotics as an adjunct",
+    "correct_option": "D",
     "explanation": "Rationale: Recommendation 12 advises surgical debridement by trained healthcare providers for ulcers that are deep and infected at presentation or fail non-surgical debridement, and Recommendation 8 states antibiotics should be used as an adjunct to surgical debridement. Antibiotics alone, topical agents alone and autolytic debridement are insufficient for a deep infected ulcer.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.2(b), Debridement; Recommendations 8 and 12.",
     "tag": "CPG Diabetic Foot 2018"
   },
@@ -1871,14 +1912,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A rehabilitation team counsels a patient facing amputation about functional outcomes. Which statement is most accurate?",
-    "option_a": "Transfemoral amputees have better mobility than transtibial amputees",
-    "option_b": "A shorter residual limb gives better ambulation",
-    "option_c": "More distal amputation levels are associated with better long-term function, such as greater independence in activities of daily living",
-    "option_d": "Prosthesis should be prescribed for all amputees regardless of cognition or stump healing",
-    "correct_option": "C",
-    "explanation": "Rationale: Patients with more distal amputations (toe, transmetatarsal) complete activities of daily living more independently than those with transtibial or transfemoral amputations. Transtibial amputees have better mobility and less wheelchair use than transfemoral, and longer residual limb length optimises ambulation. A prosthesis is for patients with good cognition, vision, cardiovascular reserve and a healed stump.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.2(c), Post-amputation rehabilitation.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-qxmot3l",
+    "question_text": "A rehabilitation team counsels a patient facing amputation about functional outcomes. Which statements are correct?\n\nI. More distal amputation levels are associated with greater independence in activities of daily living.\nII. Transtibial amputees have better mobility and less wheelchair use than transfemoral amputees.\nIII. A longer residual limb length optimises ambulation.\nIV. A prosthesis should be prescribed for all amputees regardless of cognition or stump healing.\nV. A shorter residual limb gives better ambulation.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "I, II and III only",
+    "option_c": "II, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ A prosthesis needs good cognition, vision, cardiovascular reserve and a healed stump · V ✘.\nRationale: Patients with more distal amputations (toe, transmetatarsal) complete activities of daily living more independently than those with transtibial or transfemoral amputations. Transtibial amputees have better mobility and less wheelchair use than transfemoral, and longer residual limb length optimises ambulation. A prosthesis is for patients with good cognition, vision, cardiovascular reserve and a healed stump.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 5.2(c), Post-amputation rehabilitation.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A rehabilitation physician reviews four patients after transtibial amputation for diabetic foot. Which patient is most suitable for prescription of a prosthesis?",
@@ -1891,12 +1935,13 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
+    "id": "cpg-q16ghk5z",
     "question_text": "A 56-year-old man with type 2 diabetes and profound neuropathy has a warm, swollen, red right midfoot with a collapsed arch. He is afebrile and his ESR is normal. What is the most likely diagnosis?",
-    "option_a": "Cellulitis",
-    "option_b": "Osteomyelitis",
-    "option_c": "Charcot neuroarthropathy",
-    "option_d": "Acute gout",
-    "correct_option": "C",
+    "option_a": "Charcot neuroarthropathy, with an inflamed foot and structural collapse but no fever",
+    "option_b": "Cellulitis, which usually produces a warm red foot with a clearly raised ESR",
+    "option_c": "Osteomyelitis, which should be excluded first with an urgent bone biopsy",
+    "option_d": "Acute gout of the midfoot, which presents with a warm and swollen joint",
+    "correct_option": "A",
     "explanation": "Rationale: Charcot neuroarthropathy should be suspected in a diabetic patient with an inflamed foot, profound neuropathy and structural abnormality in the absence of fever and elevated ESR. It can be mistaken for cellulitis at an early stage, and it is hard to differentiate from osteomyelitis, so imaging helps.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 7.",
     "tag": "CPG Diabetic Foot 2018"
   },
@@ -1911,14 +1956,17 @@ const cpgBank = [
     "tag": "CPG Diabetic Foot 2018"
   },
   {
-    "question_text": "A 58-year-old woman has confirmed acute-phase Charcot neuroarthropathy of the foot and ankle, with oedema and raised skin temperature. Which is the most appropriate management?",
-    "option_a": "Full weight bearing in cushioned footwear immediately",
-    "option_b": "Oral antibiotics for six weeks",
-    "option_c": "Early arthrodesis in all patients",
-    "option_d": "Immobilise with off-loading modalities and refer to orthopaedic surgeons for immediate treatment",
-    "correct_option": "D",
-    "explanation": "Rationale: In the acute phase, the foot is immobilised using off-loading modalities (crutches, wheelchair, walking frame) to reduce oedema and skin temperature, and protected weight bearing (removable walker, total contact cast) follows once this resolves. Recommendation 15 states Charcot neuroarthropathy should be referred to orthopaedic surgeons for immediate treatment. Surgery is reserved for unbraceable deformity, recurrent ulceration, instability or exostosis, so C is wrong.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 7; Recommendation 15.",
-    "tag": "CPG Diabetic Foot 2018"
+    "id": "cpg-qhyh87a",
+    "question_text": "A 58-year-old woman has confirmed acute-phase Charcot neuroarthropathy of the foot and ankle, with oedema and raised skin temperature. Which statements about management are correct?\n\nI. The foot should be immobilised with off-loading modalities (crutches, wheelchair, walking frame).\nII. Full weight bearing in cushioned footwear should begin immediately.\nIII. She should be referred to orthopaedic surgeons for immediate treatment.\nIV. Surgery is reserved for unbraceable deformity, recurrent ulceration, instability or exostosis.\nV. Early arthrodesis is indicated in all patients.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and V only",
+    "option_b": "II, III and V only",
+    "option_c": "I, III and IV only",
+    "option_d": "II, IV and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "C",
+    "explanation": "Statement check: I ✔ · II ✘ Protected weight bearing follows only once oedema and temperature settle · III ✔ (Recommendation 15) · IV ✔ · V ✘.\nRationale: In the acute phase, the foot is immobilised using off-loading modalities (crutches, wheelchair, walking frame) to reduce oedema and skin temperature, and protected weight bearing (removable walker, total contact cast) follows once this resolves. Recommendation 15 states Charcot neuroarthropathy should be referred to orthopaedic surgeons for immediate treatment. Surgery is reserved for unbraceable deformity, recurrent ulceration, instability or exostosis, so C is wrong.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 7; Recommendation 15.",
+    "tag": "CPG Diabetic Foot 2018",
+    "format": "K"
   },
   {
     "question_text": "A 57-year-old man has had 3 years of retrosternal chest tightness that comes on predictably when he walks uphill. The discomfort does not settle with rest, and glyceryl trinitrate (GTN) has not been tried. There has been no change in the pattern, and he has no pain at rest or at night. Which category best describes his chest pain according to the CPG?",
