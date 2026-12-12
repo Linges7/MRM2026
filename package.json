@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "build": "echo \"no build step required\"",
-    "start": "npx serve ."
+    "start": "npx serve .",
+    "test": "node scripts/validate.js"
   }
 }

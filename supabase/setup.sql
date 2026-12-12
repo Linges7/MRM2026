@@ -28,8 +28,38 @@ create policy "Users delete own progress" on public.progress for delete to authe
 revoke all on public.progress from anon;
 grant select, insert, update, delete on public.progress to authenticated;
 
--- Basic size limits so one account cannot fill the database.
+-- JSON shape and size limits so malformed payloads or compressed TOAST blobs cannot fill the database.
+alter table public.progress drop constraint if exists progress_json_types;
+alter table public.progress add constraint progress_json_types check (
+  jsonb_typeof(answered_ids) = 'array'
+  and jsonb_typeof(flags) = 'array'
+  and (session is null or jsonb_typeof(session) = 'object')
+);
+
 alter table public.progress drop constraint if exists progress_size_limit;
 alter table public.progress add constraint progress_size_limit check (
-  pg_column_size(answered_ids) < 500000 and pg_column_size(flags) < 500000 and coalesce(pg_column_size(session), 0) < 500000
+  jsonb_array_length(answered_ids) <= 20000
+  and jsonb_array_length(flags) <= 5000
+  and octet_length(answered_ids::text) < 500000
+  and octet_length(flags::text) < 1000000
+  and coalesce(octet_length(session::text), 0) < 500000
 );
+
+-- Always maintain updated_at on the database server rather than trusting client clocks.
+create or replace function public.set_progress_updated_at()
+returns trigger
+language plpgsql
+security invoker
+set search_path = ''
+as $$
+begin
+  new.updated_at := now();
+  return new;
+end;
+$$;
+
+drop trigger if exists progress_set_updated_at on public.progress;
+create trigger progress_set_updated_at
+  before insert or update on public.progress
+  for each row
+  execute function public.set_progress_updated_at();

@@ -1,3 +1,13 @@
+// Master Question Bank (`qMain`).
+// Supported fields per question object:
+// - question_text: string (required)
+// - option_a .. option_f: string (at least two contiguous options starting from option_a)
+// - correct_option: "A".."F" (must match a non-empty option)
+// - explanation: string (required)
+// - tag: string (optional; e.g. "Past Year Question", "Practice MCQ")
+// - id: string (optional; defaults to stable FNV-1a hash of trimmed question_text)
+// - image_url / image: string (optional relative image path, e.g. "images/...")
+// - format: "K" (optional metadata marker for converted I-V combination questions)
 const qMain = [
   {
     question_text: "A 28-year-old obese female presents with a 1-month history of right-sided pleuritic chest pain. She has a prior history of lower extremity deep vein thrombosis (DVT) 1 year ago and was recently diagnosed with Systemic Lupus Erythematosus (SLE). Vital signs and physical examination are normal. Spirometry shows FEV1 of 3.2 L and FVC of 3.6 L (FEV1/FVC ratio 89%). What is the most likely diagnosis?",

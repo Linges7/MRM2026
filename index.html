@@ -3,25 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://kdpylzpjfouglvrywjjb.supabase.co https://docs.google.com https://*.google.com https://*.googleusercontent.com; form-action 'self' https://docs.google.com; object-src 'none'; base-uri 'self'">
   <title>MRM 2026 · Rehab Medicine Review</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Questrial&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js" integrity="sha384-hbhUBXITXDJbdxAutkRZOGlStNARd6f3N2y0fDfrBwMhXEaeaCrpNu7g24F/vYDq" crossorigin="anonymous"></script>
   <style>
     :root {
       --ink: #15203B;
       --ink-2: #4B5670;
-      --ink-3: #8791A7;
+      --ink-3: #5C667D;
       --line: rgba(21, 32, 59, 0.09);
       --accent: #1F6F78;
       --accent-soft: rgba(31, 111, 120, 0.10);
-      --ok: #138A55;
-      --ok-soft: rgba(19, 138, 85, 0.10);
-      --bad: #D23F47;
-      --bad-soft: rgba(210, 63, 71, 0.09);
+      --ok: #0E7748;
+      --ok-soft: rgba(14, 119, 72, 0.10);
+      --bad: #C42F38;
+      --bad-soft: rgba(196, 47, 56, 0.09);
       --glass: rgba(255, 255, 255, 0.56);
       --glass-strong: rgba(255, 255, 255, 0.80);
       --glass-border: rgba(255, 255, 255, 0.78);
@@ -34,7 +35,7 @@
       --r: 18px;
       --r-sm: 12px;
       --font-display: 'Montserrat', system-ui, sans-serif;
-      --font-body: 'Glacial Indifference', 'Questrial', system-ui, -apple-system, sans-serif;
+      --font-body: 'Questrial', system-ui, -apple-system, sans-serif;
       --ease: cubic-bezier(.2, .8, .2, 1);
     }
 
@@ -55,6 +56,8 @@
     button { cursor: pointer; }
     a { color: inherit; text-decoration: none; }
     [hidden] { display: none !important; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    :where(button, a, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
     /* ---------- Background ---------- */
     .bg { position: fixed; inset: 0; z-index: -1; overflow: hidden;
@@ -239,7 +242,9 @@
     .q-meta { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
     .q-meta .q-label { font-family: var(--font-display); font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-3); }
     .q-stem { font-size: 19px; line-height: 1.7; margin: 0; white-space: pre-line; color: var(--ink); }
-    .q-image { margin: 22px 0 0; border-radius: var(--r); overflow: hidden; background: #fff; border: 1px solid var(--line); cursor: zoom-in; position: relative; }
+    .q-image { margin: 22px 0 0; border-radius: var(--r); overflow: hidden; background: #fff; border: 1px solid var(--line); position: relative; }
+    .q-image-btn { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; position: relative; text-align: left; }
+    .q-image-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; border-radius: var(--r); }
     .q-image img { display: block; width: 100%; max-height: 380px; object-fit: contain; }
     .q-image .zoom-hint { position: absolute; right: 12px; bottom: 12px; }
 
@@ -326,7 +331,9 @@
     .menu-btn svg { width: 22px; height: 22px; }
 
     .lightbox { position: fixed; inset: 0; z-index: 70; background: rgba(12,18,34,.78); display: grid; place-items: center; padding: 24px; cursor: zoom-out; animation: fade .25s both; }
-    .lightbox img { max-width: 100%; max-height: 100%; border-radius: 16px; background: #fff; box-shadow: var(--shadow-lg); }
+    .lightbox-close { position: fixed; top: 18px; right: 18px; z-index: 71; background: rgba(255,255,255,.92); }
+    .lightbox-close:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+    .lightbox img { cursor: default; max-width: 100%; max-height: 100%; border-radius: 16px; background: #fff; box-shadow: var(--shadow-lg); }
 
     /* ---------- Results ---------- */
     .results-top { display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; padding: 38px 40px; }
@@ -605,7 +612,7 @@
     <section id="screen-home" class="screen wrap" hidden>
       <div class="hero">
         <h1 class="display">Welcome to the <em>Rehab Study Corner</em></h1>
-        <p>Start Questions, Watch Videos, Revisit Definitions.</p>
+        <p>Practice Question Banks, Master CPG-MCQs, and Revisit Key Definitions.</p>
       </div>
 
       <div class="tiles">
@@ -788,8 +795,10 @@
             </div>
             <p class="q-stem" id="question-text"></p>
             <figure class="q-image" id="question-image-container" hidden>
-              <img id="question-image" alt="Clinical image for this question">
-              <span class="icon-btn zoom-hint" aria-hidden="true"><svg><use href="#i-zoom"/></svg></span>
+              <button type="button" class="q-image-btn" id="question-image-btn" aria-label="Enlarge clinical image">
+                <img id="question-image" alt="Clinical image for this question">
+                <span class="icon-btn zoom-hint" aria-hidden="true"><svg><use href="#i-zoom"/></svg></span>
+              </button>
             </figure>
             <ol class="options" id="options-container"></ol>
           </article>
@@ -859,7 +868,7 @@
     <!-- REPORTS -->
     <section id="screen-reports" class="screen wrap" hidden>
       <div class="page-head">
-        <a class="link-btn" href="#/qbank"><svg><use href="#i-back"/></svg>Question Bank</a>
+        <a class="link-btn" href="#/qbank" id="reports-back-link"><svg><use href="#i-back"/></svg><span id="reports-back-label">Question Bank</span></a>
         <h1 class="display">My reports</h1>
         <p>Issues you've flagged. These are also sent to the team.</p>
       </div>
@@ -870,7 +879,7 @@
       </div>
     </section>
 
-    <!-- PLACEHOLDER (Videos / Definitions) -->
+    <!-- PLACEHOLDER (Videos) -->
     <section id="screen-blank" class="screen wrap" hidden>
       <div class="page-head">
         <a class="link-btn" href="#/"><svg><use href="#i-back"/></svg>Home</a>
@@ -1001,7 +1010,7 @@
 
   <div id="drawer-root" hidden>
     <div class="scrim" id="drawer-scrim"></div>
-    <aside class="drawer glass" role="dialog" aria-label="Question navigator">
+    <aside class="drawer glass" role="dialog" aria-modal="true" aria-label="Question navigator">
       <div class="drawer-head">
         <h3 class="display">Questions</h3>
         <button class="icon-btn" id="drawer-close" aria-label="Close"><svg><use href="#i-close"/></svg></button>
@@ -1014,7 +1023,7 @@
 
   <div id="menu-root" hidden>
     <div class="scrim" id="menu-scrim"></div>
-    <aside class="drawer glass drawer-left" role="dialog" aria-label="Menu">
+    <aside class="drawer glass drawer-left" role="dialog" aria-modal="true" aria-label="Menu">
       <div class="drawer-head">
         <div class="menu-logo">
           <span class="menu-logo-mark">M</span>
@@ -1031,22 +1040,57 @@
     </aside>
   </div>
 
-  <div class="lightbox" id="lightbox" hidden><img id="lightbox-img" alt=""></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged clinical image" hidden>
+    <button type="button" class="icon-btn lightbox-close" id="lightbox-close" aria-label="Close enlarged image"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <img id="lightbox-img" alt="Enlarged clinical image">
+  </div>
 
-  <!-- Question data -->
-  <script src="questions.js?v=20261210a"></script>
-  <script src="cpg_questions.js?v=20261102d"></script>
+  <!-- Accounts first so OAuth/recovery URL hashes are captured early; question banks lazy-load on demand -->
+  <script src="account.js?v=20261210b"></script>
   <script src="definitions.js?v=20261101a"></script>
   <script src="anatomy.js?v=20261212a"></script>
-  <script src="account.js?v=20261209b"></script>
 
   <script>
     const $ = s => document.querySelector(s);
     const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
     const PAST_YEAR = 'Past Year Question';
 
-    // ---------- Data ----------
-    const questionsBank = typeof qMain !== 'undefined' ? qMain.slice() : [];
+    // ---------- Safe Storage ----------
+    function readStore(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (raw === null) return fallback;
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(fallback) && !Array.isArray(parsed)) return fallback;
+        return parsed === null ? fallback : parsed;
+      } catch (e) {
+        return fallback;
+      }
+    }
+    function writeStore(key, val) {
+      try {
+        if (val === null || val === undefined) localStorage.removeItem(key);
+        else localStorage.setItem(key, JSON.stringify(val));
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    // ---------- Data & Lazy Loading ----------
+    window.BANK_COUNTS = { main: 625, cpg: 1048 };
+    const BANK_SCRIPTS = {
+      main: 'questions.js?v=20261210b',
+      cpg: 'cpg_questions.js?v=20261211a',
+    };
+    const questionsBank = [];
+    const cpgQuestions = [];
+    window.questionsBank = questionsBank;
+    window.cpgQuestions = cpgQuestions;
+    const questionById = new Map();
+    const bankLoaded = { main: false, cpg: false };
+    const bankPromises = { main: null, cpg: null };
+    let cpgSourcesCache = null;
 
     // Each question gets a stable ID built from its text, so adding, removing or
     // reordering questions no longer shifts everyone's answered history.
@@ -1056,30 +1100,73 @@
       for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
       return 'q' + (h >>> 0).toString(36);
     }
-    const legacyIdMap = {};
-    questionsBank.forEach((q, idx) => {
-      if (q.id === undefined) q.id = textId(String(q.question_text).trim());
-      legacyIdMap[idx] = q.id;
-    });
-    questionsBank.forEach(q => { q.bank = 'main'; });
 
-    // CPG-MCQs: a separate bank (cpg_questions.js), never mixed into the master list.
-    const cpgQuestions = typeof cpgBank !== 'undefined' ? cpgBank.slice() : [];
-    cpgQuestions.forEach(q => {
-      if (q.id === undefined) q.id = 'cpg-' + textId(String(q.question_text).trim());
-      q.bank = 'cpg';
-    });
+    function loadScript(src) {
+      return new Promise((resolve, reject) => {
+        const sc = document.createElement('script');
+        sc.src = src;
+        sc.async = true;
+        sc.onload = () => resolve();
+        sc.onerror = () => reject(new Error('Failed to load ' + src));
+        document.head.appendChild(sc);
+      });
+    }
 
-    const questionById = new Map([...questionsBank, ...cpgQuestions].map(q => [q.id, q]));
-
-    // One-time migration: older versions stored list positions (numbers) as IDs.
-    try {
-      const old = JSON.parse(localStorage.getItem('answered_mcq_ids') || '[]');
-      if (old.some(x => typeof x === 'number')) {
-        const migrated = [...new Set(old.map(x => typeof x === 'number' ? legacyIdMap[x] : x).filter(Boolean))];
-        localStorage.setItem('answered_mcq_ids', JSON.stringify(migrated));
+    function hydrateBankData(bankKey) {
+      if (bankKey === 'main') {
+        if (bankLoaded.main) return;
+        const raw = typeof qMain !== 'undefined' ? qMain : [];
+        const legacyIdMap = {};
+        raw.forEach((item, idx) => {
+          const q = Object.assign({}, item);
+          if (q.id === undefined) q.id = textId(String(q.question_text).trim());
+          q.bank = 'main';
+          legacyIdMap[idx] = q.id;
+          questionsBank.push(q);
+          questionById.set(q.id, q);
+        });
+        // One-time migration: older versions stored list positions (numbers) as IDs.
+        const old = getAnsweredIDs();
+        if (old.some(x => typeof x === 'number')) {
+          const migrated = [...new Set(old.map(x => typeof x === 'number' ? legacyIdMap[x] : x).filter(Boolean))];
+          writeStore('answered_mcq_ids', migrated);
+        }
+        bankLoaded.main = true;
+        hydrateSessionBank('main');
+      } else if (bankKey === 'cpg') {
+        if (bankLoaded.cpg) return;
+        const raw = typeof cpgBank !== 'undefined' ? cpgBank : [];
+        raw.forEach(item => {
+          const q = Object.assign({}, item);
+          if (q.id === undefined) q.id = 'cpg-' + textId(String(q.question_text).trim());
+          q.bank = 'cpg';
+          cpgQuestions.push(q);
+          questionById.set(q.id, q);
+        });
+        cpgSourcesCache = [
+          { key: 'all', name: 'All guidelines', filter: () => true },
+          ...[...new Set(cpgQuestions.map(q => q.tag).filter(Boolean))].sort()
+            .map(t => ({ key: 'tag:' + t, name: t, filter: q => q.tag === t })),
+        ];
+        bankLoaded.cpg = true;
+        hydrateSessionBank('cpg');
       }
-    } catch (e) { /* storage unavailable — nothing to migrate */ }
+    }
+
+    function ensureBankLoaded(bankKey) {
+      if (bankLoaded[bankKey]) return Promise.resolve();
+      if (bankPromises[bankKey]) return bankPromises[bankKey];
+      const alreadyDefined = (bankKey === 'main' && typeof qMain !== 'undefined') || (bankKey === 'cpg' && typeof cpgBank !== 'undefined');
+      const p = (alreadyDefined ? Promise.resolve() : loadScript(BANK_SCRIPTS[bankKey]))
+        .then(() => { hydrateBankData(bankKey); })
+        .catch(err => {
+          bankPromises[bankKey] = null;
+          throw err;
+        });
+      bankPromises[bankKey] = p;
+      return p;
+    }
+    window.ensureAllBanksLoaded = () => Promise.all([ensureBankLoaded('main'), ensureBankLoaded('cpg')]);
 
     const SOURCES = [
       { key: 'all', name: 'All questions', filter: () => true },
@@ -1088,12 +1175,8 @@
     ];
     const COUNTS = [5, 10, 20, 50, 100];
 
-    // Each guideline (the question's `tag`) becomes its own filter in CPG-MCQs.
-    const cpgSources = () => [
-      { key: 'all', name: 'All guidelines', filter: () => true },
-      ...[...new Set(cpgQuestions.map(q => q.tag).filter(Boolean))].sort()
-        .map(t => ({ key: 'tag:' + t, name: t, filter: q => q.tag === t })),
-    ];
+    // Each guideline (the question's `tag`) becomes its own filter in CPG-MCQs (cached once loaded).
+    const cpgSources = () => cpgSourcesCache || [{ key: 'all', name: 'All guidelines', filter: () => true }];
     const BANKS = {
       main: { route: 'qbank', title: 'Question Bank', sub: 'Build a session. Answers are revealed after each question.', qs: questionsBank, sources: () => SOURCES },
       cpg: { route: 'cpg', title: 'CPG-MCQs', sub: 'Questions drawn from Clinical Practice Guidelines. Answers are revealed after each question.', qs: cpgQuestions, sources: cpgSources },
@@ -1103,15 +1186,175 @@
       const bank = BANKS[setup.bank], src = bank.sources().find(s => s.key === key) || bank.sources()[0];
       return bank.qs.filter(src.filter);
     };
-    const getAnsweredIDs = () => JSON.parse(localStorage.getItem('answered_mcq_ids') || '[]');
+    const getAnsweredIDs = () => readStore('answered_mcq_ids', []);
     function saveAnsweredID(id) {
       const h = getAnsweredIDs();
-      if (!h.includes(id)) { h.push(id); localStorage.setItem('answered_mcq_ids', JSON.stringify(h)); progressChanged(); }
+      if (!h.includes(id)) {
+        h.push(id);
+        writeStore('answered_mcq_ids', h);
+        progressChanged();
+      }
     }
-    const getFlags = () => JSON.parse(localStorage.getItem('question_flags') || '[]');
+    const getFlags = () => readStore('question_flags', []);
     // Tell the account module that progress changed, so it is saved to the user's account (if logged in).
     const progressChanged = kind => { if (window.Account) Account.changed(kind); };
     const optionsOf = q => LETTERS.map(k => ({ k, t: q[`option_${k.toLowerCase()}`] })).filter(o => o.t !== undefined && o.t !== null && o.t !== '');
+
+    // ---------- Session Storage & Active Timer ----------
+    const SESSION_KEY = 'mcq_session';
+    let activeBank = 'main';
+    let sessions = { main: null, cpg: null };
+    let pendingRawSessions = { main: null, cpg: null };
+    let session = null;
+    let userName = 'Anonymous';
+
+    let timerTickStart = null;
+    let timerInterval = null;
+
+    function setActiveBank(b) {
+      activeBank = b === 'cpg' ? 'cpg' : 'main';
+      session = sessions[activeBank];
+    }
+
+    function fallbackNormalizeSessions(s) {
+      if (!s || typeof s !== 'object') return null;
+      if (s.v === 2 && s.byBank && typeof s.byBank === 'object') {
+        const main = s.byBank.main && Array.isArray(s.byBank.main.ids) ? s.byBank.main : null;
+        const cpg = s.byBank.cpg && Array.isArray(s.byBank.cpg.ids) ? s.byBank.cpg : null;
+        if (!main && !cpg) return null;
+        const ab = s.activeBank === 'cpg' ? 'cpg' : 'main';
+        return { v: 2, activeBank: (ab === 'cpg' && cpg) || !main ? 'cpg' : 'main', byBank: { main, cpg }, savedAt: s.savedAt || 0 };
+      }
+      if (Array.isArray(s.ids)) {
+        const b = s.bank === 'cpg' ? 'cpg' : 'main';
+        return { v: 2, activeBank: b, byBank: { main: b === 'main' ? s : null, cpg: b === 'cpg' ? s : null }, savedAt: s.savedAt || s.start || 0 };
+      }
+      return null;
+    }
+
+    function normalizeStoredSessions(s) {
+      return (window.Account && typeof Account.normalizeSessions === 'function')
+        ? Account.normalizeSessions(s)
+        : fallbackNormalizeSessions(s);
+    }
+
+    function loadStoredSessions() {
+      const raw = readStore(SESSION_KEY, null);
+      const norm = normalizeStoredSessions(raw);
+      if (!norm) {
+        pendingRawSessions = { main: null, cpg: null };
+        return;
+      }
+      pendingRawSessions = { main: norm.byBank.main || null, cpg: norm.byBank.cpg || null };
+      if (!sessions.main && !sessions.cpg) activeBank = norm.activeBank;
+    }
+
+    function hydrateSessionBank(bankKey) {
+      const raw = pendingRawSessions[bankKey];
+      if (!raw || !Array.isArray(raw.ids)) {
+        sessions[bankKey] = null;
+        if (activeBank === bankKey) session = null;
+        return;
+      }
+      const qs = raw.ids.map(id => questionById.get(id));
+      if (qs.some(q => !q)) {
+        sessions[bankKey] = null;
+        pendingRawSessions[bankKey] = null;
+        if (activeBank === bankKey) session = null;
+        saveSession({ sync: false });
+        return;
+      }
+      const { ids, ...rest } = raw;
+      const hydrated = {
+        ...rest,
+        bank: bankKey,
+        qs,
+        i: Math.min(Math.max(0, rest.i || 0), qs.length - 1),
+        elapsedMs: typeof rest.elapsedMs === 'number' ? rest.elapsedMs : Math.max(0, (rest.end || rest.savedAt || rest.start || 0) - (rest.start || 0)),
+        rev: rest.rev || 0,
+        savedAt: rest.savedAt || rest.start || 0,
+      };
+      sessions[bankKey] = hydrated;
+      pendingRawSessions[bankKey] = null;
+      if (activeBank === bankKey) session = hydrated;
+    }
+
+    function flushQuizTimer() {
+      if (timerTickStart !== null && session && !session.finished) {
+        session.elapsedMs = (session.elapsedMs || 0) + Math.max(0, Date.now() - timerTickStart);
+        timerTickStart = Date.now();
+      }
+    }
+
+    function currentElapsedMs(s) {
+      if (!s) return 0;
+      let base = typeof s.elapsedMs === 'number' ? s.elapsedMs : Math.max(0, (s.end || s.savedAt || s.start || 0) - (s.start || 0));
+      if (s === session && timerTickStart !== null && !s.finished) {
+        base += Math.max(0, Date.now() - timerTickStart);
+      }
+      return base;
+    }
+
+    function stopQuizTimer() {
+      flushQuizTimer();
+      timerTickStart = null;
+      if (timerInterval !== null) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }
+
+    function syncQuizTimer() {
+      const shouldRun = document.body.dataset.route === 'quiz' && session && !session.finished && document.visibilityState === 'visible';
+      if (shouldRun) {
+        if (timerTickStart === null) timerTickStart = Date.now();
+        $('#q-timer').textContent = fmtTime(currentElapsedMs(session));
+        if (timerInterval === null) {
+          timerInterval = setInterval(() => {
+            if (document.body.dataset.route === 'quiz' && session && !session.finished && document.visibilityState === 'visible') {
+              $('#q-timer').textContent = fmtTime(currentElapsedMs(session));
+            } else {
+              stopQuizTimer();
+            }
+          }, 1000);
+        }
+      } else {
+        stopQuizTimer();
+      }
+    }
+
+    function saveSession(opts) {
+      const doSync = !opts || opts.sync !== false;
+      flushQuizTimer();
+      if (session && doSync) {
+        session.rev = (session.rev || 0) + 1;
+        session.savedAt = Date.now();
+      }
+      const serializeBank = b => {
+        const s = sessions[b];
+        if (s && Array.isArray(s.qs)) {
+          const { qs, ...rest } = s;
+          return { ...rest, bank: b, ids: qs.map(q => q.id) };
+        }
+        return pendingRawSessions[b] || null;
+      };
+      const mainObj = serializeBank('main');
+      const cpgObj = serializeBank('cpg');
+      if (!mainObj && !cpgObj) {
+        writeStore(SESSION_KEY, null);
+      } else {
+        const payload = {
+          v: 2,
+          activeBank,
+          byBank: { main: mainObj, cpg: cpgObj },
+          savedAt: Math.max(mainObj ? (mainObj.savedAt || 0) : 0, cpgObj ? (cpgObj.savedAt || 0) : 0, doSync ? Date.now() : 0),
+        };
+        writeStore(SESSION_KEY, payload);
+      }
+      if (doSync) progressChanged();
+    }
+
+    loadStoredSessions();
 
     // ---------- Router ----------
     const BLANK_TITLES = { videos: 'Videos' };
@@ -1119,12 +1362,27 @@
 
     function render() {
       let r = location.hash.replace(/^#\/?/, '');
-      if (r === 'quiz' && !session) return go('qbank');
-      if (r === 'results' && !(session && session.finished)) return go(session ? bankOf(session).route : 'qbank');
       if (!['', 'qbank', 'cpg', 'quiz', 'results', 'reports', 'about', 'definitions', 'account', 'mix-match'].includes(r) && !BLANK_TITLES[r]) r = '';
+
+      if (r !== 'quiz' && timerTickStart !== null) {
+        stopQuizTimer();
+        if (session) saveSession({ sync: false });
+      }
+
+      if ((r === 'quiz' || r === 'results') && !session) {
+        if (pendingRawSessions[activeBank] && !bankLoaded[activeBank]) {
+          ensureBankLoaded(activeBank).then(() => {
+            if (location.hash.replace(/^#\/?/, '') === r) render();
+          }).catch(() => go(BANKS[activeBank].route));
+          return;
+        }
+        return go(BANKS[activeBank].route);
+      }
+      if (r === 'results' && !(session && session.finished)) return go(session ? bankOf(session).route : BANKS[activeBank].route);
 
       closeDrawer();
       closeMenu();
+      closeModal($('#lightbox'));
       document.querySelectorAll('main > section').forEach(s => s.hidden = true);
       const id = BLANK_TITLES[r] ? 'screen-blank' : r === 'cpg' ? 'screen-qbank' : `screen-${r || 'home'}`;
       const el = document.getElementById(id);
@@ -1158,40 +1416,102 @@
 
     // ---------- Home ----------
     function renderHome() {
-      $('#home-qcount').textContent = `${questionsBank.length.toLocaleString()} questions`;
+      const mainCount = bankLoaded.main ? questionsBank.length : window.BANK_COUNTS.main;
+      const cpgCount = bankLoaded.cpg ? cpgQuestions.length : window.BANK_COUNTS.cpg;
+      $('#home-qcount').textContent = `${mainCount.toLocaleString()} questions`;
       $('#home-defcount').textContent = `${definitions.length.toLocaleString()} terms`;
       $('#home-mixcount').textContent = `New · ${mixBoards.length} board${mixBoards.length === 1 ? '' : 's'}`;
-      $('#home-cpgcount').textContent = cpgQuestions.length ? `${cpgQuestions.length.toLocaleString()} questions` : 'Coming soon';
-      $('#home-cpgcount').classList.toggle('accent', cpgQuestions.length > 0);
+      $('#home-cpgcount').textContent = cpgCount ? `${cpgCount.toLocaleString()} questions` : 'Coming soon';
+      $('#home-cpgcount').classList.toggle('accent', cpgCount > 0);
     }
 
     // ---------- Setup ----------
-    const setup = { bank: 'main', source: 'all', count: 20 };
-    $('#unanswered-only').addEventListener('change', updateUnansweredCount);
+    const setup = { bank: 'main', source: 'all', count: 20, unansweredOnly: false };
+    $('#unanswered-only').addEventListener('change', () => {
+      setup.unansweredOnly = $('#unanswered-only').checked;
+      updateUnansweredCount();
+    });
+
+    function bindRadioGroupKeys(container, getItems, getCurrent, setCurrent) {
+      if (!container || container.dataset.kbdBound) return;
+      container.dataset.kbdBound = '1';
+      container.addEventListener('keydown', e => {
+        const items = getItems();
+        if (!items.length) return;
+        const cur = getCurrent();
+        let idx = items.indexOf(cur);
+        if (idx < 0) idx = 0;
+        let nextIdx = -1;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') nextIdx = (idx + 1) % items.length;
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') nextIdx = (idx - 1 + items.length) % items.length;
+        else if (e.key === 'Home') nextIdx = 0;
+        else if (e.key === 'End') nextIdx = items.length - 1;
+        if (nextIdx < 0) return;
+        e.preventDefault();
+        setCurrent(items[nextIdx]);
+        renderSetup();
+        const checked = container.querySelector('[aria-checked="true"]');
+        if (checked) checked.focus();
+      });
+    }
 
     function renderSetup() {
       const bank = BANKS[setup.bank];
+      const loaded = bankLoaded[setup.bank];
       $('#acct-nudge').hidden = !window.Account || Account.isLoggedIn();
       $('#setup-title').textContent = bank.title;
-      $('#setup-sub').textContent = bank.qs.length ? bank.sub : 'No questions have been added to this section yet.';
+      $('#unanswered-only').checked = !!setup.unansweredOnly;
+
       const src = $('#sources'); src.innerHTML = '';
-      bank.sources().forEach(s => {
+      const cnt = $('#counts'); cnt.innerHTML = '';
+
+      if (!loaded) {
+        $('#setup-sub').textContent = 'Loading questions…';
+        $('#unanswered-count-text').textContent = 'Loading question counts…';
+        $('#prog-answered').textContent = '0';
+        $('#prog-total').textContent = (window.BANK_COUNTS[setup.bank] || 0).toLocaleString();
+        $('#prog-bar').style.width = '0';
+        $('#start-btn').disabled = true;
+        $('#resume-card').hidden = true;
+        const flags = getFlags().length;
+        $('#flags-count').textContent = flags;
+        $('#reports-link').hidden = flags === 0;
+        ensureBankLoaded(setup.bank).then(() => {
+          if (document.body.dataset.route === bank.route) renderSetup();
+        }).catch(() => {
+          if (document.body.dataset.route === bank.route) $('#setup-sub').textContent = 'Could not load questions. Please refresh and try again.';
+        });
+        return;
+      }
+
+      $('#setup-sub').textContent = bank.qs.length ? bank.sub : 'No questions have been added to this section yet.';
+
+      const srcs = bank.sources();
+      srcs.forEach(s => {
         const b = document.createElement('button');
-        b.className = 'source'; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', s.key === setup.source);
+        const checked = s.key === setup.source;
+        b.className = 'source'; b.type = 'button';
+        b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(checked));
+        b.tabIndex = checked ? 0 : -1;
         b.innerHTML = `<span class="s-name"></span><span class="s-count"></span>`;
         b.querySelector('.s-name').textContent = s.name;
         b.querySelector('.s-count').textContent = `${getQuestionsBySource(s.key).length.toLocaleString()} questions`;
         b.onclick = () => { setup.source = s.key; renderSetup(); };
         src.appendChild(b);
       });
+      bindRadioGroupKeys(src, () => bank.sources().map(s => s.key), () => setup.source, k => { setup.source = k; });
 
-      const cnt = $('#counts'); cnt.innerHTML = '';
       COUNTS.forEach(n => {
         const b = document.createElement('button');
-        b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', n === setup.count); b.textContent = n;
+        const checked = n === setup.count;
+        b.type = 'button';
+        b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(checked));
+        b.tabIndex = checked ? 0 : -1;
+        b.textContent = n;
         b.onclick = () => { setup.count = n; renderSetup(); };
         cnt.appendChild(b);
       });
+      bindRadioGroupKeys(cnt, () => COUNTS, () => setup.count, n => { setup.count = n; });
 
       updateUnansweredCount();
 
@@ -1200,66 +1520,50 @@
       $('#prog-answered').textContent = done.toLocaleString();
       $('#prog-total').textContent = bank.qs.length.toLocaleString();
       $('#prog-bar').style.width = bank.qs.length ? `${(done / bank.qs.length) * 100}%` : '0';
-      $('#start-btn').disabled = getQuestionsBySource(setup.source).length === 0;
 
       const flags = getFlags().length;
       $('#flags-count').textContent = flags;
       $('#reports-link').hidden = flags === 0;
 
-      const inProgress = session && !session.finished && bankOf(session) === bank;
+      const bankSession = sessions[setup.bank];
+      const inProgress = bankSession && !bankSession.finished;
       $('#resume-card').hidden = !inProgress;
       if (inProgress) {
-        const n = session.qs.length, a = answeredCount();
-        $('#resume-title').textContent = `Question ${session.i + 1} of ${n}`;
-        $('#resume-sub').textContent = `${a} answered · ${fmtTime(Date.now() - session.start)} elapsed`;
+        const n = bankSession.qs.length, a = bankSession.ans.filter(x => x !== null).length;
+        $('#resume-title').textContent = `Question ${bankSession.i + 1} of ${n}`;
+        $('#resume-sub').textContent = `${a} answered · ${fmtTime(currentElapsedMs(bankSession))} elapsed`;
       }
     }
 
     function updateUnansweredCount() {
+      if (!bankLoaded[setup.bank]) {
+        $('#unanswered-count-text').textContent = 'Loading question counts…';
+        $('#start-btn').disabled = true;
+        return;
+      }
       const pool = getQuestionsBySource(setup.source);
       const answered = new Set(getAnsweredIDs());
       const remaining = pool.filter(q => !answered.has(q.id)).length;
       $('#unanswered-count-text').textContent = `${remaining.toLocaleString()} of ${pool.length.toLocaleString()} not yet answered`;
+      const available = $('#unanswered-only').checked ? remaining : pool.length;
+      $('#start-btn').disabled = available === 0;
     }
 
     $('#reset-history-btn').onclick = () => {
       const bank = BANKS[setup.bank];
       if (!confirm(`Reset your answered-questions history for ${bank.title}?`)) return;
       const ids = new Set(bank.qs.map(q => q.id));
-      localStorage.setItem('answered_mcq_ids', JSON.stringify(getAnsweredIDs().filter(id => !ids.has(id))));
-      progressChanged('answered');
+      writeStore('answered_mcq_ids', getAnsweredIDs().filter(id => !ids.has(id)));
+      progressChanged(setup.bank === 'cpg' ? 'answered:cpg' : 'answered:main');
       renderSetup();
     };
-    $('#resume-btn').onclick = () => go('quiz');
+    $('#resume-btn').onclick = () => {
+      if (!sessions[setup.bank]) return;
+      setActiveBank(setup.bank);
+      go('quiz');
+    };
     $('#nudge-signup').onclick = () => { if (window.Account) Account.setMode('signup'); go('account'); };
     $('#nudge-login').onclick = () => { if (window.Account) Account.setMode('signin'); go('account'); };
-
-    // ---------- Session ----------
-    let session = null;
-    let userName = 'Anonymous';
-
-    // The session is saved on this device so a page refresh doesn't lose it.
-    const SESSION_KEY = 'mcq_session';
-    function saveSession() {
-      if (!session) return;
-      try {
-        const { qs, ...rest } = session;
-        localStorage.setItem(SESSION_KEY, JSON.stringify({ ...rest, ids: qs.map(q => q.id), savedAt: Date.now() }));
-        progressChanged();
-      } catch (e) { /* storage full or blocked — session just won't survive a refresh */ }
-    }
-    function loadSession() {
-      try {
-        const s = JSON.parse(localStorage.getItem(SESSION_KEY) || 'null');
-        if (!s || !Array.isArray(s.ids)) return null;
-        const qs = s.ids.map(id => questionById.get(id));
-        if (qs.some(q => !q)) { localStorage.removeItem(SESSION_KEY); return null; } // questions changed since
-        const { ids, savedAt, ...rest } = s;
-        return { ...rest, qs, i: Math.min(Math.max(0, rest.i || 0), qs.length - 1) };
-      } catch (e) { return null; }
-    }
-    session = loadSession();
-    let revealTarget = null;
 
     function shuffle(a) {
       for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
@@ -1267,8 +1571,9 @@
     }
 
     $('#start-btn').onclick = () => {
-      if (BANKS[setup.bank].qs.length === 0) { alert('No questions loaded.'); return; }
-      if (session && !session.finished && answeredCount() > 0 && !confirm('Discard the session in progress and start a new one?')) return;
+      if (!bankLoaded[setup.bank] || BANKS[setup.bank].qs.length === 0) { alert('No questions loaded.'); return; }
+      const existing = sessions[setup.bank];
+      if (existing && !existing.finished && existing.ans.some(a => a !== null) && !confirm(`Discard the ${BANKS[setup.bank].title} session in progress and start a new one?`)) return;
       let pool = getQuestionsBySource(setup.source);
       if (pool.length === 0) { alert('No questions found for this source.'); return; }
       if ($('#unanswered-only').checked) {
@@ -1277,8 +1582,24 @@
         if (pool.length === 0) { alert('You have answered every question in this source. Reset your history to go again.'); return; }
       }
       const qs = shuffle(pool.slice()).slice(0, setup.count);
-      session = { bank: setup.bank, qs, sel: Array(qs.length).fill(null), ans: Array(qs.length).fill(null), i: 0, start: Date.now(), end: null, finished: false, celebrated: false };
-      saveSession();
+      const newSess = {
+        bank: setup.bank,
+        qs,
+        sel: Array(qs.length).fill(null),
+        ans: Array(qs.length).fill(null),
+        i: 0,
+        start: Date.now(),
+        end: null,
+        finished: false,
+        celebrated: false,
+        elapsedMs: 0,
+        rev: 0,
+        savedAt: Date.now(),
+      };
+      sessions[setup.bank] = newSess;
+      pendingRawSessions[setup.bank] = null;
+      setActiveBank(setup.bank);
+      saveSession({ sync: true });
       go('quiz');
     };
 
@@ -1287,7 +1608,7 @@
     const isRevealed = i => session.ans[i] !== null || session.finished;
 
     function fmtTime(ms) {
-      const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+      const s = Math.floor(Math.max(0, ms) / 1000), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
       return (h ? `${h}:${String(m).padStart(2, '0')}` : `${m}`) + `:${String(sec).padStart(2, '0')}`;
     }
 
@@ -1311,6 +1632,7 @@
       optionsOf(q).forEach(o => {
         const li = document.createElement('li');
         const b = document.createElement('button');
+        b.type = 'button';
         b.className = 'opt'; b.id = `opt-${o.k}`;
         b.innerHTML = `<span class="letter"></span><span class="txt"></span><span class="mark"></span>`;
         b.querySelector('.letter').textContent = o.k;
@@ -1318,11 +1640,19 @@
         if (revealed) {
           b.disabled = true;
           const chosen = session.ans[i];
-          if (o.k === q.correct_option) { b.classList.add('is-correct'); b.querySelector('.mark').innerHTML = '<svg><use href="#i-check"/></svg>'; }
-          else if (o.k === chosen) { b.classList.add('is-wrong'); b.querySelector('.mark').innerHTML = '<svg><use href="#i-x"/></svg>'; }
-          else b.classList.add('is-dim');
+          if (o.k === q.correct_option) {
+            b.classList.add('is-correct');
+            b.querySelector('.mark').innerHTML = '<svg aria-hidden="true"><use href="#i-check"/></svg><span class="sr-only"> (Correct answer)</span>';
+          } else if (o.k === chosen) {
+            b.classList.add('is-wrong');
+            b.querySelector('.mark').innerHTML = '<svg aria-hidden="true"><use href="#i-x"/></svg><span class="sr-only"> (Your incorrect choice)</span>';
+          } else {
+            b.classList.add('is-dim');
+          }
         } else {
-          if (session.sel[i] === o.k) b.classList.add('is-selected');
+          const isSel = session.sel[i] === o.k;
+          if (isSel) b.classList.add('is-selected');
+          b.setAttribute('aria-pressed', isSel ? 'true' : 'false');
           b.onclick = () => selectOption(o.k);
         }
         li.appendChild(b); list.appendChild(li);
@@ -1331,7 +1661,8 @@
       renderFeedback();
       renderActions();
       renderNavGrid();
-      saveSession();
+      syncQuizTimer();
+      saveSession({ sync: false });
     }
 
     function renderFeedback() {
@@ -1375,9 +1706,13 @@
     function selectOption(k) {
       if (isRevealed(session.i)) return;
       session.sel[session.i] = k;
-      document.querySelectorAll('.opt').forEach(b => b.classList.toggle('is-selected', b.id === `opt-${k}`));
+      document.querySelectorAll('.opt').forEach(b => {
+        const sel = b.id === `opt-${k}`;
+        b.classList.toggle('is-selected', sel);
+        b.setAttribute('aria-pressed', sel ? 'true' : 'false');
+      });
       renderActions();
-      saveSession();
+      saveSession({ sync: true });
     }
 
     function submitAnswer() {
@@ -1386,6 +1721,7 @@
       session.ans[i] = k;
       saveAnsweredID(session.qs[i].id);
       renderQuestion();
+      saveSession({ sync: true });
       requestAnimationFrame(() => {
         const box = $('#explanation');
         const top = box.getBoundingClientRect().top;
@@ -1408,29 +1744,73 @@
     }
 
     function finishSession() {
+      stopQuizTimer();
       session.finished = true; session.end = Date.now();
-      saveSession();
+      saveSession({ sync: true });
       go('results');
     }
 
     $('#primary-btn').onclick = primaryAction;
     $('#prev-btn').onclick = () => goTo(session.i - 1);
-    $('#exit-btn').onclick = () => go(session.finished ? 'results' : bankOf(session).route);
+    $('#exit-btn').onclick = () => {
+      if (timerTickStart !== null) {
+        stopQuizTimer();
+        if (session) saveSession({ sync: false });
+      }
+      go(session && session.finished ? 'results' : bankOf(session).route);
+    };
     $('#end-session-btn').onclick = () => {
       const left = session.qs.length - answeredCount();
       if (!session.finished && left > 0 && !confirm(`${left} question${left > 1 ? 's are' : ' is'} unanswered. End the session anyway?`)) return;
       if (session.finished) go('results'); else finishSession();
     };
 
-    setInterval(() => {
-      if (session && !session.finished && document.body.dataset.route === 'quiz') $('#q-timer').textContent = fmtTime(Date.now() - session.start);
-    }, 1000);
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') {
+        const hadRunning = timerTickStart !== null;
+        stopQuizTimer();
+        if (hadRunning && session) saveSession({ sync: false });
+      } else {
+        syncQuizTimer();
+      }
+    });
+    window.addEventListener('pagehide', () => {
+      const hadRunning = timerTickStart !== null;
+      stopQuizTimer();
+      if (hadRunning && session) saveSession({ sync: false });
+    });
+
+    // ---------- Modal Focus Management ----------
+    const MODAL_FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';
+    let activeModal = null;
+    let modalReturnFocus = null;
+
+    function openModal(rootEl, focusSel) {
+      if (!rootEl) return;
+      if (activeModal && activeModal !== rootEl) closeModal(activeModal);
+      if (rootEl.hidden) modalReturnFocus = document.activeElement;
+      rootEl.hidden = false;
+      activeModal = rootEl;
+      const target = (focusSel && rootEl.querySelector(focusSel)) || rootEl.querySelector(MODAL_FOCUSABLE);
+      void rootEl.offsetWidth;
+      if (target && typeof target.focus === 'function') target.focus();
+    }
+
+    function closeModal(rootEl) {
+      if (!rootEl || rootEl.hidden) return;
+      rootEl.hidden = true;
+      const prev = modalReturnFocus;
+      if (activeModal === rootEl) activeModal = null;
+      modalReturnFocus = null;
+      if (prev && typeof prev.focus === 'function' && document.contains(prev)) prev.focus();
+    }
 
     // ---------- Navigator drawer ----------
     function renderNavGrid() {
       const g = $('#nav-grid'); g.innerHTML = '';
       session.qs.forEach((q, i) => {
         const b = document.createElement('button');
+        b.type = 'button';
         b.textContent = i + 1;
         const a = session.ans[i];
         if (a !== null) b.className = a === q.correct_option ? 'ok' : 'bad';
@@ -1440,26 +1820,47 @@
       });
       $('#end-session-btn').textContent = session.finished ? 'Back to results' : 'End session & see results';
     }
-    function openDrawer() { $('#drawer-root').hidden = false; }
-    function closeDrawer() { $('#drawer-root').hidden = true; }
+    function openDrawer() { openModal($('#drawer-root'), '#drawer-close'); }
+    function closeDrawer() { closeModal($('#drawer-root')); }
     $('#nav-btn').onclick = openDrawer;
     $('#drawer-close').onclick = closeDrawer;
     $('#drawer-scrim').onclick = closeDrawer;
 
     // ---------- Mobile menu ----------
-    function openMenu() { $('#menu-root').hidden = false; }
-    function closeMenu() { $('#menu-root').hidden = true; }
+    function openMenu() { openModal($('#menu-root'), '#menu-close'); }
+    function closeMenu() { closeModal($('#menu-root')); }
     $('#menu-btn').onclick = openMenu;
     $('#menu-close').onclick = closeMenu;
     $('#menu-scrim').onclick = closeMenu;
 
     // ---------- Lightbox ----------
-    $('#question-image-container').onclick = () => { $('#lightbox-img').src = $('#question-image').src; $('#lightbox').hidden = false; };
-    $('#lightbox').onclick = () => { $('#lightbox').hidden = true; };
+    $('#question-image-btn').onclick = () => {
+      $('#lightbox-img').src = $('#question-image').src;
+      openModal($('#lightbox'), '#lightbox-close');
+    };
+    $('#lightbox-close').onclick = e => { e.stopPropagation(); closeModal($('#lightbox')); };
+    $('#lightbox').onclick = e => { if (e.target === $('#lightbox')) closeModal($('#lightbox')); };
 
     // ---------- Keyboard ----------
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { closeDrawer(); closeMenu(); $('#lightbox').hidden = true; return; }
+      if (e.key === 'Escape') {
+        closeDrawer();
+        closeMenu();
+        closeModal($('#lightbox'));
+        return;
+      }
+      if (e.key === 'Tab' && activeModal && !activeModal.hidden) {
+        const items = [...activeModal.querySelectorAll(MODAL_FOCUSABLE)].filter(el => el.offsetParent !== null || el === document.activeElement);
+        if (items.length) {
+          const first = items[0], last = items[items.length - 1];
+          if (e.shiftKey && (document.activeElement === first || !activeModal.contains(document.activeElement))) {
+            e.preventDefault(); last.focus();
+          } else if (!e.shiftKey && (document.activeElement === last || !activeModal.contains(document.activeElement))) {
+            e.preventDefault(); first.focus();
+          }
+        }
+        return;
+      }
       if (document.body.dataset.route !== 'quiz' || !session) return;
       if (e.target.closest('input, textarea') || e.metaKey || e.ctrlKey || e.altKey) return;
       if (!$('#drawer-root').hidden || !$('#lightbox').hidden) return;
@@ -1489,15 +1890,26 @@
       if (!f.hidden) $('#flag-review-text').focus();
     };
 
+    let flagSending = false;
     $('#flag-submit-btn').onclick = () => {
+      if (flagSending) return;
+      const btn = $('#flag-submit-btn');
       const q = session.qs[session.i];
       const reviewText = $('#flag-review-text').value.trim();
       if (!reviewText) { $('#flag-review-text').focus(); return; }
+
+      const status = $('#flag-status-msg');
+      const flags = getFlags();
+      if (flags.some(f => f && f.question_text === q.question_text && String(f.user_review || '').trim() === reviewText)) {
+        status.textContent = 'You already reported this issue for this question.';
+        return;
+      }
+
       // provided_answer = the answer key (this is what the team's Google Form receives);
       // user_answer = what this user picked, kept on the device for "My reports".
       const flag = { user_name: (window.Account && Account.name()) || userName, question_text: q.question_text, provided_answer: q.correct_option, user_answer: session.ans[session.i], user_review: reviewText, ts: new Date().toISOString() };
-      const flags = getFlags(); flags.push(flag);
-      localStorage.setItem('question_flags', JSON.stringify(flags));
+      flags.push(flag);
+      writeStore('question_flags', flags);
       progressChanged();
 
       const formData = new FormData();
@@ -1506,15 +1918,30 @@
       formData.append(FEEDBACK_FORM_ENTRIES.provided_answer, flag.provided_answer);
       formData.append(FEEDBACK_FORM_ENTRIES.user_review, flag.user_review);
 
-      const status = $('#flag-status-msg');
+      flagSending = true;
+      btn.disabled = true;
       status.textContent = 'Sending…';
       const forIndex = session.i;
-      fetch(FEEDBACK_FORM_ACTION, { method: 'POST', mode: 'no-cors', body: formData })
-        .then(() => { if (session.i === forIndex) { status.textContent = '✓ Sent — thank you'; $('#flag-review-text').value = ''; } })
-        .catch(() => { if (session.i === forIndex) status.textContent = '✓ Saved on this device (sending failed)'; });
+      const controller = typeof AbortController === 'function' ? new AbortController() : null;
+      const timeoutId = controller ? setTimeout(() => controller.abort(), 10000) : null;
+
+      fetch(FEEDBACK_FORM_ACTION, { method: 'POST', mode: 'no-cors', body: formData, signal: controller ? controller.signal : undefined })
+        .then(() => { if (session && session.i === forIndex) { status.textContent = '✓ Sent — thank you'; $('#flag-review-text').value = ''; } })
+        .catch(() => { if (session && session.i === forIndex) status.textContent = '✓ Saved on this device (sending failed)'; })
+        .finally(() => {
+          if (timeoutId !== null) clearTimeout(timeoutId);
+          flagSending = false;
+          btn.disabled = false;
+        });
     };
 
     function renderReports() {
+      const back = $('#reports-back-link'), backLbl = $('#reports-back-label');
+      if (back && backLbl) {
+        const b = BANKS[setup.bank] || BANKS.main;
+        back.href = '#/' + b.route;
+        backLbl.textContent = b.title;
+      }
       const flags = getFlags(), list = $('#flags-list');
       list.innerHTML = '';
       if (flags.length === 0) { list.innerHTML = '<div class="glass blank"><p>No reports yet</p></div>'; return; }
@@ -1534,7 +1961,7 @@
       a.href = url; a.download = 'flagged_questions.json'; a.click(); URL.revokeObjectURL(url);
     };
     $('#clear-flags-btn').onclick = () => {
-      if (confirm('Clear all your reports?')) { localStorage.removeItem('question_flags'); progressChanged('flags'); renderReports(); }
+      if (confirm('Clear all your reports?')) { writeStore('question_flags', null); progressChanged('flags'); renderReports(); }
     };
 
     // ---------- Definitions ----------
@@ -1680,7 +2107,7 @@
       $('#st-correct').textContent = c;
       $('#st-wrong').textContent = a - c;
       $('#st-skip').textContent = n - a;
-      $('#st-time').textContent = fmtTime(session.end - session.start);
+      $('#st-time').textContent = fmtTime(currentElapsedMs(session));
 
       const ring = $('#ring-fg'), C = 2 * Math.PI * 78;
       ring.style.strokeDasharray = C;
@@ -1702,7 +2129,7 @@
 
       if (pct >= 70 && !session.celebrated && typeof confetti === 'function') {
         session.celebrated = true;
-        saveSession();
+        saveSession({ sync: true });
         confetti({ particleCount: 110, spread: 75, origin: { y: 0.55 }, colors: ['#1F6F78', '#A6DDD5', '#CDBFF6', '#F8D6BC', '#15203B'] });
       }
     }
@@ -1724,8 +2151,15 @@
     // ---------- Accounts ----------
     // Called when progress arrives from the user's account, or when they log in or out.
     window.onAccountDataChanged = () => {
-      if (document.body.dataset.route === 'quiz') return; // never disturb a question being answered
-      session = loadSession();
+      const inQuiz = document.body.dataset.route === 'quiz';
+      loadStoredSessions();
+      ['main', 'cpg'].forEach(b => {
+        if (!bankLoaded[b]) return;
+        if (inQuiz && b === activeBank && sessions[b] && pendingRawSessions[b]) return;
+        hydrateSessionBank(b);
+      });
+      session = sessions[activeBank];
+      if (inQuiz && session) return; // never disturb a question being answered
       render();
     };
     if (window.Account) Account.init();
