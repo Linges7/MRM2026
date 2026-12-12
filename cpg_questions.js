@@ -497,14 +497,17 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "Which statement about lipid testing is supported by the CPG?",
-    "option_a": "Non-fasting samples are acceptable, as the fasting/non-fasting difference is small and does not affect CV risk estimation",
-    "option_b": "A 12-hour fast is required because non-fasting samples overestimate LDL-C enough to change risk category",
-    "option_c": "Apolipoprotein B should be measured routinely in all patients before treatment decisions",
-    "option_d": "Measuring total cholesterol by itself is adequate, without HDL-C, LDL-C or TG",
-    "correct_option": "A",
-    "explanation": "Rationale: Non-fasting lipid testing is acceptable (I,A): the difference between fasting and non-fasting values is small and has no impact on CV risk estimation. TC with its conventional derivatives (HDL-C, LDL-C, TG) is sufficient in most cases; routine apolipoprotein measurement is not needed given cost and limited laboratory availability.\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #1, p. 17.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-qmnrxxv",
+    "question_text": "A medical officer is updating the clinic protocol for lipid testing in line with the Malaysian CPG.\n\nI. Non-fasting samples are acceptable for routine CV risk estimation.\nII. Total cholesterol with its derivatives (HDL-C, LDL-C and TG) is sufficient in most cases.\nIII. Apolipoprotein B should be measured routinely in every patient before treatment decisions.\nIV. A 12-hour fast is mandatory because non-fasting samples misclassify the risk category.\nV. Routine apolipoprotein measurement is not needed given its cost and limited laboratory availability.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and IV only",
+    "option_b": "II, III and V only",
+    "option_c": "I, II and IV only",
+    "option_d": "III, IV and V only",
+    "option_e": "I, II and V only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ Non-fasting testing is acceptable (I,A) · II ✔ TC with HDL-C, LDL-C and TG is enough in most cases · III ✘ Routine ApoB is not required · IV ✘ The fasting/non-fasting difference is small and does not change CV risk estimation · V ✔ Cost and limited availability argue against routine apolipoprotein testing.\nRationale: Non-fasting lipid testing is acceptable (I,A): the difference between fasting and non-fasting values is small and has no impact on CV risk estimation. TC with its conventional derivatives (HDL-C, LDL-C, TG) is sufficient in most cases; routine apolipoprotein measurement is not needed given cost and limited laboratory availability.\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #1, p. 17.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "question_text": "In which situation does non-HDL-C become the primary target of therapy instead of LDL-C?",
@@ -547,14 +550,17 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A patient develops an adverse effect on a statin. According to the CPG, what is the recommended initial approach?",
-    "option_a": "Reduce the dose or stop temporarily, then reintroduce at a lower dose once resolved; discontinue if it recurs",
-    "option_b": "Stop the statin permanently and avoid any future rechallenge with lipid-lowering drugs",
-    "option_c": "Continue the same dose, add coenzyme Q10 and recheck CK in 3 months",
-    "option_d": "Switch immediately to fibrate monotherapy, as fibrates cause fewer muscle effects",
-    "correct_option": "A",
-    "explanation": "Rationale: If an adverse effect occurs, the dose should be reduced or the drug temporarily discontinued. Once symptoms and/or biochemistry normalise, it can be reintroduced at a lower dose. If the adverse effect recurs, the drug is discontinued and an alternative treatment used.\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #7, p. 19.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-q14ruthf",
+    "question_text": "A 58-year-old man with type 2 diabetes started atorvastatin 40 mg three weeks ago and now reports troublesome muscle aches. Which of the following are consistent with the CPG approach to a statin-related adverse effect?\n\nI. Reduce the dose or stop the statin temporarily.\nII. Reintroduce at a lower dose once symptoms and/or biochemistry normalise.\nIII. Stop permanently after a first episode and never rechallenge with any statin.\nIV. If the adverse effect recurs, discontinue the statin and use an alternative treatment.\nV. Continue the same dose and add coenzyme Q10 with review in 3 months.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and V only",
+    "option_b": "II, III and IV only",
+    "option_c": "I, IV and V only",
+    "option_d": "II, III and V only",
+    "option_e": "I, II and IV only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Rechallenge at a lower dose is advised once resolved · IV ✔ Recurrence means discontinue and use an alternative · V ✘ Coenzyme Q10 with unchanged dose is not the CPG approach.\nRationale: If an adverse effect occurs, the dose should be reduced or the drug temporarily discontinued. Once symptoms and/or biochemistry normalise, it can be reintroduced at a lower dose. If the adverse effect recurs, the drug is discontinued and an alternative treatment used.\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #7, p. 19.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "question_text": "Which lipid-lowering combination does the CPG list specifically for statin-intolerant patients?",
@@ -577,11 +583,12 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "An intermediate-risk patient has an ankle-brachial index (ABI) of 1.45. How should this be interpreted according to the CPG?",
-    "option_a": "Normal result; no change in risk category",
-    "option_b": "Borderline; repeat ABI in 5 years",
-    "option_c": "Indicates venous insufficiency rather than arterial disease",
-    "option_d": "Calcified non-compressible vessels, indicating established CVD and a need to upgrade CV risk",
+    "id": "cpg-q7i62q2",
+    "question_text": "A 55-year-old man is classified as intermediate CV risk. He has no symptoms of peripheral arterial disease, but screening shows an ankle-brachial index (ABI) of 1.45. How should the CPG interpret this result?",
+    "option_a": "A supranormal value that excludes arterial disease, so his risk category is left unchanged for now",
+    "option_b": "A borderline reading attributed to venous insufficiency, to be repeated after five years",
+    "option_c": "A normal variant in men over 50 that needs no action unless claudication later develops",
+    "option_d": "Calcified, non-compressible vessels signifying established atherosclerosis, so risk is upgraded",
     "correct_option": "D",
     "explanation": "Rationale: In intermediate-risk patients, an ABI below 0.9 or above 1.40 indicates established atherosclerotic disease. An ABI above 1.4 reflects calcified, non-compressible vessels. Either finding upgrades CV risk, treatment targets and the decision to start pharmacotherapy.\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #10, p. 20.",
     "tag": "CPG Dyslipidaemia 2023"
@@ -607,22 +614,26 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "In patients with eGFR below 60 mL/min/1.73m², the risk of muscle-related symptoms on statins is higher. What does the CPG advise?",
-    "option_a": "Avoid statins entirely",
-    "option_b": "Use ezetimibe monotherapy as first line",
-    "option_c": "Combine the statin with a fibrate to allow a lower statin dose",
-    "option_d": "Start the statin at a lower dose and avoid combination with fibrates",
-    "correct_option": "D",
-    "explanation": "Rationale: With eGFR below 60, muscle-related symptoms are more likely, so statins should be started at a lower dose and the combination with fibrates avoided (IIa,B). Statins (or ezetimibe/simvastatin) are still recommended in non-dialysis CKD stages 3–5.\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #14, p. 21.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-q187ndrj",
+    "question_text": "A 66-year-old man with eGFR 48 mL/min/1.73m² and high CV risk is about to start lipid-lowering therapy. Which statements are consistent with the CPG?\n\nI. Muscle-related symptoms on statins are more likely when eGFR is below 60.\nII. Statins should be started at a lower dose.\nIII. The combination of a statin with a fibrate should be avoided.\nIV. Statins are contraindicated once eGFR falls below 60.\nV. A fibrate should be added so that the statin dose can be kept low.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and V only",
+    "option_b": "I, II and III only",
+    "option_c": "II, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ (IIa,B) · IV ✘ Statins (or ezetimibe/simvastatin) are still recommended in non-dialysis CKD stages 3–5 · V ✘ Fibrate combinations are avoided at eGFR <60.\nRationale: With eGFR below 60, muscle-related symptoms are more likely, so statins should be started at a lower dose and the combination with fibrates avoided (IIa,B). Statins (or ezetimibe/simvastatin) are still recommended in non-dialysis CKD stages 3–5.\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #14, p. 21.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
-    "question_text": "A newly diagnosed hypothyroid patient has an elevated LDL-C. According to the CPG, what is the appropriate approach to lipid-lowering therapy?",
-    "option_a": "Start a statin immediately alongside thyroxine",
-    "option_b": "Treat the hypothyroidism and reassess the lipid profile once euthyroid before starting therapy",
-    "option_c": "Start a fibrate, as statins are contraindicated in hypothyroidism",
-    "option_d": "Lipids need no reassessment, as thyroid disease does not affect lipoproteins",
-    "correct_option": "B",
+    "id": "cpg-qu9o8up",
+    "question_text": "A 49-year-old woman is newly diagnosed with overt hypothyroidism (TSH 42 mU/l, low free T4). Fasting LDL-C is 4.9 mmol/l. She has no other CV risk factors and no prior vascular event. Which approach is consistent with the CPG?",
+    "option_a": "Start a statin today alongside thyroxine, since thyroid replacement never changes the lipid profile at all",
+    "option_b": "Prescribe a fibrate instead of a statin, because statins are contraindicated while TSH is elevated",
+    "option_c": "Disregard the TSH result when planning lipid therapy, as thyroid disease does not alter lipoproteins",
+    "option_d": "Treat the thyroid disorder and repeat the lipid profile once euthyroid, before any lipid-lowering drug",
+    "correct_option": "D",
     "explanation": "Rationale: Treating hypo- or hyperthyroidism can improve lipid abnormalities (I,A), so the lipid profile should be reassessed after the patient becomes euthyroid, before initiating lipid-lowering therapy (I,C).\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #15, p. 21.",
     "tag": "CPG Dyslipidaemia 2023"
   },
@@ -637,14 +648,17 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "Which statement about lipid-lowering therapy in heart failure is consistent with the CPG?",
-    "option_a": "Statins are recommended for all heart failure patients regardless of cause",
-    "option_b": "Statins are contraindicated in heart failure",
-    "option_c": "Statins are recommended in heart failure due to CAD, but not routinely in non-ischaemic heart failure",
-    "option_d": "PCSK9 inhibitors are first line in heart failure",
+    "id": "cpg-qqzqyb4",
+    "question_text": "Two patients with heart failure with reduced ejection fraction are reviewed. Patient 1 has ischaemic cardiomyopathy after a previous MI. Patient 2 has dilated cardiomyopathy with a normal coronary angiogram. Both have LDL-C above target. Which statements fit the CPG?\n\nI. All heart failure patients with coronary artery disease should be on a statin.\nII. Routine cholesterol-lowering therapy is not recommended in non-ischaemic heart failure.\nIII. Statins are contraindicated in any form of heart failure.\nIV. PCSK9 inhibitors are first-line therapy in heart failure.\nV. Statins should be started in the patient with dilated cardiomyopathy and a normal angiogram to lower mortality.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and V only",
+    "option_b": "II, III and IV only",
+    "option_c": "I and II only",
+    "option_d": "I, III and V only",
+    "option_e": "III, IV and V only",
     "correct_option": "C",
-    "explanation": "Rationale: All patients with heart failure due to coronary artery disease should be on statins (IIa,B). Routine cholesterol-lowering therapy is not recommended in non-ischaemic heart failure (IIa,B).\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #13, p. 21.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "explanation": "Statement check: I ✔ · II ✔ (IIa,B) · III ✘ Statins are recommended when heart failure is due to CAD · IV ✘ No such first-line role for PCSK9 inhibitors · V ✘ Routine cholesterol-lowering is not recommended in non-ischaemic HF.\nRationale: All patients with heart failure due to coronary artery disease should be on statins (IIa,B). Routine cholesterol-lowering therapy is not recommended in non-ischaemic heart failure (IIa,B).\nReference: Malaysian CPG Management of Dyslipidaemia 2023 (6th Ed.), Key Recommendation #13, p. 21.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "id": "cpg-q8k1tsa",
@@ -9740,14 +9754,17 @@ const cpgBank = [
     "tag": "CPG Osteoarthritis 2013"
   },
   {
-    "question_text": "A 52-year-old man with type 2 diabetes has a non-fasting lipid profile: TC 8.9 mmol/l, HDL-C 0.8 mmol/l and TG 6.2 mmol/l. The laboratory reports \"LDL-C: calculated\" at 5.3 mmol/l. The GP wants to titrate his statin to an LDL-C target. Friedewald: LDL-C (mmol/l) = TC - HDL-C - TG/2.2 What is the most appropriate interpretation and next step?",
-    "option_a": "Equation is valid at any TG; titrate to the reported LDL-C",
-    "option_b": "Equation fails above TG 4.5; repeat fasting and use non-HDL-C",
-    "option_c": "Equation fails above TG 10; use HDL-C as the target instead",
-    "option_d": "Non-fasting samples are never acceptable; stop the statin",
-    "correct_option": "B",
-    "explanation": "Rationale: The Friedewald equation is not valid when TG exceeds 4.5 mmol/l, so a calculated LDL-C is unreliable here. The CPG says a patient with TG above 4.5 mmol/l should have a repeat lipid panel in the fasting state, and non-HDL-C (TC minus HDL-C, here 8.1 mmol/l) becomes the primary target of therapy. The first answer misapplies the equation, and non-fasting testing is acceptable in general, but fasting is preferred when non-fasting TG is above 4.5 mmol/l (above 2.3 mmol/l in diabetics). Teaching point: TG >4.5 mmol/l: Friedewald LDL-C fails, so repeat fasting and use non-HDL-C as the primary target.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 2.1-2.4; Key Recommendation 5.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-q3cm0j7",
+    "question_text": "A 52-year-old man with type 2 diabetes has a non-fasting lipid profile: TC 8.9 mmol/l, HDL-C 0.8 mmol/l and TG 6.2 mmol/l. The laboratory reports \"LDL-C: calculated\" at 5.3 mmol/l using Friedewald: LDL-C = TC − HDL-C − TG/2.2. The GP wants to titrate his statin to an LDL-C target.\n\nI. Friedewald-calculated LDL-C is unreliable when TG exceeds 4.5 mmol/l.\nII. Non-fasting samples are acceptable for CV risk estimation in general.\nIII. A repeat fasting panel is preferred when non-fasting TG is above 4.5 mmol/l (above 2.3 mmol/l in diabetics).\nIV. Non-HDL-C, here 8.1 mmol/l, becomes the primary target of therapy.\nV. The calculated LDL-C of 5.3 mmol/l is valid at any TG and can guide titration.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II, III and IV",
+    "option_b": "I, III and V only",
+    "option_c": "II, IV and V only",
+    "option_d": "I, II and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✔ TC − HDL-C = 8.1 mmol/l · V ✘ Friedewald fails above TG 4.5 mmol/l.\nRationale: The Friedewald equation is not valid when TG exceeds 4.5 mmol/l, so a calculated LDL-C is unreliable here. The CPG says a patient with TG above 4.5 mmol/l should have a repeat lipid panel in the fasting state, and non-HDL-C (TC minus HDL-C, here 8.1 mmol/l) becomes the primary target of therapy. The first answer misapplies the equation, and non-fasting testing is acceptable in general, but fasting is preferred when non-fasting TG is above 4.5 mmol/l (above 2.3 mmol/l in diabetics). Teaching point: TG >4.5 mmol/l: Friedewald LDL-C fails, so repeat fasting and use non-HDL-C as the primary target.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 2.1-2.4; Key Recommendation 5.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "question_text": "A 58-year-old woman with high cardiovascular risk (target LDL-C ≤1.8 mmol/l) has TG 5.1 mmol/l. Her treating physician wants to use non-HDL-C as the treatment target. What non-HDL-C target corresponds to her LDL-C target?",
@@ -9790,14 +9807,17 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 59-year-old man post-MI takes atorvastatin 40 mg daily with an LDL-C of 1.9 mmol/l (target ≤1.4 mmol/l). He is adherent. His doctor wants to increase the dose to 80 mg. What does the CPG say about the incremental effect of doubling the statin dose versus adding ezetimibe?",
-    "option_a": "Doubling the statin gives about 25% more LDL-C reduction, and ezetimibe gives about 6%",
-    "option_b": "Doubling the statin gives about 6% more reduction; adding ezetimibe 10 mg gives about 25% more",
-    "option_c": "Both give about 6% additional reduction",
-    "option_d": "Doubling the statin gives about 15%, and ezetimibe about 15%",
-    "correct_option": "B",
-    "explanation": "Rationale: Adding ezetimibe 10 mg to any statin dose lowers LDL-C by an additional 25%, which is far greater than the 6% obtained when the statin dose is doubled, because ezetimibe adds dual inhibition (liver production and gut absorption). It can be combined with any dose of statin when targets are not achieved with the maximum tolerated statin. For him the gap is 26% (1.9 to 1.4), so ezetimibe is a more efficient step. Teaching point: Doubling a statin adds ~6% LDL-C lowering. Adding ezetimibe adds ~25%.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.2.1.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-q1jr4ehz",
+    "question_text": "A 59-year-old man post-MI takes atorvastatin 40 mg daily and is adherent. LDL-C is 1.9 mmol/l (target ≤1.4 mmol/l), so a further reduction of about 26% is needed. His doctor is deciding between doubling the statin and adding ezetimibe.\n\nI. Doubling the statin dose lowers LDL-C by only about 6% more.\nII. Adding ezetimibe 10 mg lowers LDL-C by about 25% more.\nIII. Ezetimibe may be used only when the statin is at its lowest available dose.\nIV. For this patient, adding ezetimibe is the more efficient step.\nV. Doubling the statin gives about 25% extra lowering, while ezetimibe gives about 6%.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and IV only",
+    "option_b": "I, III and V only",
+    "option_c": "II, III and IV only",
+    "option_d": "I, IV and V only",
+    "option_e": "II, III and V only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Ezetimibe can be combined with any statin dose when targets are not met on the maximum tolerated dose · IV ✔ · V ✘ The percentages are reversed.\nRationale: Adding ezetimibe 10 mg to any statin dose lowers LDL-C by an additional 25%, which is far greater than the 6% obtained when the statin dose is doubled, because ezetimibe adds dual inhibition (liver production and gut absorption). It can be combined with any dose of statin when targets are not achieved with the maximum tolerated statin. For him the gap is 26% (1.9 to 1.4), so ezetimibe is a more efficient step. Teaching point: Doubling a statin adds ~6% LDL-C lowering. Adding ezetimibe adds ~25%.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.2.1.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "question_text": "A 55-year-old woman with high risk is started on atorvastatin 40 mg. She asks when her blood tests will be done and how often afterwards. Which monitoring plan matches the CPG?",
@@ -9820,24 +9840,30 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 57-year-old man takes simvastatin 40 mg in the morning with coffee and atorvastatin was previously taken in the evening. He asks whether timing matters. Which statement fits the CPG?",
-    "option_a": "Short half-life statins at night; atorvastatin at any time",
-    "option_b": "Statin timing has no effect on any statin",
-    "option_c": "All statins must be taken at bedtime",
-    "option_d": "Atorvastatin must be taken in the morning only",
-    "correct_option": "A",
-    "explanation": "Rationale: Cholesterol is synthesised mostly in the early morning, so statins with shorter half-lives (pravastatin, lovastatin, simvastatin, fluvastatin) should be given in the evening, while long half-life statins (atorvastatin 14 h, rosuvastatin 19 h, pitavastatin 22 h) can be given any time. LDL-C fell 5-8% more when simvastatin was taken in the evening. Teaching point: Short half-life statins (simvastatin, pravastatin, lovastatin) in the evening. Atorvastatin and rosuvastatin any time.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.1.2.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-q9q52qu",
+    "question_text": "A 57-year-old man takes simvastatin 40 mg in the morning. Previously he took atorvastatin in the evening. He asks whether the time of day matters. Which statements fit the CPG?\n\nI. Cholesterol synthesis occurs mostly in the early morning hours.\nII. Shorter half-life statins (simvastatin, pravastatin, lovastatin, fluvastatin) should be given in the evening.\nIII. Long half-life statins such as atorvastatin and rosuvastatin can be given at any time of day.\nIV. All statins lose their effect unless taken at bedtime.\nV. Evening dosing of simvastatin lowered LDL-C by 5–8% more than morning dosing.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II, IV and V only",
+    "option_b": "I, II, III and V only",
+    "option_c": "II, III, IV and V only",
+    "option_d": "I, III, IV and V only",
+    "option_e": "I, II, III and IV only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ (atorvastatin 14 h, rosuvastatin 19 h, pitavastatin 22 h) · IV ✘ Timing matters mainly for short half-life statins · V ✔.\nRationale: Cholesterol is synthesised mostly in the early morning, so statins with shorter half-lives (pravastatin, lovastatin, simvastatin, fluvastatin) should be given in the evening, while long half-life statins (atorvastatin 14 h, rosuvastatin 19 h, pitavastatin 22 h) can be given any time. LDL-C fell 5-8% more when simvastatin was taken in the evening. Teaching point: Short half-life statins (simvastatin, pravastatin, lovastatin) in the evening. Atorvastatin and rosuvastatin any time.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.1.2.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
-    "question_text": "A 49-year-old man with heterozygous familial hypercholesterolaemia and prior MI has LDL-C 3.0 mmol/l on maximal rosuvastatin plus ezetimibe. His physician plans a PCSK9 inhibitor. Which statement is correct?",
-    "option_a": "About 60% lowering; frequent liver failure; avoid in pregnancy",
-    "option_b": "About 60% lowering; subcutaneous every 2-4 weeks; avoid in pregnancy",
-    "option_c": "About 20% lowering; oral daily; safe in pregnancy",
-    "option_d": "About 60% lowering; licensed for children under 8 years",
-    "correct_option": "B",
-    "explanation": "Rationale: Alirocumab and evolocumab lower LDL-C by about 60% on average, added to statins or other therapies. They are given subcutaneously (evolocumab 140 mg every 2 weeks or 420 mg monthly; alirocumab 75-150 mg every 2 weeks or 300 mg monthly). Side effects are mainly injection-site itching and flu-like symptoms, with no adverse liver effects (under 2% had LFTs above 3 x ULN). They cross the placenta, so should not be used in pregnancy, and are not licensed in children. Teaching point: PCSK9 mAbs: ~60% LDL-C reduction, subcutaneous, safe for the liver, avoid in pregnancy.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.3.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-qvo2ecq",
+    "question_text": "A 49-year-old man with heterozygous familial hypercholesterolaemia and a previous MI has LDL-C 3.0 mmol/l on maximal rosuvastatin plus ezetimibe. His physician plans a PCSK9 inhibitor (alirocumab or evolocumab). Which statements are correct?\n\nI. They lower LDL-C by about 60% on average when added to other therapy.\nII. They are given subcutaneously (every 2 weeks or monthly), not orally.\nIII. They frequently cause liver failure and need monthly liver function monitoring.\nIV. They cross the placenta and should not be used in pregnancy.\nV. They are licensed for children under 8 years of age.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and V only",
+    "option_b": "II, III and IV only",
+    "option_c": "I, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "II, III and V only",
+    "correct_option": "D",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Under 2% had LFTs above 3 × ULN; no adverse liver effects · IV ✔ · V ✘ Not licensed in children.\nRationale: Alirocumab and evolocumab lower LDL-C by about 60% on average, added to statins or other therapies. They are given subcutaneously (evolocumab 140 mg every 2 weeks or 420 mg monthly; alirocumab 75-150 mg every 2 weeks or 300 mg monthly). Side effects are mainly injection-site itching and flu-like symptoms, with no adverse liver effects (under 2% had LFTs above 3 x ULN). They cross the placenta, so should not be used in pregnancy, and are not licensed in children. Teaching point: PCSK9 mAbs: ~60% LDL-C reduction, subcutaneous, safe for the liver, avoid in pregnancy.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.3.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "question_text": "A 64-year-old woman with CVD and LDL-C 1.9 mmol/l on statin plus ezetimibe is offered inclisiran. Which statement fits the CPG?",
@@ -9850,14 +9876,17 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 54-year-old man with diabetes on maximally tolerated rosuvastatin has an LDL-C at target but TG 3.4 mmol/l and HDL-C 0.85 mmol/l. A fibrate is considered. He also has an eGFR of 48 ml/min/1.73 m2. Which approach is most appropriate?",
-    "option_a": "A non-gemfibrozil fibrate with a statin may be considered (IIb)",
-    "option_b": "Gemfibrozil with the statin, as the preferred fibrate",
-    "option_c": "Fibrates cut CV events in all secondary prevention trials",
-    "option_d": "Fibrates are first-line in all diabetic patients",
-    "correct_option": "A",
-    "explanation": "Rationale: In diabetics on maximally tolerated statins with low HDL-C (≤0.88) and high TG (≥2.3 mmol/l), fibrates may be considered (IIb,B), though a recent trial (PROMINENT with pemafibrate) was neutral. Gemfibrozil is not recommended in combination with statins because of rhabdomyolysis risk, especially with kidney dysfunction. Doses need adjusting in CKD, and with eGFR below 60 the combination with fibrates should be avoided because muscle symptoms are more likely. Fibrates have not reduced CV events in secondary prevention trials. Teaching point: Avoid gemfibrozil with statins. With eGFR <60, avoid statin-fibrate combinations.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.4; Key Recommendation 14; Table 13.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-qa0vgwf",
+    "question_text": "A 54-year-old man with diabetes is on maximally tolerated rosuvastatin. LDL-C is at target, but TG is 3.4 mmol/l and HDL-C 0.85 mmol/l. His eGFR is 82 mL/min/1.73 m². A fibrate is being considered. Which statements are consistent with the CPG?\n\nI. A fibrate may be considered in diabetics on maximally tolerated statins with TG ≥2.3 mmol/l and HDL-C ≤0.88 mmol/l (IIb,B).\nII. Gemfibrozil is not recommended in combination with a statin because of rhabdomyolysis risk.\nIII. Fibrates have reduced CV events in all secondary prevention trials.\nIV. A recent trial of pemafibrate (PROMINENT) was neutral for CV events.\nV. Fibrates are first-line therapy in every diabetic patient.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and V only",
+    "option_b": "II, III and IV only",
+    "option_c": "I, II and IV only",
+    "option_d": "I, IV and V only",
+    "option_e": "II, III and V only",
+    "correct_option": "C",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Fibrates have not reduced CV events in secondary prevention trials · IV ✔ · V ✘ Statin LDL-C lowering remains the priority.\nRationale: In diabetics on maximally tolerated statins with low HDL-C (≤0.88) and high TG (≥2.3 mmol/l), fibrates may be considered (IIb,B), though a recent trial (PROMINENT with pemafibrate) was neutral. Gemfibrozil is not recommended with statins because of rhabdomyolysis risk. With eGFR below 60, muscle symptoms are more likely and the statin–fibrate combination should be avoided; doses need adjusting in CKD. Fibrates have not reduced CV events in secondary prevention trials. Teaching point: Avoid gemfibrozil with statins. With eGFR <60, avoid statin-fibrate combinations.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.4; Key Recommendation 14; Table 13.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "question_text": "A 67-year-old man with high TG is taking over-the-counter fish oil 4 g/day. He is now found to have palpitations and an irregular pulse. Which statement is consistent with the CPG?",
@@ -9870,54 +9899,61 @@ const cpgBank = [
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 45-year-old man has no symptoms. A routine fasting TG is 14.2 mmol/l. He drinks 5 beers a night and has a BMI of 32 kg/m2. HbA1c is 6.2%. He has no abdominal pain and amylase is normal. Which management best matches the CPG?",
-    "option_a": "Start niacin 3 g/day as the first step",
-    "option_b": "Immediate IV insulin infusion and ICU admission",
-    "option_c": "Repeat fasting TG in 5-14 days, stop alcohol, low-fat diet, statin",
-    "option_d": "Wait for pancreatitis before any treatment",
+    "id": "cpg-q1eizizc",
+    "question_text": "A 45-year-old man has no symptoms. A routine fasting TG is 14.2 mmol/l. He drinks five beers a night and has a BMI of 32 kg/m². HbA1c is 6.2%. He has no abdominal pain and serum amylase is normal. Which management best matches the CPG?",
+    "option_a": "Admit to ICU for an immediate IV insulin infusion because TG above 10 mmol/l is a medical emergency",
+    "option_b": "Start niacin 3 g daily as the first step and defer dietary or alcohol advice to the follow-up visit",
+    "option_c": "Repeat the fasting TG after 5 to 14 days, stop alcohol, give a very low-fat diet and start a statin",
+    "option_d": "Observe without treatment and begin lipid-lowering drugs only if pancreatitis develops",
     "correct_option": "C",
     "explanation": "Rationale: In asymptomatic severe hypertriglyceridaemia (above 10 mmol/l), the CPG advises repeating a fasting TG after 5 days but within 2 weeks, reviewing secondary causes (alcohol, diabetes, drugs), seeking specialist advice if it stays above 10 mmol/l, and dietary modification (very low carbohydrate and a very low-fat diet of 10-15% or less of calories, preferably under 5%), plus avoiding alcohol. A statin is the drug of choice, with fibrate, high-dose omega-3 and/or niacin considered for TG above 5.6. IV insulin is for severe hypertriglyceridaemia with uncontrolled diabetes, and niacin is not routinely recommended. Teaching point: Asymptomatic TG >10 mmol/l: repeat fasting in 5-14 days, find secondary causes, very low fat diet, stop alcohol, statin.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 11.1(B).",
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 38-year-old woman with newly diagnosed type 1 diabetes in diabetic ketoacidosis has a lipaemic blood sample with TG 22 mmol/l. Which treatment does the CPG recommend for severe hypertriglyceridaemia associated with uncontrolled diabetes?",
-    "option_a": "IV insulin infusion, which stimulates lipoprotein lipase",
-    "option_b": "High-dose atorvastatin alone to clear TG in hours",
-    "option_c": "Nicotinic acid 3 g/day as initial therapy",
-    "option_d": "Plasma exchange as the only recommended option",
-    "correct_option": "A",
+    "id": "cpg-q10nsk4k",
+    "question_text": "A 38-year-old woman with newly diagnosed type 1 diabetes presents in diabetic ketoacidosis. Her blood sample is lipaemic with TG 22 mmol/l. Which treatment does the CPG recommend for severe hypertriglyceridaemia associated with uncontrolled diabetes?",
+    "option_a": "High-dose atorvastatin alone, expected to normalise triglyceride within hours",
+    "option_b": "Intravenous insulin infusion, which stimulates lipoprotein lipase and clears triglyceride",
+    "option_c": "Nicotinic acid 3 g daily as the initial therapy, in view of its rapid triglyceride lowering",
+    "option_d": "Plasma exchange as the only recommended option regardless of glycaemic control",
+    "correct_option": "B",
     "explanation": "Rationale: Severe hypertriglyceridaemia with uncontrolled diabetes warrants an IV insulin infusion, because insulin stimulates intravascular lipoprotein lipase and so clears TG faster. TG improves within 2-5 days but may not normalise. Nicotinic acid is not routinely recommended given its limited benefit and the risk of worsening insulin resistance. If pancreatitis is suspected, a fibrate or nicotinic acid can be used, and omega-3 may be safe in the early phase. Teaching point: Severe TG with uncontrolled diabetes: IV insulin. Niacin is not routine.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 11.1(B).",
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 56-year-old man has TG 2.8 mmol/l, HDL-C 0.9 mmol/l and LDL-C 3.4 mmol/l, with high CV risk. What is the primary goal of therapy?",
-    "option_a": "Lowering TG to below 1.7 mmol/l",
-    "option_b": "Raising HDL-C above 1.3 mmol/l with niacin",
-    "option_c": "Lowering LDL-C to target for his risk category",
-    "option_d": "Lowering Lp(a) to below 30 mg/dl",
-    "correct_option": "C",
+    "id": "cpg-qc1huhq",
+    "question_text": "A 56-year-old man has TG 2.8 mmol/l, HDL-C 0.9 mmol/l and LDL-C 3.4 mmol/l, with high CV risk. What is the primary goal of therapy according to the CPG?",
+    "option_a": "Lowering LDL-C to target for his risk category, with lifestyle measures for TG and HDL-C",
+    "option_b": "Reducing TG below 1.7 mmol/l as the principal evidence-based treatment target in his case",
+    "option_c": "Raising HDL-C above 1.3 mmol/l with niacin, since this has improved CV outcomes in trials",
+    "option_d": "Lowering Lp(a) below 30 mg/dl before starting any therapy directed at LDL-C",
+    "correct_option": "A",
     "explanation": "Rationale: In patients with high TG and/or low HDL-C, the primary goal of treatment remains lowering LDL-C to target. TG lowering has not been shown to reduce CV risk, and pharmacological manipulation of HDL-C has not improved CV outcomes. A fasting TG above 1.7 mmol/l is a risk marker but ≤1.7 is not an evidence-based target. Lifestyle changes (weight loss, less simple carbohydrate, exercise, less alcohol) help both TG and HDL-C. Teaching point: High TG or low HDL-C: still treat LDL-C to target first.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Key Recommendation 18; Section 11.2.",
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 60-year-old woman with very high CV risk developed intolerable myalgia on three different statins, with CK normal and symptoms resolving on stopping. Which option does the CPG list for her?",
-    "option_a": "High-dose niacin as the first alternative",
-    "option_b": "No lipid therapy is needed",
-    "option_c": "Ezetimibe, or a PCSK9 inhibitor if very high or high risk",
-    "option_d": "Gemfibrozil as the first alternative",
-    "correct_option": "C",
+    "id": "cpg-qgpf3ji",
+    "question_text": "A 60-year-old woman with very high CV risk developed intolerable myalgia on three different statins. CK was normal and symptoms resolved on stopping each one. Which option does the CPG list for her?",
+    "option_a": "High-dose niacin as the first alternative, as it reduces events in statin-intolerant patients",
+    "option_b": "Gemfibrozil monotherapy as the first alternative to restore her LDL-C target",
+    "option_c": "No lipid-lowering drug, because intolerance to three statins excludes drug therapy",
+    "option_d": "Ezetimibe (with or without bempedoic acid), or a PCSK9 inhibitor given her very high risk",
+    "correct_option": "D",
     "explanation": "Rationale: For statin intolerance, ezetimibe monotherapy is an option (IIa,B), and PCSK9 inhibitors are recommended in very high and high risk patients with statin intolerance (I,A). Ezetimibe plus bempedoic acid is also listed for statin intolerant patients (IIa,B). The approach to adverse effects is to reduce the dose or stop temporarily, reintroduce at a lower dose once normalised, and if it recurs, stop and use an alternative. Teaching point: Statin intolerance: ezetimibe ± bempedoic acid, or a PCSK9 inhibitor in high-risk patients.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Table 6; Key Recommendation 7.",
     "tag": "CPG Dyslipidaemia 2023"
   },
   {
-    "question_text": "A 34-year-old woman with familial hypercholesterolaemia and prior MI asks about her statin because she is planning a pregnancy next year. Which statement is correct?",
-    "option_a": "Avoid; if essential use a hydrophilic statin (rosuvastatin)",
-    "option_b": "Safe at any dose; use a lipophilic statin",
-    "option_c": "Safe throughout pregnancy; start in the third trimester",
-    "option_d": "Avoid; if essential use a lipophilic statin (simvastatin)",
-    "correct_option": "A",
-    "explanation": "Rationale: Statin therapy should be avoided in pregnancy and lactation unless there is a strong clinical indication, and should not be prescribed to women of childbearing potential without adequate contraception. Earlier teratogenicity concerns have not been consistently shown in human studies, and most malformations occurred with lipophilic statins (atorvastatin, lovastatin, simvastatin) rather than hydrophilic ones (pravastatin, rosuvastatin). If indicated, a hydrophilic statin is preferred. PCSK9 antibodies cross the placenta and are avoided. Teaching point: Avoid statins in pregnancy and lactation. If essential, use a hydrophilic statin.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.1.2; Section 12.1.1.",
-    "tag": "CPG Dyslipidaemia 2023"
+    "id": "cpg-q1qbr10z",
+    "question_text": "A 34-year-old woman with familial hypercholesterolaemia and a previous MI asks about her statin because she is planning a pregnancy next year. Which statements are correct according to the CPG?\n\nI. Statins should be avoided in pregnancy and lactation unless there is a strong clinical indication.\nII. Statins should not be prescribed to women of childbearing potential without adequate contraception.\nIII. If a statin is essential, a hydrophilic statin (pravastatin, rosuvastatin) is preferred.\nIV. PCSK9 antibodies do not cross the placenta and can be continued in pregnancy.\nV. A statin may be started in the third trimester because malformation risk is confined to early gestation.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and IV only",
+    "option_b": "II, IV and V only",
+    "option_c": "I, II and V only",
+    "option_d": "III, IV and V only",
+    "option_e": "I, II and III only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ Most malformations were with lipophilic statins (atorvastatin, lovastatin, simvastatin) · IV ✘ PCSK9 antibodies cross the placenta and are avoided · V ✘ Not supported by the CPG.\nRationale: Statin therapy should be avoided in pregnancy and lactation unless there is a strong clinical indication, and should not be prescribed to women of childbearing potential without adequate contraception. Earlier teratogenicity concerns have not been consistently shown in human studies, and most malformations occurred with lipophilic statins (atorvastatin, lovastatin, simvastatin) rather than hydrophilic ones (pravastatin, rosuvastatin). If indicated, a hydrophilic statin is preferred. PCSK9 antibodies cross the placenta and are avoided. Teaching point: Avoid statins in pregnancy and lactation. If essential, use a hydrophilic statin.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Section 7.2.1.2; Section 12.1.1.",
+    "tag": "CPG Dyslipidaemia 2023",
+    "format": "K"
   },
   {
     "question_text": "A 68-year-old man has heart failure with reduced ejection fraction due to dilated cardiomyopathy (normal coronary angiogram) and LDL-C 3.2 mmol/l. A second patient has heart failure due to ischaemic cardiomyopathy. Which statement matches the CPG?",
