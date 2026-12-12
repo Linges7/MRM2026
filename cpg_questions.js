@@ -1429,7 +1429,7 @@ const cpgBank = [
     "option_d": "I, II and IV only",
     "option_e": "III, IV and V only",
     "correct_option": "B",
-    "explanation": "Statement check: I ✔ · II ✔ (Recommendation 1) · III ✔ · IV ✘ Waiting for symptoms misses many at-risk feet · V ✘.\nRationale: Recommendation 1 states that screening for diabetic peripheral neuropathy and PAD is done in all patients at diagnosis and repeated at least annually. About half of patients with peripheral neuropathy are asymptomatic, so waiting for symptoms (B) misses many at-risk feet. C delays PAD screening and D lengthens the interval; neither is in the CPG.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.1; Recommendation 1.",
+    "explanation": "Statement check: I ✔ · II ✔ (Recommendation 1) · III ✔ · IV ✘ Waiting for symptoms misses many at-risk feet · V ✘.\nRationale: Recommendation 1 states that screening for diabetic peripheral neuropathy and PAD is done in all patients at diagnosis and repeated at least annually.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.1; Recommendation 1.",
     "tag": "CPG Diabetic Foot 2018",
     "format": "K"
   },
@@ -1461,7 +1461,7 @@ const cpgBank = [
     "option_c": "Popliteal and dorsalis pedis pulses only, as these cover the main arterial segments",
     "option_d": "Femoral and posterior tibial pulses only, as these are the proximal and distal landmarks",
     "correct_option": "B",
-    "explanation": "Rationale: The CPG states that vascular assessment includes mandatory palpation of the femoral, popliteal, posterior tibial and dorsalis pedis pulses. A, B and C each omit one or two of these four.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Vascular.",
+    "explanation": "Rationale: The CPG states that vascular assessment includes mandatory palpation of the femoral, popliteal, posterior tibial and dorsalis pedis pulses. A, C and D each omit one or two of these four.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Vascular.",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
@@ -1527,7 +1527,7 @@ const cpgBank = [
     "option_d": "I, II and V only",
     "option_e": "III, IV and V only",
     "correct_option": "D",
-    "explanation": "Statement check: I ✔ (sensitivity 87%, specificity 83%) · II ✔ · III ✘ · IV ✘ · V ✔.\nRationale: A positive probe-to-bone test (palpating hard, gritty bone or joint) is a useful modality for assessing osteomyelitis, with sensitivity 87% and specificity 83% against MRI, histopathology or culture. B is wrong because the CPG notes osteomyelitis may be present despite normal inflammatory markers, plain radiographs or probe-to-bone testing. C and D have no basis in the CPG.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Musculoskeletal; Section 2.3(b).",
+    "explanation": "Statement check: I ✔ (sensitivity 87%, specificity 83%) · II ✔ · III ✘ · IV ✘ · V ✔.\nRationale: A positive probe-to-bone test (palpating hard, gritty bone or joint) is a useful modality for assessing osteomyelitis, with sensitivity 87% and specificity 83% against MRI, histopathology or culture.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.2(b), Musculoskeletal; Section 2.3(b).",
     "tag": "CPG Diabetic Foot 2018",
     "format": "K"
   },
@@ -1539,7 +1539,7 @@ const cpgBank = [
     "option_c": "Osteomyelitis cannot coexist with normal inflammatory markers in diabetic patients",
     "option_d": "Radiographic features may not appear until 10 to 21 days after infection onset",
     "correct_option": "D",
-    "explanation": "Rationale: Features of osteomyelitis may not be visible on plain radiographs until 10 to 21 days after the initial infection, so a normal film at day 5 does not exclude it. The CPG also notes osteomyelitis may be present despite normal inflammatory markers, radiographs or probe-to-bone testing, which rules out A and C.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.3(b), Conventional radiography.",
+    "explanation": "Rationale: Features of osteomyelitis may not be visible on plain radiographs until 10 to 21 days after the initial infection, so a normal film at day 5 does not exclude it. The CPG also notes osteomyelitis may be present despite normal inflammatory markers, radiographs or probe-to-bone testing. A normal film or normal inflammatory markers therefore does not exclude osteomyelitis.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.3(b), Conventional radiography.",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
@@ -1561,7 +1561,7 @@ const cpgBank = [
     "option_d": "IV and V only",
     "option_e": "I and II only",
     "correct_option": "E",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✘ · V ✘.\nRationale: CT is useful in chronic osteomyelitis because sequestrum, cloaca and involucrum can be seen. It cannot detect early bone marrow oedema (B), MRI is the primary modality for infection (C), and CT has no additional value over conventional radiography in diagnosing Charcot neuroarthropathy (D).\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.3(b), Computed tomography; Section 7.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✘ · V ✘.\nRationale: CT is useful in chronic osteomyelitis because sequestrum, cloaca and involucrum can be seen.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.3(b), Computed tomography; Section 7.",
     "tag": "CPG Diabetic Foot 2018",
     "format": "K"
   },
@@ -1645,7 +1645,7 @@ const cpgBank = [
     "option_d": "I, IV and V only",
     "option_e": "II, III and IV only",
     "correct_option": "A",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✘ That applies to high-risk feet without an active problem · IV ✔ · V ✘ Antibiotics for presumed cellulitis is the trap.\nRationale: An unexplained hot, red, swollen foot, with or without pain, or suspected acute Charcot neuroarthropathy, is an active diabetic foot problem. These patients should be referred urgently and seen within 24 hours by the multidisciplinary foot care team, which in hospital is led by an orthopaedic surgeon and/or physician and includes rehabilitation physicians. Charcot is easily mistaken for cellulitis, so D is the trap.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.4, Table 1; Section 3; Algorithm A.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ That applies to high-risk feet without an active problem · IV ✔ · V ✘ Antibiotics for presumed cellulitis is the trap.\nRationale: An unexplained hot, red, swollen foot, with or without pain, or suspected acute Charcot neuroarthropathy, is an active diabetic foot problem. These patients should be referred urgently and seen within 24 hours by the multidisciplinary foot care team, which in hospital is led by an orthopaedic surgeon and/or physician and includes rehabilitation physicians.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Section 2.4, Table 1; Section 3; Algorithm A.",
     "tag": "CPG Diabetic Foot 2018",
     "format": "K"
   },
@@ -1854,7 +1854,7 @@ const cpgBank = [
     "option_c": "IV cloxacillin for 2 to 4 weeks, then oral therapy to complete at least 6 weeks",
     "option_d": "Ciprofloxacin alone for 2 weeks, to cover gram-negative bacilli in the bone",
     "correct_option": "C",
-    "explanation": "Rationale: For acute osteomyelitis with no open wound, cloxacillin 2 g IV q6h is preferred (Staphylococcus aureus accounts for about 80%), with initial IV therapy for 2 to 4 weeks followed by oral therapy to complete a minimum of six weeks. B is too short: 3 to 5 days may be enough only if all the infected bone has been removed. C is a mild soft tissue regimen, and D (ciprofloxacin) is for gram-negative bacilli and is too short.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Appendix 9, Osteomyelitis.",
+    "explanation": "Rationale: For acute osteomyelitis with no open wound, cloxacillin 2 g IV q6h is preferred (Staphylococcus aureus accounts for about 80%), with initial IV therapy for 2 to 4 weeks followed by oral therapy to complete a minimum of six weeks.\nReference: Malaysian CPG Management of Diabetic Foot 2018 (2nd Ed.), Appendix 9, Osteomyelitis.",
     "tag": "CPG Diabetic Foot 2018"
   },
   {
@@ -2535,7 +2535,7 @@ const cpgBank = [
     "option_d": "I, II and V only",
     "option_e": "III, IV and V only",
     "correct_option": "D",
-    "explanation": "Statement check: I ✔ (1-year mortality 15–20%) · II ✔ · III ✘ Class II has only slight limitation with ordinary activity · IV ✘ · V ✔ (a true definition, but not hers).\nRationale: NYHA III is marked limitation of physical activity: comfortable at rest, but less than ordinary activity (such as slow level walking) causes symptoms. The CPG attaches a 1-year mortality of 15-20% to this class. A has no limitation. B has only slight limitation with ordinary activity. D means symptoms at rest or with any activity.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 3, Table 9.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Class II has only slight limitation with ordinary activity · IV ✘ Class I has no limitation · V ✔\nRationale: NYHA III is marked limitation of physical activity: comfortable at rest, but less than ordinary activity (such as slow level walking) causes symptoms.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 3, Table 9.",
     "tag": "CPG Heart Failure 2023",
     "format": "K"
   },
@@ -2568,7 +2568,7 @@ const cpgBank = [
     "option_d": "II, III and IV only",
     "option_e": "I, II and IV only",
     "correct_option": "E",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✘ 900 is the 50–75-year threshold · IV ✔ · V ✘.\nRationale: In the emergency setting, NT-proBNP below 300 pg/ml rules out acute HF, and the \"HF possible\" thresholds are age-adjusted: above 450 (under 50 years), above 900 (50-75 years) and above 1,800 (over 75 years). At 81 years, 2,400 exceeds 1,800. A is the threshold for 50-75 year olds. D is the threshold for under-50s. B lies between the rule-out and rule-in values and is not diagnostic.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 6.2; Table 12.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ 900 is the 50–75-year threshold · IV ✔ · V ✘.\nRationale: In the emergency setting, NT-proBNP below 300 pg/ml rules out acute HF, and the \"HF possible\" thresholds are age-adjusted: above 450 (under 50 years), above 900 (50-75 years) and above 1,800 (over 75 years). At 81 years, 2,400 exceeds 1,800.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 6.2; Table 12.",
     "tag": "CPG Heart Failure 2023",
     "format": "K"
   },
@@ -2580,7 +2580,7 @@ const cpgBank = [
     "option_c": "Absence of crepitations, oedema and a raised JVP reliably excludes elevated filling pressures",
     "option_d": "A normal chest radiograph reliably excludes pulmonary congestion in suspected heart failure",
     "correct_option": "B",
-    "explanation": "Rationale: The CPG states that an elevated JVP and a third heart sound are the more specific signs and carry adverse prognostic value. B is wrong because the fourth heart sound reflects atrial contraction, is more frequent in HFpEF and is absent in AF. C is wrong because congestion signs were absent in 42% of patients with PCWP of 22 mmHg or more. D is wrong because about 20% of patients with congestion have a normal chest X-ray.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 6.1; Section 9.1.2.",
+    "explanation": "Rationale: The CPG states that an elevated JVP and a third heart sound are the more specific signs and carry adverse prognostic value. A is wrong because the fourth heart sound reflects atrial contraction, is more frequent in HFpEF and is absent in AF. C is wrong because congestion signs were absent in 42% of patients with PCWP of 22 mmHg or more. D is wrong because about 20% of patients with congestion have a normal chest X-ray.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 6.1; Section 9.1.2.",
     "tag": "CPG Heart Failure 2023"
   },
   {
@@ -2602,7 +2602,7 @@ const cpgBank = [
     "option_d": "I, II and IV only",
     "option_e": "III, IV and V only",
     "correct_option": "A",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Verapamil is negatively inotropic and itself a precipitant · V ✘ Leaves the cause in place.\nRationale: NSAIDs and COX-2 inhibitors cause sodium and water retention and are a recognised precipitant of decompensation (the \"O\" in CHAMPION). The precipitant should be withdrawn and congestion treated with a loop diuretic, with a non-NSAID analgesic strategy arranged. A is wrong because β-blockers are continued unless hypotension or significant bradycardia is present. B is wrong because verapamil is negatively inotropic and itself a precipitant. C leaves the cause in place.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 5 (Table 11); Section 9.2 (precipitants).",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Verapamil is negatively inotropic and itself a precipitant · V ✘ Leaves the cause in place.\nRationale: NSAIDs and COX-2 inhibitors cause sodium and water retention and are a recognised precipitant of decompensation (the \"O\" in CHAMPION). The precipitant should be withdrawn and congestion treated with a loop diuretic, with a non-NSAID analgesic strategy arranged.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 5 (Table 11); Section 9.2 (precipitants).",
     "tag": "CPG Heart Failure 2023",
     "format": "K"
   },
@@ -2611,7 +2611,7 @@ const cpgBank = [
     "question_text": "A 57-year-old man had an anterior myocardial infarction 4 months ago. Echocardiography shows an LVEF of 35%. He has no symptoms and is NYHA class I. Which is the most appropriate pharmacological strategy?",
     "option_a": "An ACE inhibitor alone, adding other classes only if symptoms develop",
     "option_b": "A loop diuretic and digoxin, to prevent future congestion and arrhythmia",
-    "option_c": "An ACE inhibitor, a β-blocker and an SGLT2 inhibitor, started now despite no symptoms",
+    "option_c": "An ACE inhibitor, a β-blocker and an SGLT2 inhibitor, started now",
     "option_d": "No treatment until symptoms develop, with annual echocardiography only",
     "correct_option": "C",
     "explanation": "Rationale: He is Stage B (structural disease, no symptoms). For LVEF below 40% irrespective of symptoms, the evidence supports an ACE-I and β-blocker, and SGLT2 inhibitors reduce HF hospitalisation regardless of diabetes status. A omits two drug classes with evidence. B uses symptomatic or rate-control agents that have no role in asymptomatic LV dysfunction. D is wrong because early treatment prevents progression to overt HF.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 7.2.2; Key Recommendations #2.",
@@ -2646,7 +2646,7 @@ const cpgBank = [
     "option_d": "I, II and IV only",
     "option_e": "III, IV and V only",
     "correct_option": "B",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Too severe · V ✘ Would risk congestion.\nRationale: The CPG recommends individualised fluid intake with a general target of 1-1.5 litres per day when renal function is normal. Evidence for restriction is mixed, and excessive restriction can worsen outcomes, so B is too severe. C ignores the recommendation. D would risk congestion.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.4.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Too severe · V ✘ Would risk congestion.\nRationale: The CPG recommends individualised fluid intake with a general target of 1-1.5 litres per day when renal function is normal.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.4.",
     "tag": "CPG Heart Failure 2023",
     "format": "K"
   },
@@ -2656,9 +2656,9 @@ const cpgBank = [
     "option_a": "Wait for the routine appointment in 3 months, as the swelling is only mild at present",
     "option_b": "Stop the diuretic because ankle swelling is unrelated to her fluid status",
     "option_c": "Double the β-blocker dose to improve cardiac output and reduce the swelling",
-    "option_d": "Adjust furosemide with temporary fluid restriction until dry weight returns, and seek help if no response",
+    "option_d": "Self-adjust furosemide with fluid restriction, and seek help if no response",
     "correct_option": "D",
-    "explanation": "Rationale: A weight gain of more than 2 kg in 3 days is a sign of worsening HF. The CPG advises educated patients to self-adjust their diuretic with fluid restriction until dry weight is regained, and to seek medical help immediately if symptoms worsen or they fail to respond. A delays care. B removes the treatment for fluid overload. D adds negative inotropy to a congested patient.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.1; Section 10.1.1.",
+    "explanation": "Rationale: A weight gain of more than 2 kg in 3 days is a sign of worsening HF. The CPG advises educated patients to self-adjust their diuretic with fluid restriction until dry weight is regained, and to seek medical help immediately if symptoms worsen or they fail to respond. A delays care. B removes the treatment for fluid overload. C adds negative inotropy to a congested patient.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.1; Section 10.1.1.",
     "tag": "CPG Heart Failure 2023"
   },
   {
@@ -2670,7 +2670,7 @@ const cpgBank = [
     "option_d": "III and V only",
     "option_e": "IV and V only",
     "correct_option": "C",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Function did not clearly improve in most studies · IV ✘ Aerobic exercise is encouraged in NYHA I–III · V ✘ HIIT gave no advantage.\nRationale: Exercise training is safe in stable HF and in HFrEF reduces overall and HF-specific hospitalisations, with better HRQoL and exercise capacity. B is wrong because cardiac function did not obviously improve in most studies, though some small studies showed reverse remodelling. C is wrong because aerobic exercise is encouraged in NYHA I-III. D is wrong because HIIT gave no advantage over guideline-based exercise in HFpEF.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.2; Section 13.3.1.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Function did not clearly improve in most studies · IV ✘ Aerobic exercise is encouraged in NYHA I–III · V ✘ HIIT gave no advantage.\nRationale: Exercise training is safe in stable HF and in HFrEF reduces overall and HF-specific hospitalisations, with better HRQoL and exercise capacity.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.2; Section 13.3.1.",
     "tag": "CPG Heart Failure 2023",
     "format": "K"
   },
@@ -2682,7 +2682,7 @@ const cpgBank = [
     "option_c": "Stop bisoprolol to improve erectile function, since the prognostic loss is small",
     "option_d": "Use traditional potency herbs instead of prescription medicines for erectile function",
     "correct_option": "A",
-    "explanation": "Rationale: Nitrates interact dangerously with PDE-5 inhibitors. β-blockers may contribute to erectile dysfunction, but patients should remain adherent because of their prognostic benefit. The CPG also warns against traditional potency enhancers. A, C and D each carry avoidable risk.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.2.1.6.",
+    "explanation": "Rationale: Nitrates interact dangerously with PDE-5 inhibitors. β-blockers may contribute to erectile dysfunction, but patients should remain adherent because of their prognostic benefit. The CPG also warns against traditional potency enhancers. B, C and D each carry avoidable risk.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.2.1.6.",
     "tag": "CPG Heart Failure 2023"
   },
   {
@@ -2694,7 +2694,7 @@ const cpgBank = [
     "option_d": "I and II only",
     "option_e": "IV and V only",
     "correct_option": "D",
-    "explanation": "Statement check: I ✔ (LVEF <30% or NYHA III–IV) · II ✔ · III ✘ · IV ✘ · V ✘.\nRationale: Patients with LVEF below 30% or NYHA III-IV should be advised against pregnancy because of high maternal mortality. Tier I methods (permanent sterilisation and long-acting reversible contraception) have typical-use failure rates below 1% and are recommended in women with cardiovascular disease. A contradicts the advice. B relies on a method with a higher typical-use failure rate. C delays counselling that should begin early.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.2.1.6.",
+    "explanation": "Statement check: I ✔ (LVEF <30% or NYHA III–IV) · II ✔ Tier I failure rate is below 1% · III ✘ Condoms alone fail more often · IV ✘ · V ✘ Counselling should begin early\nRationale: Patients with LVEF below 30% or NYHA III-IV should be advised against pregnancy because of high maternal mortality. Tier I methods (permanent sterilisation and long-acting reversible contraception) have typical-use failure rates below 1% and are recommended in women with cardiovascular disease.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 8.2.1.6.",
     "tag": "CPG Heart Failure 2023",
     "format": "K"
   },
@@ -2798,7 +2798,7 @@ const cpgBank = [
     "option_d": "III, IV and V only",
     "option_e": "I, II and III only",
     "correct_option": "E",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ It did not reduce CV death · V ✘.\nRationale: In HF, iron deficiency is ferritin below 100 ng/ml, or ferritin 100-299 ng/ml with transferrin saturation below 20%. He meets the second definition. In hospitalised patients with HF, intravenous iron improved symptoms and reduced HF hospitalisation but did not reduce cardiovascular death. A and D apply the first criterion only. C overstates the benefit.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 9.3.1.4.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ It did not reduce CV death · V ✘.\nRationale: In HF, iron deficiency is ferritin below 100 ng/ml, or ferritin 100-299 ng/ml with transferrin saturation below 20%. He meets the second definition. In hospitalised patients with HF, intravenous iron improved symptoms and reduced HF hospitalisation but did not reduce cardiovascular death.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 9.3.1.4.",
     "tag": "CPG Heart Failure 2023",
     "format": "K"
   },
@@ -2813,33 +2813,38 @@ const cpgBank = [
     "tag": "CPG Heart Failure 2023"
   },
   {
+    "id": "cpg-q4dbtq6",
     "question_text": "A 63-year-old woman with HFrEF starts ramipril. Baseline creatinine is 98 umol/L. At day 10 it is 121 umol/L. Potassium is 5.1 mmol/L, BP is 112/70 mmHg and she feels well. What is the most appropriate action?",
-    "option_a": "Stop ramipril",
-    "option_b": "Halve the dose of ramipril",
-    "option_c": "Continue ramipril and monitor renal function periodically",
-    "option_d": "Add a potassium binder and stop ramipril",
+    "option_a": "Stop ramipril immediately, as a creatinine rise signals ACE inhibitor intolerance",
+    "option_b": "Halve the ramipril dose and repeat renal function only after 3 months",
+    "option_c": "Continue ramipril and recheck creatinine and potassium in 1 to 2 weeks",
+    "option_d": "Stop ramipril and start a potassium binder together with a loop diuretic",
     "correct_option": "C",
-    "explanation": "Rationale: Creatinine may rise by up to 30% (or eGFR fall by 25%) at 7-14 days after starting an ACE-I or ARB. No dose change is needed if the rise stabilises below 30% and potassium is below 5.5 mmol/L. Her rise is 23% with potassium of 5.1. Other causes of deterioration should be excluded, and renal function should be monitored regularly.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.2.1.",
+    "explanation": "Rationale: Creatinine may rise by up to 30% (or eGFR fall by 25%) at 7–14 days after starting an ACE-I or ARB. No dose change is needed if the rise stabilises below 30% and potassium is below 5.5 mmol/L. Her rise is 23% with potassium of 5.1, so therapy continues with regular monitoring after excluding other causes of deterioration. Stopping or halving the drug, or adding a binder, treats a problem she does not have.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.2.1.",
     "tag": "CPG Heart Failure 2023"
   },
   {
-    "question_text": "A 54-year-old man with NYHA III HFrEF takes ramipril, bisoprolol, spironolactone and dapagliflozin. His clinic BP is 96/60 mmHg. His doctor considers switching to sacubitril/valsartan. Which is the most appropriate plan?",
-    "option_a": "Continue ramipril because ARNI should not be started when SBP is below 100 mmHg",
-    "option_b": "Stop ramipril today and start sacubitril/valsartan tomorrow",
-    "option_c": "Add sacubitril/valsartan to ramipril",
-    "option_d": "Stop ramipril, wait 36 hours, then start sacubitril/valsartan 49/51 mg",
-    "correct_option": "A",
-    "explanation": "Rationale: ARNI should not be initiated if SBP is below 100 mmHg. B and C are unsafe: an ACE-I must be stopped at least 36 hours before ARNI, and the two must never be combined (angioedema). D respects the washout but ignores the blood pressure limit. (Once on ARNI, NT-proBNP rather than BNP should be used, as BNP may be spuriously raised.)\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.2.2.",
-    "tag": "CPG Heart Failure 2023"
+    "id": "cpg-q1j0xt31",
+    "question_text": "A 54-year-old man with NYHA III HFrEF takes ramipril, bisoprolol, spironolactone and dapagliflozin. His clinic BP is 96/60 mmHg and his doctor is considering a switch to sacubitril/valsartan. Which statements are correct?\n\nI. ARNI should not be initiated when systolic BP is below 100 mmHg.\nII. An ACE inhibitor must be stopped at least 36 hours before starting ARNI.\nIII. Sacubitril/valsartan may be added to ramipril for additive benefit.\nIV. Once on ARNI, NT-proBNP rather than BNP should be used to monitor HF.\nV. Sacubitril/valsartan can be started the morning after the last ramipril dose.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and V only",
+    "option_b": "II, III and IV only",
+    "option_c": "I, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "D",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Combining them risks angioedema · IV ✔ BNP may be spuriously raised · V ✘ The washout is 36 hours.\nRationale: At 96/60 mmHg ARNI should not be started, so ramipril continues for now. The 36-hour ACE-I washout and the ban on combining the two drugs both exist to prevent angioedema.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.2.2.",
+    "tag": "CPG Heart Failure 2023",
+    "format": "K"
   },
   {
+    "id": "cpg-q17tti6r",
     "question_text": "A pharmacist notes that a patient with HFrEF has been prescribed metoprolol tartrate. Which statement is correct?",
-    "option_a": "Metoprolol tartrate is the evidence-based formulation in HF",
-    "option_b": "The evidence-based formulation is metoprolol succinate, which is unavailable in Malaysia; only the tartrate form is available",
-    "option_c": "Nebivolol reduces all-cause mortality in HFrEF",
-    "option_d": "β-blockers are only indicated in NYHA III-IV",
-    "correct_option": "B",
-    "explanation": "Rationale: The CPG footnote states that the evidence-based form of metoprolol in HF is succinate (CR/XL), which is not available in Malaysia; only metoprolol tartrate is. Bisoprolol and carvedilol are the other evidence-based agents. C is wrong because nebivolol reduced the composite of all-cause mortality and CV hospitalisation, not all-cause mortality alone. D is wrong because β-blockers improve outcomes regardless of NYHA class.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.3; Table 3 footnotes.",
+    "option_a": "Metoprolol tartrate has the same outcome evidence as succinate in HFrEF",
+    "option_b": "Nebivolol has been shown to reduce all-cause mortality alone in HFrEF",
+    "option_c": "β-blockers are indicated only once the patient reaches NYHA class III or IV",
+    "option_d": "Succinate is the evidence-based form, but only tartrate is available in Malaysia",
+    "correct_option": "D",
+    "explanation": "Rationale: The CPG footnote states that the evidence-based form of metoprolol in HF is succinate (CR/XL), which is not available in Malaysia; only tartrate is. Bisoprolol and carvedilol are the other evidence-based agents. Nebivolol reduced the composite of all-cause mortality and CV hospitalisation, not all-cause mortality alone, and β-blockers improve outcomes regardless of NYHA class.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.3; Table 3 footnotes.",
     "tag": "CPG Heart Failure 2023"
   },
   {
@@ -2853,14 +2858,17 @@ const cpgBank = [
     "tag": "CPG Heart Failure 2023"
   },
   {
-    "question_text": "A 59-year-old non-diabetic man with HFrEF starts dapagliflozin 10 mg daily. At 2 weeks eGFR has fallen from 62 to 56 ml/min/1.73m2. He is well, euvolaemic and normotensive. What is the most appropriate management?",
-    "option_a": "Continue dapagliflozin and monitor renal function",
-    "option_b": "Stop dapagliflozin",
-    "option_c": "Halve the dose",
-    "option_d": "Replace it with a thiazide diuretic",
-    "correct_option": "A",
-    "explanation": "Rationale: A modest initial fall in eGFR is expected and should not lead to discontinuation, because SGLT2 inhibitors are renoprotective in the long term. The benefit in HFrEF applies irrespective of diabetes status. B and C are unnecessary. D has no role in this context.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.5.",
-    "tag": "CPG Heart Failure 2023"
+    "id": "cpg-qwm0u1a",
+    "question_text": "A 59-year-old non-diabetic man with HFrEF starts dapagliflozin 10 mg daily. At 2 weeks his eGFR has fallen from 62 to 56 ml/min/1.73m2. He is well, euvolaemic and normotensive. Which statements are correct?\n\nI. A modest initial fall in eGFR is expected after starting an SGLT2 inhibitor.\nII. Dapagliflozin should be continued with renal function monitored.\nIII. The benefit in HFrEF applies irrespective of diabetes status.\nIV. The dose should be halved.\nV. A thiazide diuretic should replace the SGLT2 inhibitor.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and IV only",
+    "option_b": "II, IV and V only",
+    "option_c": "III, IV and V only",
+    "option_d": "I, IV and V only",
+    "option_e": "I, II and III only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ · V ✘.\nRationale: A modest initial eGFR dip should not lead to discontinuation, because SGLT2 inhibitors are renoprotective in the long term. Dose reduction and substitution with a thiazide are unnecessary.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.5.",
+    "tag": "CPG Heart Failure 2023",
+    "format": "K"
   },
   {
     "question_text": "A heart failure clinic reviews which patients with HFrEF should have ivabradine added.\n\nI. Ivabradine reduced CV death and HF hospitalisation in patients still symptomatic on optimal therapy with LVEF of 35% or less.\nII. Ivabradine is effective in atrial fibrillation with a resting rate above 90/min.\nIII. It is indicated for LVEF up to 45% in NYHA II without a recent HF admission.\nIV. Target or maximally tolerated beta-blocker doses should be pursued first.\nV. The patient must be in sinus rhythm with a heart rate of 70/min or more.\n\nWhich of the following statements are correct?",
@@ -2875,14 +2883,17 @@ const cpgBank = [
     "format": "K"
   },
   {
-    "question_text": "Which statement about digoxin in HF is most accurate?",
-    "option_a": "It improves survival in HFrEF",
-    "option_b": "It may reduce hospitalisation in symptomatic HFrEF despite optimal therapy, but has no survival benefit",
-    "option_c": "A loading dose is required in chronic HF",
-    "option_d": "Serum levels should be used to titrate the dose",
-    "correct_option": "B",
-    "explanation": "Rationale: Digoxin may be considered to relieve symptoms and lower hospitalisation in symptomatic HFrEF already on ACE-I/ARB, β-blocker and MRA, but it has no survival benefit. A is wrong. C is wrong because no loading dose is required in chronic HF. D is wrong because levels are used to assess toxicity, not to guide dose adjustment; target levels are low (0.5-0.8 ng/ml).\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.9.",
-    "tag": "CPG Heart Failure 2023"
+    "id": "cpg-qv2kh8d",
+    "question_text": "A 66-year-old man with symptomatic HFrEF remains breathless despite an ACE inhibitor, a β-blocker and an MRA. Digoxin is being considered. Which statements are correct?\n\nI. Digoxin may reduce hospitalisation in symptomatic HFrEF despite optimal therapy.\nII. Digoxin has no survival benefit.\nIII. A loading dose is required in chronic HF.\nIV. Serum levels are used chiefly to assess toxicity, with a low target of 0.5 to 0.8 ng/ml.\nV. Digoxin improves survival in HFrEF.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and IV only",
+    "option_b": "I, III and V only",
+    "option_c": "II, III and IV only",
+    "option_d": "I, IV and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ No loading dose is needed · IV ✔ · V ✘.\nRationale: Digoxin may be considered to relieve symptoms and lower hospitalisation in symptomatic HFrEF already on an ACE-I/ARB, β-blocker and MRA, but it has no survival benefit. Levels assess toxicity rather than guide dose titration.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.9.",
+    "tag": "CPG Heart Failure 2023",
+    "format": "K"
   },
   {
     "question_text": "A 66-year-old man with HFrEF (LVEF 28%) has persistent AF with a controlled ventricular rate of 76/min. He had an HF hospitalisation 4 months ago and remains NYHA III on an ACE inhibitor, maximally tolerated bisoprolol, spironolactone and dapagliflozin. Which additional agent may be considered to reduce cardiovascular death or HF hospitalisation?",
@@ -2915,13 +2926,14 @@ const cpgBank = [
     "tag": "CPG Heart Failure 2023"
   },
   {
+    "id": "cpg-q1nnu40e",
     "question_text": "A 54-year-old man with HFrEF (LVEF 30%) has had symptomatic AF with palpitations for 5 months. He is already on optimal medical therapy. Which is the most appropriate approach?",
-    "option_a": "Rate control with verapamil",
-    "option_b": "Rhythm control using amiodarone or catheter ablation",
-    "option_c": "Flecainide for rhythm control",
-    "option_d": "Digoxin as monotherapy for rate control",
+    "option_a": "Rate control with verapamil, which also helps blood pressure",
+    "option_b": "Rhythm control with amiodarone or catheter ablation, as AF is under a year",
+    "option_c": "Flecainide for rhythm control, as it is the most effective antiarrhythmic",
+    "option_d": "Digoxin monotherapy for rate control, as it is safe in HFrEF",
     "correct_option": "B",
-    "explanation": "Rationale: In AF of under 1 year's duration, rhythm control is preferred. Amiodarone is the preferable antiarrhythmic in HFrEF because others are associated with worse outcomes, and catheter ablation has a higher chance of rhythm control than drugs and is more beneficial when done within 1 year of AF diagnosis. A is wrong because verapamil should be avoided in HFrEF. C is wrong because most other antiarrhythmics are contraindicated in HF. D is wrong because digoxin alone was associated with increased mortality.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.11.1; Section 14.4.1.3.",
+    "explanation": "Rationale: In AF of under 1 year, rhythm control is preferred. Amiodarone is the preferable antiarrhythmic in HFrEF, and catheter ablation has a higher chance of rhythm control than drugs and is more beneficial within 1 year of AF diagnosis. Verapamil should be avoided in HFrEF, most other antiarrhythmics (including flecainide) are contraindicated in HF, and digoxin alone was associated with increased mortality.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.1.11.1; Section 14.4.1.3.",
     "tag": "CPG Heart Failure 2023"
   },
   {
@@ -2935,14 +2947,17 @@ const cpgBank = [
     "tag": "CPG Heart Failure 2023"
   },
   {
-    "question_text": "A 58-year-old man had an anterior myocardial infarction 5 weeks ago, treated with PCI. His LVEF is 28% and he is NYHA II on optimal medical therapy. There has been no ventricular arrhythmia. Which statement about ICD implantation is most appropriate?",
-    "option_a": "Implant an ICD now because the LVEF is 35% or less",
-    "option_b": "Implant a CRT-D now",
-    "option_c": "Continue optimal medical therapy and reassess LVEF at least 40 days after MI and 3 months after revascularisation",
-    "option_d": "An ICD is never indicated after myocardial infarction",
-    "correct_option": "C",
-    "explanation": "Rationale: For primary prevention in ischaemic cardiomyopathy, ICD is considered at least 40 days after MI and at least 3 months after revascularisation, with LVEF of 35% or less and NYHA II-III. He is only 5 weeks post-MI, so the LVEF should be reassessed on optimal therapy first. A ignores the timing. B has no indication (no wide QRS is stated). D is wrong because ICD is Class I in the right setting.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.3.2.",
-    "tag": "CPG Heart Failure 2023"
+    "id": "cpg-q7d8z5",
+    "question_text": "A 58-year-old man had an anterior myocardial infarction 5 weeks ago, treated with PCI. His LVEF is 28% and he is NYHA II on optimal medical therapy, with no ventricular arrhythmia. Which statements about ICD implantation are correct?\n\nI. For primary prevention in ischaemic cardiomyopathy, an ICD is considered at least 40 days after MI and at least 3 months after revascularisation.\nII. The usual criteria are LVEF of 35% or less with NYHA II to III symptoms.\nIII. He qualifies for an ICD today because his LVEF is below 35%.\nIV. He should continue optimal therapy and have his LVEF reassessed first.\nV. An ICD is never indicated after myocardial infarction.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and III only",
+    "option_b": "I, II and IV only",
+    "option_c": "II, III and V only",
+    "option_d": "I, III and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ He is only 5 weeks post-MI · IV ✔ · V ✘.\nRationale: He is only 5 weeks post-MI, so LVEF should be reassessed on optimal therapy before an ICD is considered. ICD is a Class I recommendation in the right setting, and CRT-D has no indication without a wide QRS.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 10.3.2.",
+    "tag": "CPG Heart Failure 2023",
+    "format": "K"
   },
   {
     "question_text": "Which patient with HFrEF on optimal medical therapy is most likely to benefit from cardiac resynchronisation therapy?",
@@ -2955,24 +2970,28 @@ const cpgBank = [
     "tag": "CPG Heart Failure 2023"
   },
   {
+    "id": "cpg-qd99581",
     "question_text": "A 69-year-old non-diabetic, obese woman has HFpEF with an LVEF of 60% and two HF admissions in the past year. She is hypertensive and now euvolaemic on a loop diuretic. Which drug class has the strongest guideline support to reduce HF hospitalisation and cardiovascular mortality?",
-    "option_a": "β-blocker",
-    "option_b": "ACE inhibitor",
-    "option_c": "Digoxin",
-    "option_d": "SGLT2 inhibitor",
-    "correct_option": "D",
-    "explanation": "Rationale: SGLT2 inhibitors are the only class with Class I, A support in HFpEF, reducing HF hospitalisation and CV mortality regardless of diabetes. A is wrong because there are no good data showing β-blocker benefit in HFpEF. B has only Class IIb support (reduced hospitalisation, no mortality benefit). C has no role in HFpEF.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 13.3.3.",
+    "option_a": "An SGLT2 inhibitor, with Class I evidence in HFpEF",
+    "option_b": "A β-blocker, which has convincing outcome data in HFpEF",
+    "option_c": "An ACE inhibitor, which lowers both admissions and mortality in HFpEF",
+    "option_d": "Digoxin, to reduce hospitalisation in sinus rhythm HFpEF",
+    "correct_option": "A",
+    "explanation": "Rationale: SGLT2 inhibitors are the only class with Class I, A support in HFpEF, reducing HF hospitalisation and CV mortality regardless of diabetes. There are no good data showing β-blocker benefit in HFpEF, ACE inhibitors have only Class IIb support (reduced hospitalisation without mortality benefit), and digoxin has no role.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 13.3.3.",
     "tag": "CPG Heart Failure 2023"
   },
   {
-    "question_text": "A 52-year-old woman with dilated cardiomyopathy had an LVEF of 28% 18 months ago. It is now 54%. She is asymptomatic and asks to stop all her medication. What is the most appropriate advice?",
-    "option_a": "Stop all HF medication because she has recovered",
-    "option_b": "Continue the foundational HF medications because symptoms and LV dysfunction can relapse if treatment is withdrawn",
-    "option_c": "Stop only the SGLT2 inhibitor and MRA",
-    "option_d": "Stop all medication and repeat the echocardiogram in 5 years",
-    "correct_option": "B",
-    "explanation": "Rationale: In HFimpEF, LV structural abnormalities do not fully normalise, and symptoms, biomarkers and LV dysfunction can relapse if HF treatment is withdrawn. Foundational medications should be continued (Class IIa, B). A, C and D all withdraw therapy that is preventing relapse.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 12; Section 4.4.",
-    "tag": "CPG Heart Failure 2023"
+    "id": "cpg-q8rdl5m",
+    "question_text": "A 52-year-old woman with dilated cardiomyopathy had an LVEF of 28% 18 months ago. It is now 54% and she is asymptomatic. She asks to stop all her medication. Which statements are correct?\n\nI. Her LV structure has fully normalised, so treatment is no longer needed.\nII. Symptoms, biomarkers and LV dysfunction can relapse if HF treatment is withdrawn.\nIII. In HFimpEF, LV structural abnormalities do not fully normalise.\nIV. Foundational HF medications should be continued (Class IIa, B).\nV. Only the SGLT2 inhibitor and MRA should be stopped.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and III only",
+    "option_b": "I, IV and V only",
+    "option_c": "II, III and IV only",
+    "option_d": "II, IV and V only",
+    "option_e": "I, III and V only",
+    "correct_option": "C",
+    "explanation": "Statement check: I ✘ · II ✔ · III ✔ · IV ✔ · V ✘.\nRationale: Recovered LVEF does not mean cure. Because relapse is possible after withdrawal, foundational therapy continues, and stopping any part of it removes protection.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 12; Section 4.4.",
+    "tag": "CPG Heart Failure 2023",
+    "format": "K"
   },
   {
     "question_text": "A 63-year-old man with type 2 diabetes and NYHA III HFrEF has worsening ankle oedema. His eGFR is 58 ml/min/1.73m2. Which of his glucose-lowering drugs should be avoided?",
@@ -2995,23 +3014,25 @@ const cpgBank = [
     "tag": "CPG Heart Failure 2023"
   },
   {
+    "id": "cpg-qz0v0nt",
     "question_text": "A 27-year-old woman at 26 weeks' gestation has dilated cardiomyopathy (LVEF 32%) with congestion. Before pregnancy she took ramipril, spironolactone and metoprolol tartrate. Which regimen is the most appropriate?",
-    "option_a": "Continue ramipril and spironolactone",
-    "option_b": "Stop ramipril and spironolactone, continue metoprolol, and add furosemide for congestion",
-    "option_c": "Switch ramipril to sacubitril/valsartan",
-    "option_d": "Add dapagliflozin and ivabradine",
-    "correct_option": "B",
-    "explanation": "Rationale: Diuretics are first line for fluid overload, β-blockers can be used cautiously (metoprolol most commonly), and digoxin and nitrates/hydralazine are acceptable. ACE-I, ARB, ARNI, MRA, SGLT2 inhibitors and ivabradine are contraindicated in pregnancy. A, C and D each include contraindicated drugs.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 14.7.3.",
+    "option_a": "Continue ramipril and spironolactone, adding furosemide only if congestion worsens",
+    "option_b": "Switch ramipril to sacubitril/valsartan, which is safer than ACE inhibitors in pregnancy",
+    "option_c": "Stop ramipril and spironolactone; continue metoprolol and add furosemide for congestion",
+    "option_d": "Add dapagliflozin and ivabradine to metoprolol to optimise therapy in pregnancy",
+    "correct_option": "C",
+    "explanation": "Rationale: Diuretics are first line for fluid overload, β-blockers can be used cautiously (metoprolol most commonly), and digoxin and nitrates/hydralazine are acceptable. ACE-I, ARB, ARNI, MRA, SGLT2 inhibitors and ivabradine are contraindicated in pregnancy, so each of the other regimens includes contraindicated drugs.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 14.7.3.",
     "tag": "CPG Heart Failure 2023"
   },
   {
-    "question_text": "A 49-year-old woman with HER2-positive breast cancer is scheduled for doxorubicin followed by trastuzumab. She has hypertension. Her baseline echocardiographic LVEF is 48%. What is the most appropriate approach?",
-    "option_a": "Withhold all cardiotoxic chemotherapy permanently",
-    "option_b": "Proceed without cardiology input because LVEF is above 45%",
-    "option_c": "Start digoxin prophylactically",
-    "option_d": "Refer to cardiology, optimise blood pressure, consider cardioprotection and arrange regular echocardiographic surveillance",
-    "correct_option": "D",
-    "explanation": "Rationale: A pre-treatment LVEF below 50% warrants cardiology referral. Cardiovascular risk factors should be treated, cardioprotection with a β-blocker, MRA and/or ACE-I/ARB can be considered when LVEF is below 50%, and echocardiography should be repeated, for example 3-monthly. A is wrong because withholding is a last resort (LVEF below 45% for anthracycline, below 40% for anti-HER2 therapy). B ignores the referral threshold. C has no role.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 14.5.1.",
+    "id": "cpg-qlcjwjt",
+    "question_text": "A 49-year-old woman with HER2-positive breast cancer is scheduled for doxorubicin followed by trastuzumab. She has hypertension and a baseline echocardiographic LVEF of 48%. What is the most appropriate approach?",
+    "option_a": "Withhold anthracycline permanently because the baseline LVEF is below 50%",
+    "option_b": "Refer to cardiology, treat BP, consider cardioprotection and repeat echocardiography",
+    "option_c": "Proceed without cardiology input, as LVEF is above the 45% cut-off for withholding",
+    "option_d": "Start prophylactic digoxin to protect the myocardium during doxorubicin therapy",
+    "correct_option": "B",
+    "explanation": "Rationale: A pre-treatment LVEF below 50% warrants cardiology referral. Cardiovascular risk factors should be treated, cardioprotection with a β-blocker, MRA and/or ACE-I/ARB can be considered, and echocardiography should be repeated, for example 3-monthly. Withholding is a last resort (LVEF below 45% for anthracycline, below 40% for anti-HER2 therapy), and digoxin has no cardioprotective role.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 14.5.1.",
     "tag": "CPG Heart Failure 2023"
   },
   {
@@ -3035,14 +3056,17 @@ const cpgBank = [
     "tag": "CPG Heart Failure 2023"
   },
   {
-    "question_text": "A 58-year-old man with HFrEF and an ICD is referred to a cardiac rehabilitation programme. Which advice is most appropriate?",
-    "option_a": "An ICD is a contraindication to cardiac rehabilitation",
-    "option_b": "Heavy overhead resistance training is encouraged",
-    "option_c": "Rehabilitation must be home-based only",
-    "option_d": "Rehabilitation is safe and beneficial, but pronounced arm-shoulder movements should be avoided",
+    "id": "cpg-qpvfk9n",
+    "question_text": "A 58-year-old man with HFrEF and an ICD is referred to a cardiac rehabilitation programme. Which statements are correct?\n\nI. Rehabilitation is safe and beneficial in HF patients with ICD and CRT devices.\nII. An ICD is a contraindication to cardiac rehabilitation.\nIII. Pronounced arm-shoulder movements should be avoided because they may provoke an ICD discharge.\nIV. Heavy overhead resistance training is encouraged.\nV. Home-based programmes suit stable patients, while centre-based rehabilitation is preferred initially for severe symptoms.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and IV only",
+    "option_b": "II, III and IV only",
+    "option_c": "I, IV and V only",
+    "option_d": "I, III and V only",
+    "option_e": "II, IV and V only",
     "correct_option": "D",
-    "explanation": "Rationale: CR in HF patients with ICD and CRT devices is safe and beneficial. Pronounced arm-shoulder movements should be avoided because they may lead to an ICD discharge and loss of consciousness. A is wrong. B contradicts the arm-movement caution. C is wrong because centre-based CR is recommended initially, particularly with severe symptoms, and home-based programmes suit stable patients. (The CPG lists hydrotherapy among the activities to avoid with an ICD, though elsewhere it endorses hydrotherapy as a safe alternative in HF generally.)\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 16.2; Section 16.3.",
-    "tag": "CPG Heart Failure 2023"
+    "explanation": "Statement check: I ✔ · II ✘ · III ✔ · IV ✘ · V ✔.\nRationale: CR in HF patients with ICD and CRT devices is safe and beneficial, but pronounced arm-shoulder movements should be avoided. Centre-based CR is recommended initially, particularly with severe symptoms, and home-based programmes suit stable patients.\nReference: Malaysian CPG Management of Heart Failure 2023 (5th Ed.), Section 16.2; Section 16.3.",
+    "tag": "CPG Heart Failure 2023",
+    "format": "K"
   },
   {
     "question_text": "A 68-year-old man with stage 4 chronic kidney disease presents with two days of vague fatigue and no chest pain. High-sensitivity troponin is above the 99th percentile on arrival and at 2 and 4 hours, with less than 20% variation between samples. The ECG is unchanged from his previous tracing and echocardiography shows no new wall motion abnormality. What is the most likely interpretation of the troponin result?",
@@ -4157,7 +4181,7 @@ const cpgBank = [
     "option_d": "I, II and III only",
     "option_e": "III, IV and V only",
     "correct_option": "D",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ It is too small for a 40 cm arm · V ✘ Too large gives a falsely low reading.\nRationale: The bladder length should encircle at least 80% and the width at least 40% of the arm circumference. A cuff that is too small gives a falsely high reading, and one that is too big gives a falsely low reading. A standard 13 x 24 cm cuff is too small for a 40 cm arm. B and D reverse the direction, and C is wrong. Teaching point: Small cuff, falsely high; large cuff, falsely low.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ It is too small for a 40 cm arm · V ✘ Too large gives a falsely low reading.\nRationale: The bladder length should encircle at least 80% and the width at least 40% of the arm circumference. A cuff that is too small gives a falsely high reading, and one that is too big gives a falsely low reading. A standard 13 x 24 cm cuff is too small for a 40 cm arm. Teaching point: Small cuff, falsely high; large cuff, falsely low.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4170,7 +4194,7 @@ const cpgBank = [
     "option_d": "I, II and IV only",
     "option_e": "I, III and IV only",
     "correct_option": "E",
-    "explanation": "Statement check: I ✔ · II ✘ · III ✔ · IV ✔ Her systolic difference is 26 mmHg · V ✘.\nRationale: BP should be measured in both arms on the first visit and the higher reading taken as the systolic BP. A difference of more than 20/10 mmHg requires further evaluation to look for a cause, such as subclavian or aortic disease. Her systolic difference is 26 mmHg. A and B underestimate her BP, and C misses a significant difference. Teaching point: Measure both arms at the first visit; use the higher arm, and investigate a gap >20/10 mmHg.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2.",
+    "explanation": "Statement check: I ✔ · II ✘ · III ✔ · IV ✔ Her systolic difference is 26 mmHg · V ✘.\nRationale: BP should be measured in both arms on the first visit and the higher reading taken as the systolic BP. A difference of more than 20/10 mmHg requires further evaluation to look for a cause, such as subclavian or aortic disease. Her systolic difference is 26 mmHg. Teaching point: Measure both arms at the first visit; use the higher arm, and investigate a gap >20/10 mmHg.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4182,7 +4206,7 @@ const cpgBank = [
     "option_c": "Record the lower reading of 148/90 mmHg, since it reflects a more settled blood pressure",
     "option_d": "Repeat the measurement on another day only, without taking a third reading",
     "correct_option": "A",
-    "explanation": "Rationale: At least two readings 1-2 minutes apart should be taken in the same arm and position. A third reading should be taken if the first two differ by more than 10 mmHg, and the last two readings averaged. Here the systolic readings differ by 14 mmHg. A and C each use one reading, and D ignores the CPG technique for the current visit. Teaching point: If the first two readings differ by >10 mmHg, take a third and average the last two.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2.",
+    "explanation": "Rationale: At least two readings 1-2 minutes apart should be taken in the same arm and position. A third reading should be taken if the first two differ by more than 10 mmHg, and the last two readings averaged. Here the systolic readings differ by 14 mmHg. Teaching point: If the first two readings differ by >10 mmHg, take a third and average the last two.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4194,7 +4218,7 @@ const cpgBank = [
     "option_d": "III and V only",
     "option_e": "II, IV and V only",
     "correct_option": "A",
-    "explanation": "Statement check: I ✔ · II ✘ The CPG recommends sitting and standing BP in the elderly · III ✔ · IV ✘ The systolic threshold applies · V ✘ White-coat describes a clinic-versus-out-of-office discrepancy.\nRationale: A systolic drop of more than 20 mmHg after one minute of standing is a significant postural drop. In the elderly, BP should be taken sitting and standing, and the CPG recommends measuring standing BP to guide treatment. Her systolic fall is 24 mmHg. A ignores the systolic threshold, and B and D describe clinic-versus-out-of-office discrepancies. Teaching point: In older adults, measure standing BP; a systolic fall >20 mmHg at 1 minute is significant.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2; Section 7.5.",
+    "explanation": "Statement check: I ✔ · II ✘ The CPG recommends sitting and standing BP in the elderly · III ✔ · IV ✘ The systolic threshold applies · V ✘ White-coat describes a clinic-versus-out-of-office discrepancy.\nRationale: A systolic drop of more than 20 mmHg after one minute of standing is a significant postural drop. In the elderly, BP should be taken sitting and standing, and the CPG recommends measuring standing BP to guide treatment. Her systolic fall is 24 mmHg. Teaching point: In older adults, measure standing BP; a systolic fall >20 mmHg at 1 minute is significant.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 2; Section 7.5.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4216,7 +4240,7 @@ const cpgBank = [
     "option_c": "Normotension, because all three clinic readings were below 140/90 mmHg, so ambulatory results are irrelevant",
     "option_d": "White-coat hypertension, a pattern in which ambulatory readings are higher than clinic readings",
     "correct_option": "B",
-    "explanation": "Rationale: Masked hypertension is normal clinic BP with elevated daytime ambulatory or home BP (≥135/85 mmHg). Its prognosis is worse than isolated office hypertension. Initial management is healthy living, but drug treatment is indicated when CV risk is elevated or target organ damage is present, as with her LVH. A reverses the pattern. C ignores out-of-office readings. D is wrong because diagnosing masked hypertension is an ABPM indication. Teaching point: Masked hypertension is worse than white-coat; treat with drugs when TOD or high CV risk is present.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Sections 1.3 and 2.3.",
+    "explanation": "Rationale: Masked hypertension is normal clinic BP with elevated daytime ambulatory or home BP (≥135/85 mmHg). Its prognosis is worse than isolated office hypertension. Initial management is healthy living, but drug treatment is indicated when CV risk is elevated or target organ damage is present, as with her LVH. Teaching point: Masked hypertension is worse than white-coat; treat with drugs when TOD or high CV risk is present.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Sections 1.3 and 2.3.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4227,7 +4251,7 @@ const cpgBank = [
     "option_c": "Stage 2 (moderate) hypertension, as the SBP of 166 mmHg is the higher band",
     "option_d": "Isolated systolic hypertension, because the systolic reading is above 160 mmHg",
     "correct_option": "C",
-    "explanation": "Rationale: Table 1-A defines stage 1 as SBP 140-159 and/or DBP 90-99, stage 2 as SBP 160-179 and/or DBP 100-109, and stage 3 as ≥180 and/or ≥110 mmHg. With \"and/or\" the higher category applies, so SBP 166 places her in stage 2. B requires DBP <90 mmHg. A and C use the wrong band. Teaching point: Classify by whichever of SBP or DBP falls in the higher category.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 1, Table 1-A.",
+    "explanation": "Rationale: Table 1-A defines stage 1 as SBP 140-159 and/or DBP 90-99, stage 2 as SBP 160-179 and/or DBP 100-109, and stage 3 as ≥180 and/or ≥110 mmHg. With \"and/or\" the higher category applies, so SBP 166 places her in stage 2. Teaching point: Classify by whichever of SBP or DBP falls in the higher category.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 1, Table 1-A.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4239,7 +4263,7 @@ const cpgBank = [
     "option_d": "I, IV and V only",
     "option_e": "II, III and V only",
     "correct_option": "B",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✘ It is the most common form above age 50 · IV ✔ · V ✘.\nRationale: ISH is SBP ≥140 with DBP <90 mmHg. It is common after age 50 and carries a poor prognosis, and control reduces total and CV mortality, stroke and heart failure. After age 50, SBP is the more important risk factor, so B reverses it. C ignores ISH. D is wrong because systolic hypertension is the most common form above age 50. Teaching point: After 50, systolic BP matters more than diastolic; treat isolated systolic hypertension.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 1.1.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ It is the most common form above age 50 · IV ✔ · V ✘.\nRationale: ISH is SBP ≥140 with DBP <90 mmHg. It is common after age 50 and carries a poor prognosis, and control reduces total and CV mortality, stroke and heart failure. Teaching point: After 50, systolic BP matters more than diastolic; treat isolated systolic hypertension.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 1.1.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4263,7 +4287,7 @@ const cpgBank = [
     "option_d": "III and V only",
     "option_e": "IV and V only",
     "correct_option": "C",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✘ That applies to low-risk stage 1 · IV ✘ · V ✘.\nRationale: In Table 3-D, diabetes (with previous MI/IHD, previous stroke or CKD) places a patient in the highest column, which is very high risk at any BP level from 130-139 upward. Very high risk (>30% 10-year risk) requires drug treatment plus healthy living. A, B and D would be correct only without diabetes or other risk factors. Teaching point: Diabetes puts a hypertensive patient in the very high-risk column regardless of BP stage.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 3, Table 3-D.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ That applies to low-risk stage 1 · IV ✘ · V ✘.\nRationale: In Table 3-D, diabetes (with previous MI/IHD, previous stroke or CKD) places a patient in the highest column, which is very high risk at any BP level from 130-139 upward. Very high risk (>30% 10-year risk) requires drug treatment plus healthy living. Teaching point: Diabetes puts a hypertensive patient in the very high-risk column regardless of BP stage.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Chapter 3, Table 3-D.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4276,7 +4300,7 @@ const cpgBank = [
     "option_d": "I, III and V only",
     "option_e": "I, II and V only",
     "correct_option": "D",
-    "explanation": "Statement check: I ✔ · II ✘ Under-monitors a confirmed hypertensive · III ✔ · IV ✘ · V ✔.\nRationale: For stage 1 hypertension with low CV risk, healthy living is advised for 3-6 months, because drug treatment has not been shown to prevent CV outcomes in this group. He should be seen at least twice, ideally monthly. Medium or higher risk stage 1 patients are offered drugs at diagnosis. A and B treat him as higher risk. D under-monitors a confirmed hypertensive. Teaching point: Low-risk stage 1: a 3-6 month trial of healthy living with regular review.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1a; Figure 5-A.",
+    "explanation": "Statement check: I ✔ · II ✘ Under-monitors a confirmed hypertensive · III ✔ · IV ✘ · V ✔.\nRationale: For stage 1 hypertension with low CV risk, healthy living is advised for 3-6 months, because drug treatment has not been shown to prevent CV outcomes in this group. He should be seen at least twice, ideally monthly. Medium or higher risk stage 1 patients are offered drugs at diagnosis. Teaching point: Low-risk stage 1: a 3-6 month trial of healthy living with regular review.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1a; Figure 5-A.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4288,7 +4312,7 @@ const cpgBank = [
     "option_c": "No effect on BP, since blood pressure responds to antihypertensive drugs only",
     "option_d": "A proven reduction in total mortality in hypertensive patients who lose weight",
     "correct_option": "A",
-    "explanation": "Rationale: A 4 kg reduction in body weight achieves a BP reduction of about 4.5/3.2 mmHg, and 1 kg of weight loss relates to about 1 mmHg reduction in SBP. The long-term effect of weight loss on mortality and morbidity in hypertension is unknown, so D is wrong. A overstates the effect, and C contradicts the evidence. Teaching point: About 1 mmHg of systolic BP per kilogram of weight lost.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 4.1.",
+    "explanation": "Rationale: A 4 kg reduction in body weight achieves a BP reduction of about 4.5/3.2 mmHg, and 1 kg of weight loss relates to about 1 mmHg reduction in SBP. Teaching point: About 1 mmHg of systolic BP per kilogram of weight lost.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 4.1.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4300,7 +4324,7 @@ const cpgBank = [
     "option_d": "II, III and IV only",
     "option_e": "I, II and V only",
     "correct_option": "E",
-    "explanation": "Statement check: I ✔ · II ✔ (about 3.5/2 mmHg lower BP; 24% lower stroke risk) · III ✘ Fruit is a potassium source · IV ✘ Evidence is limited · V ✔.\nRationale: The CPG recommends limiting alcohol to fewer than two drinks per day for those who drink (reduction lowers BP in a dose-dependent way) and increasing dietary potassium, which lowers BP by about 3.5/2 mmHg in adults with normal renal function and is associated with a 24% lower stroke risk. B removes a potassium source. C is wrong because evidence for fish oil and garlic is limited. D contradicts the evidence. Teaching point: Fewer than two drinks a day and more dietary potassium (if renal function is normal).\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Sections 4.3, 4.8 and 4.9.",
+    "explanation": "Statement check: I ✔ · II ✔ (about 3.5/2 mmHg lower BP; 24% lower stroke risk) · III ✘ Fruit is a potassium source · IV ✘ Evidence is limited · V ✔.\nRationale: The CPG recommends limiting alcohol to fewer than two drinks per day for those who drink (reduction lowers BP in a dose-dependent way) and increasing dietary potassium, which lowers BP by about 3.5/2 mmHg in adults with normal renal function and is associated with a 24% lower stroke risk. Teaching point: Fewer than two drinks a day and more dietary potassium (if renal function is normal).\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Sections 4.3, 4.8 and 4.9.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4312,7 +4336,7 @@ const cpgBank = [
     "option_c": "Healthy living alone for 3 to 6 months before any drug is started",
     "option_d": "Beta-blocker monotherapy titrated to the maximum tolerated dose first",
     "correct_option": "B",
-    "explanation": "Rationale: In patients presenting with stage II hypertension or beyond, combination therapy is recommended as first line, and it achieves control faster than monotherapy. Single-pill combinations improve adherence. A applies to stage 1. B delays treatment in stage 2. C is a weaker first-line option in uncomplicated hypertension. Teaching point: Stage 2 and above: start with combination therapy.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b; Figure 5-A.",
+    "explanation": "Rationale: In patients presenting with stage II hypertension or beyond, combination therapy is recommended as first line, and it achieves control faster than monotherapy. Single-pill combinations improve adherence. Teaching point: Stage 2 and above: start with combination therapy.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b; Figure 5-A.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4334,7 +4358,7 @@ const cpgBank = [
     "option_d": "III and V only",
     "option_e": "IV and V only",
     "correct_option": "A",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✘ He has a partial response · IV ✘ This duplicates the class · V ✘ Delays control.\nRationale: If target BP is not achieved despite some BP-lowering effect after up to six weeks of monotherapy, either increase the dose of the initial drug or add a second agent. Substitution is recommended when there is no response or poor tolerance. B abandons a partially effective drug. C delays control. D duplicates the same class. Teaching point: Partial response: increase dose or add a drug. No response or intolerance: substitute.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ He has a partial response · IV ✘ This duplicates the class · V ✘ Delays control.\nRationale: If target BP is not achieved despite some BP-lowering effect after up to six weeks of monotherapy, either increase the dose of the initial drug or add a second agent. Substitution is recommended when there is no response or poor tolerance. Teaching point: Partial response: increase dose or add a drug. No response or intolerance: substitute.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4346,7 +4370,7 @@ const cpgBank = [
     "option_c": "ACE inhibitor with an ARB (dual renin-angiotensin blockade)",
     "option_d": "ACE inhibitor with amlodipine given as a single-pill combination",
     "correct_option": "C",
-    "explanation": "Rationale: Table 5-B lists ACEI/thiazide and ACEI/CCB among the preferred combinations based on outcome trials. The CPG states that the combination of ACEI and ARB is not recommended and is to be avoided. A, B and D are preferred options. Teaching point: Never combine an ACE inhibitor with an ARB for hypertension.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b, Table 5-B; Section 9.4.2.",
+    "explanation": "Rationale: Table 5-B lists ACEI/thiazide and ACEI/CCB among the preferred combinations based on outcome trials. The CPG states that the combination of ACEI and ARB is not recommended and is to be avoided. Teaching point: Never combine an ACE inhibitor with an ARB for hypertension.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b, Table 5-B; Section 9.4.2.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4358,7 +4382,7 @@ const cpgBank = [
     "option_d": "I, III and V only",
     "option_e": "III, IV and V only",
     "correct_option": "B",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ · V ✘ Both raise urate.\nRationale: In Table 5-C, for gout, diuretics are graded \"+/-\" (use with care), while beta-blockers, ACEIs, CCBs and alpha-blockers are \"+\" and ARBs are \"++\", the highest grading in that row. A and D raise urate. C is acceptable but graded lower. Teaching point: In gout, avoid diuretics where possible; ARBs are graded most favourably.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b, Table 5-C.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ · V ✘ Both raise urate.\nRationale: In Table 5-C, for gout, diuretics are graded \"+/-\" (use with care), while beta-blockers, ACEIs, CCBs and alpha-blockers are \"+\" and ARBs are \"++\", the highest grading in that row. Teaching point: In gout, avoid diuretics where possible; ARBs are graded most favourably.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.1b, Table 5-C.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4370,7 +4394,7 @@ const cpgBank = [
     "option_c": "Treatment can be stopped once BP has been normal for 6 months, as most patients recover fully",
     "option_d": "Review every 3 to 6 months, at least six-monthly, covering BP, adverse effects and complications",
     "correct_option": "D",
-    "explanation": "Rationale: Once target BP is achieved, follow-up at 3-6 month intervals is appropriate, and patients should have at least six-monthly follow-up rather than repeat prescriptions without seeing a doctor. Visits should assess BP control, adverse reactions, global vascular risk and complications. Most patients need life-long treatment, so C is wrong. A and B are explicitly discouraged. Teaching point: Controlled hypertension still needs at least six-monthly review; treatment is usually life-long.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.2.",
+    "explanation": "Rationale: Once target BP is achieved, follow-up at 3-6 month intervals is appropriate, and patients should have at least six-monthly follow-up rather than repeat prescriptions without seeing a doctor. Visits should assess BP control, adverse reactions, global vascular risk and complications. Teaching point: Controlled hypertension still needs at least six-monthly review; treatment is usually life-long.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.2.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4382,7 +4406,7 @@ const cpgBank = [
     "option_d": "II, IV and V only",
     "option_e": "I, IV and V only",
     "correct_option": "C",
-    "explanation": "Statement check: I ✘ Discouraged in most, but allowed for those who insist and meet criteria · II ✔ · III ✔ · IV ✔ · V ✘ No such duration.\nRationale: Step-down therapy is discouraged in most patients, but for those who insist the criteria are: BP not higher than stage I with low global CV risk; BP well controlled for at least 1 year on the same medication and dose; agreement to follow-up at least 3-6 monthly; and motivation for healthy living. He meets all of these. A is too absolute. C abandons monitoring. D invents a duration. Teaching point: Step-down needs low-risk stage 1, at least a year of stable control, 3-6 monthly review and healthy living.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.4.",
+    "explanation": "Statement check: I ✘ Discouraged in most, but allowed for those who insist and meet criteria · II ✔ · III ✔ · IV ✔ · V ✘ No such duration.\nRationale: Step-down therapy is discouraged in most patients, but for those who insist the criteria are: BP not higher than stage I with low global CV risk; BP well controlled for at least 1 year on the same medication and dose; agreement to follow-up at least 3-6 monthly; and motivation for healthy living. He meets all of these. Teaching point: Step-down needs low-risk stage 1, at least a year of stable control, 3-6 monthly review and healthy living.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.4.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4395,7 +4419,7 @@ const cpgBank = [
     "option_d": "I and IV only",
     "option_e": "II and V only",
     "correct_option": "D",
-    "explanation": "Statement check: I ✔ Hypertension under age 30 warrants a search for a secondary cause · II ✘ · III ✘ · IV ✔ Pregnancy is an indication · V ✘ Common risk factors can be managed in primary care.\nRationale: Indications for referral include severe hypertension (>180/110), suspected secondary hypertension, resistant or refractory hypertension, recent onset target organ damage, pregnancy, office hypertension with additional CV risk, children and adults under 30 years, and secondary prevention with multiple co-morbidities. The 26-year-old qualifies on age. B, C and D have common risk factors that can be managed in primary care. Teaching point: Hypertension under age 30 warrants referral to look for a secondary cause.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.3.",
+    "explanation": "Statement check: I ✔ Hypertension under age 30 warrants a search for a secondary cause · II ✘ · III ✘ · IV ✔ Pregnancy is an indication · V ✘ Common risk factors can be managed in primary care.\nRationale: Indications for referral include severe hypertension (>180/110), suspected secondary hypertension, resistant or refractory hypertension, recent onset target organ damage, pregnancy, office hypertension with additional CV risk, children and adults under 30 years, and secondary prevention with multiple co-morbidities. The 26-year-old qualifies on age. Teaching point: Hypertension under age 30 warrants referral to look for a secondary cause.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 5.3.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4407,7 +4431,7 @@ const cpgBank = [
     "option_c": "Sublingual nifedipine aiming for a BP of 120/80 mmHg within an hour of arrival",
     "option_d": "Immediate transfer for intensive care admission with arterial line monitoring and IV titration",
     "correct_option": "A",
-    "explanation": "Rationale: This is hypertensive urgency (no acute target organ damage). The flowchart advises rest in a quiet room with BP checked every 30 minutes for up to 2 hours; a reduction of 10-20 mmHg SBP defines a responder. Non-responders start oral antihypertensives. There is no role for intravenous drugs in urgency, so A is wrong. B reduces BP too fast and too far. D is for emergencies. Teaching point: Hypertensive urgency: rest and observe first; oral drugs only; never IV.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 6.1.1; Figure 6-A; Table 6-B.",
+    "explanation": "Rationale: This is hypertensive urgency (no acute target organ damage). The flowchart advises rest in a quiet room with BP checked every 30 minutes for up to 2 hours; a reduction of 10-20 mmHg SBP defines a responder. Non-responders start oral antihypertensives. There is no role for intravenous drugs in urgency, so A is wrong. Teaching point: Hypertensive urgency: rest and observe first; oral drugs only; never IV.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 6.1.1; Figure 6-A; Table 6-B.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4450,7 +4474,7 @@ const cpgBank = [
     "option_c": "Phaeochromocytoma with paroxysmal catecholamine excess and labile BP",
     "option_d": "White-coat hypertension unmasked by repeated clinic measurements",
     "correct_option": "B",
-    "explanation": "Rationale: Features suggesting renovascular hypertension include deterioration in previously well-controlled BP, resistant hypertension, flash pulmonary oedema, renal failure induced by ACEIs or ARBs, and coexisting diffuse atherosclerotic disease. He has all of these, making atherosclerotic renal artery stenosis likely. A and B are endocrine causes without these features. D is excluded by the creatinine rise and flash oedema. Teaching point: Flash pulmonary oedema plus ACEI-induced renal failure in an arteriopath points to renal artery stenosis.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.2.2.",
+    "explanation": "Rationale: Features suggesting renovascular hypertension include deterioration in previously well-controlled BP, resistant hypertension, flash pulmonary oedema, renal failure induced by ACEIs or ARBs, and coexisting diffuse atherosclerotic disease. He has all of these, making atherosclerotic renal artery stenosis likely. Teaching point: Flash pulmonary oedema plus ACEI-induced renal failure in an arteriopath points to renal artery stenosis.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.2.2.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4462,7 +4486,7 @@ const cpgBank = [
     "option_d": "III, IV and V only",
     "option_e": "I, II and III only",
     "correct_option": "E",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ · V ✘ Intensive medical therapy (BP control, statin, low-dose aspirin, smoking cessation) with monitoring is the plan.\nRationale: Patients with ARAS should be primarily medically managed, because angioplasty and stenting have not shown any advantage over optimal medical therapy. This applies to stenosis <70% or to those with stable renal function and good BP control despite stenosis >70%, with monitoring by duplex and renal function. Revascularisation is reserved for flash pulmonary oedema, resistant hypertension, intolerance of therapy or unexplained progressive renal decline. B and C are not indicated for her, and D is unsafe. Teaching point: Atherosclerotic renal artery stenosis: medical therapy first; stent only for specific indications.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.2.2.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ · V ✘ Intensive medical therapy (BP control, statin, low-dose aspirin, smoking cessation) with monitoring is the plan.\nRationale: Patients with ARAS should be primarily medically managed, because angioplasty and stenting have not shown any advantage over optimal medical therapy. This applies to stenosis <70% or to those with stable renal function and good BP control despite stenosis >70%, with monitoring by duplex and renal function. Revascularisation is reserved for flash pulmonary oedema, resistant hypertension, intolerance of therapy or unexplained progressive renal decline. Teaching point: Atherosclerotic renal artery stenosis: medical therapy first; stent only for specific indications.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.2.2.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
@@ -4504,7 +4528,7 @@ const cpgBank = [
     "option_c": "Low-dose monotherapy titrated slowly, reviewed at 2 to 4 weeks, aiming for SBP below 140 mmHg",
     "option_d": "A beta-blocker as first-line therapy, aiming for an SBP below 120 mmHg at 4 weeks",
     "correct_option": "C",
-    "explanation": "Rationale: In older adults, treat when SBP is >160 mmHg. Therapy should start cautiously with low-dose monotherapy, titrated slowly with review at 2-4 weeks; initiation with combination therapy is not encouraged. The target for 65-80 year olds is <140 mmHg (consider <130 if fit). A ignores the caution against initial combination therapy. B denies proven benefit. D uses an over-aggressive target. Teaching point: Older adults: start low, go slow, monotherapy first; target <140 mmHg at 65-80 years.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.5.3, Table 7.5-A.",
+    "explanation": "Rationale: In older adults, treat when SBP is >160 mmHg. Therapy should start cautiously with low-dose monotherapy, titrated slowly with review at 2-4 weeks; initiation with combination therapy is not encouraged. The target for 65-80 year olds is <140 mmHg (consider <130 if fit). Teaching point: Older adults: start low, go slow, monotherapy first; target <140 mmHg at 65-80 years.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.5.3, Table 7.5-A.",
     "tag": "CPG Hypertension 2018"
   },
   {
@@ -4516,7 +4540,7 @@ const cpgBank = [
     "option_d": "I, II and IV only",
     "option_e": "III, IV and V only",
     "correct_option": "A",
-    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Continues the cause · V ✘ Increases the cause.\nRationale: A woman who develops hypertension on a combined oral contraceptive should be advised to stop it and offered alternative contraception. The BP rise is nearly always reversible within 4 weeks of stopping. All progestogen-only methods are appropriate unless BP exceeds 160/100 mmHg, and a drospirenone-containing COC is an option for those wishing to continue oral contraception. A and C continue or increase the cause. D removes contraception unnecessarily. Teaching point: Hypertension on the COC: stop it and switch method; progestogen-only methods are fine below 160/100 mmHg.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.6.2.",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Continues the cause · V ✘ Increases the cause.\nRationale: A woman who develops hypertension on a combined oral contraceptive should be advised to stop it and offered alternative contraception. The BP rise is nearly always reversible within 4 weeks of stopping. All progestogen-only methods are appropriate unless BP exceeds 160/100 mmHg, and a drospirenone-containing COC is an option for those wishing to continue oral contraception. Teaching point: Hypertension on the COC: stop it and switch method; progestogen-only methods are fine below 160/100 mmHg.\nReference: Malaysian CPG Management of Hypertension 2018 (5th Ed.), Section 7.6.2.",
     "tag": "CPG Hypertension 2018",
     "format": "K"
   },
