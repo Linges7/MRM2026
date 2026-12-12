@@ -10006,10 +10006,10 @@ const cpgBank = [
   {
     "id": "cpg-q6axuoy",
     "question_text": "A 57-year-old man with hypertension, no diabetes and no CVD has LDL-C 3.8 mmol/l. Another hypertensive patient has LDL-C 2.8 mmol/l. Neither has been risk scored. Which approach matches the CPG?",
-    "option_a": "Statins for both patients only if BP stays above 160/100 mmHg",
-    "option_b": "Statin for the first patient (LDL-C above 3.4); risk-score the second with the Framingham score",
+    "option_a": "Statins for both patients only if blood pressure stays above 160/100 mmHg despite treatment",
+    "option_b": "Statin for the first (LDL-C above 3.4); Framingham risk score for the second",
     "option_c": "No statin for either patient until a CV event occurs, since neither has established disease",
-    "option_d": "Statins for both patients, since every hypertensive patient needs one",
+    "option_d": "Statins for both patients, since every hypertensive patient needs one whatever the risk",
     "correct_option": "B",
     "explanation": "Rationale: For hypertensive patients, statins are initiated for primary prevention if LDL-C exceeds 3.4 mmol/l (I,A). In all others, CV risk is assessed with the FRS-General CVD score and the LDL-C target depends on the risk category (Table 4). Teaching point: Hypertension with LDL-C >3.4: statin. Otherwise risk-score with the Framingham score.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Key Recommendation 11.",
     "tag": "CPG Dyslipidaemia 2023"
@@ -10138,9 +10138,9 @@ const cpgBank = [
     "id": "cpg-qohz4wr",
     "question_text": "A 60-year-old woman with established CVD has an LDL-C of 1.5 mmol/l on rosuvastatin 20 mg. She asks whether her plaque will regress and whether to lower the dose because she is \"already below 1.8\". Which statement is the most accurate?",
     "option_a": "Her level is acceptable because 1.8 mmol/l is the lowest useful value, so the dose can be reduced",
-    "option_b": "Plaque regression occurs only at LDL-C above 2.6 mmol/l, so no further lowering is needed at all",
-    "option_c": "Lower is better, and her target is below 1.4 mmol/l, so therapy should be intensified",
-    "option_d": "Only the absolute LDL-C matters, and the percentage reduction has no bearing on her target level",
+    "option_b": "Plaque regression occurs only at LDL-C above 2.6 mmol/l, so no further lowering is needed",
+    "option_c": "Lower is better; her target is below 1.4 mmol/l, so therapy should be intensified",
+    "option_d": "Only the absolute LDL-C matters, and percentage reduction has no bearing on her target level",
     "correct_option": "C",
     "explanation": "Rationale: The lower the LDL-C achieved, the greater the CV benefit. Below 1.8 mmol/l there is less plaque progression, and below 1.6 mmol/l regression has been documented. Both the absolute LDL-C and the percentage reduction matter. Her secondary-prevention target is <1.4 mmol/l with a 50% reduction, so she is still above target and treatment should be intensified (for example by adding ezetimibe), not reduced. Benefit of LDL-C lowering has been documented even at baseline levels below 1 mmol/l. Teaching point: Lower is better: <1.8 slows plaque progression, <1.6 regresses it. Secondary prevention target is <1.4 mmol/l.\nReference: Malaysian CPG Management of Dyslipidaemia (6th Ed., 2023), Key Recommendation 3; Section 7.2.1.",
     "tag": "CPG Dyslipidaemia 2023"
