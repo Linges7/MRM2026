@@ -374,6 +374,8 @@
     .report-item .ri-note { margin: 0; color: var(--ink-2); }
 
     /* ---------- About ---------- */
+    .legal-card ul { margin: 0 0 10px; padding-left: 22px; color: var(--ink-2); font-size: 15.5px; line-height: 1.75; }
+    .legal-card .about-note { font-size: 14px; color: var(--ink-3, var(--ink-2)); }
     .about-card { padding: 40px 44px; max-width: 760px; margin: 0 auto; }
     .about-section + .about-section { margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--line); }
     .about-section h2 { font-family: var(--font-display); font-weight: 500; font-size: 20px; letter-spacing: -0.01em; margin: 0 0 12px; color: var(--ink); }
@@ -534,6 +536,9 @@
     .acct-field { display: grid; gap: 8px; }
     .acct-field span { font-family: var(--font-display); font-size: 13px; font-weight: 500; color: var(--ink-2); }
     .acct-note { margin: 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+    .acct-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--ink-2); line-height: 1.5; cursor: pointer; }
+    .acct-consent input { margin-top: 3px; flex: none; width: 18px; height: 18px; accent-color: var(--accent); }
+    .acct-consent a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
     .acct-msg { margin: 0; padding: 12px 14px; border-radius: var(--r-sm); font-size: 15px; line-height: 1.45; background: var(--accent-soft); color: var(--ink); }
     .acct-msg.bad { background: var(--bad-soft); color: var(--bad); }
     .acct-msg.ok { background: var(--ok-soft); color: var(--ok); }
@@ -947,6 +952,134 @@
           <h2>Corrections &amp; takedown requests</h2>
           <p>If you are a rights holder with concerns about content included on this site, or if you have spotted an error, please contact <a href="mailto:llmrm2026@gmail.com">llmrm2026@gmail.com</a>.</p>
         </section>
+
+        <section class="about-section">
+          <h2>Legal</h2>
+          <p><a href="#/privacy">Privacy Policy</a> &middot; <a href="#/terms">Terms &amp; Conditions</a></p>
+        </section>
+      </article>
+    </section>
+
+    <!-- PRIVACY POLICY -->
+    <section id="screen-privacy" class="screen wrap" hidden>
+      <div class="page-head">
+        <a class="link-btn" href="#/"><svg><use href="#i-back"/></svg>Home</a>
+        <h1 class="display">Privacy Policy</h1>
+        <p>How we collect, use and protect your information.</p>
+      </div>
+      <article class="glass about-card legal-card">
+        <section class="about-section">
+          <h2>Who we are</h2>
+          <p>Rehab Study Corner (“MRM 2026”, “we”, “us”) is a private study tool for Rehabilitation Medicine exam preparation, operated by L&amp;L. For any privacy question or request, contact <a href="mailto:llmrm2026@gmail.com">llmrm2026@gmail.com</a>. For the purposes of the Personal Data Protection Act 2010 (Malaysia) (“PDPA”) we are the data user.
+        </section>
+        <section class="about-section">
+          <h2>What we collect</h2>
+          <p><strong>If you create an account:</strong> your name, email address and password (stored only as a salted hash by our authentication provider; we never see it), and your study progress: the IDs of questions you have answered, the questions you have reported, and your in-progress or last quiz session.</p>
+          <p><strong>If you report a question:</strong> your name (or the name you gave), the question text, the answer shown, your answer and your comment are sent to a Google Form that we use to review corrections.</p>
+          <p><strong>If you use the site without an account:</strong> your progress is kept only in your browser’s local storage on your device. We do not receive it.</p>
+          <p><strong>Technical data:</strong> like any website, our hosting provider and the third-party services listed below receive your IP address and basic request information when you load the site. We do not run advertising or analytics trackers, and we do not use advertising cookies.</p>
+        </section>
+        <section class="about-section">
+          <h2>How and why we use it</h2>
+          <ul><li>To create and secure your account, and to log you in.</li><li>To save your progress and restore it on other devices.</li><li>To send account emails (email confirmation and password reset) only.</li><li>To review reported questions and correct errors.</li><li>To keep the service secure and prevent abuse.</li></ul>
+          <p>We do not sell your personal data, do not use it for marketing, and do not use it for profiling or automated decisions. You agree to this processing when you tick the box and create an account.</p>
+        </section>
+        <section class="about-section">
+          <h2>Who processes it</h2>
+          <p>We use these service providers, who process data on our behalf:</p>
+          <ul><li><strong>Supabase</strong> (authentication and database): stores your account and progress. Data may be stored on servers outside Malaysia.</li><li><strong>Google Forms</strong>: receives question reports.</li><li><strong>Google Fonts and jsDelivr</strong>: serve fonts and code libraries to your browser, so they see your IP address.</li></ul>
+          <p>By using the service you consent to your data being transferred to and stored in those locations. We take reasonable steps to ensure providers protect it. We may also disclose data where required by law.</p>
+        </section>
+        <section class="about-section">
+          <h2>Cookies and local storage</h2>
+          <p>We use your browser’s local storage (and a login session token for account holders) to run the site: saving progress, settings and your login. These are essential; we do not use advertising or tracking cookies. You can clear them in your browser settings, but you may then be logged out and lose guest progress.</p>
+        </section>
+        <section class="about-section">
+          <h2>How long we keep it</h2>
+          <p>Account data and progress are kept while your account is active. When you ask us to delete your account, we delete your account and progress data. Question reports already submitted may be retained in our review records for as long as needed to fix the question, and are not linked to your login.</p>
+        </section>
+        <section class="about-section">
+          <h2>Security</h2>
+          <p>Access to your progress is restricted so that each user can read and change only their own record, and data is sent over encrypted connections (HTTPS). No system is completely secure, so we cannot guarantee absolute security. Choose a strong, unique password.</p>
+        </section>
+        <section class="about-section">
+          <h2>Your rights</h2>
+          <p>Under the PDPA you may ask to access, correct or delete your personal data, to withdraw consent, or to limit how it is processed. Email <a href="mailto:llmrm2026@gmail.com">llmrm2026@gmail.com</a> from the address on your account and we will respond within 21 days. Withdrawing consent or deleting your data means we can no longer provide an account. You may also log out at any time.</p>
+        </section>
+        <section class="about-section">
+          <h2>Children</h2>
+          <p>This service is intended for medical graduates, students and trainees. It is not directed at children under 13, and we do not knowingly collect their data. If you believe a child has created an account, contact us and we will delete it.</p>
+        </section>
+        <section class="about-section">
+          <h2>Changes to this policy</h2>
+          <p>We may update this policy. The date below shows the latest version; where changes are significant we will say so on the site. Continued use after a change means you accept the updated policy.</p>
+        </section>
+        <section class="about-section">
+          <p class="about-note">Last updated: 12 December 2026. See also our <a href="#/terms">Terms &amp; Conditions</a>.</p>
+        </section>
+      </article>
+    </section>
+
+    <!-- TERMS &AMP; CONDITIONS -->
+    <section id="screen-terms" class="screen wrap" hidden>
+      <div class="page-head">
+        <a class="link-btn" href="#/"><svg><use href="#i-back"/></svg>Home</a>
+        <h1 class="display">Terms &amp; Conditions</h1>
+        <p>The rules for using Rehab Study Corner.</p>
+      </div>
+      <article class="glass about-card legal-card">
+        <section class="about-section">
+          <h2>1. Acceptance</h2>
+          <p>These Terms &amp; Conditions (“Terms”) govern your use of Rehab Study Corner (“MRM 2026”), operated by L&amp;L (“we”, “us”). By creating an account or using the site you agree to these Terms and to our <a href="#/privacy">Privacy Policy</a>. If you do not agree, do not use the site.</p>
+        </section>
+        <section class="about-section">
+          <h2>2. The service</h2>
+          <p>MRM 2026 is a private, non-commercial study tool for exam preparation in Rehabilitation Medicine. It is not an official, accredited or endorsed resource and is not affiliated with any examining body, institution or society. We may change, suspend or withdraw any part of it at any time without notice.</p>
+        </section>
+        <section class="about-section">
+          <h2>3. Accounts</h2>
+          <p>You must provide accurate information, be at least 13 years old, and keep your password confidential. You are responsible for all activity under your account. Tell us promptly if you suspect unauthorised use. One person per account; do not share logins.</p>
+        </section>
+        <section class="about-section">
+          <h2>4. Acceptable use</h2>
+          <p>You agree not to: copy, scrape, redistribute, sell or publish the questions, explanations or other content; use bots or automated tools to access the service; attempt to break, overload or gain unauthorised access to the site or its database; upload unlawful or harmful content (including in question reports); or use the service for any purpose other than your own personal study.</p>
+        </section>
+        <section class="about-section">
+          <h2>5. Content and intellectual property</h2>
+          <p>Original content, design and compilation are © L&amp;L 2026, all rights reserved. Some material is derived from third-party sources listed on the <a href="#/about">About</a> page and remains the property of its owners. We grant you a personal, non-exclusive, non-transferable, revocable licence to use the content for your own non-commercial study. Rights holders with concerns can contact us as described on the About page.</p>
+          <p>If you submit a question report or feedback, you grant us a free, perpetual licence to use it to improve the service.</p>
+        </section>
+        <section class="about-section">
+          <h2>6. Not medical advice</h2>
+          <p>All content is for exam preparation and education only. It is not a substitute for professional training, clinical judgment or official clinical practice guidelines, and must not be used to make decisions about patient care. Questions and explanations may contain errors or be out of date; always check current guidelines.</p>
+        </section>
+        <section class="about-section">
+          <h2>7. No guarantee of results</h2>
+          <p>We do not guarantee that using the service will help you pass any examination, or that it will be accurate, complete, uninterrupted or error-free. It is provided “as is” and “as available”.</p>
+        </section>
+        <section class="about-section">
+          <h2>8. Limitation of liability</h2>
+          <p>To the fullest extent permitted by law, we are not liable for any indirect, incidental or consequential loss, loss of data, loss of progress or exam outcomes arising from your use of, or inability to use, the service. Nothing in these Terms excludes liability that cannot be excluded by law.</p>
+        </section>
+        <section class="about-section">
+          <h2>9. Suspension and termination</h2>
+          <p>We may suspend or delete accounts that breach these Terms or misuse the service. You may stop using the service and request deletion of your account at any time by emailing <a href="mailto:llmrm2026@gmail.com">llmrm2026@gmail.com</a>.</p>
+        </section>
+        <section class="about-section">
+          <h2>10. Changes</h2>
+          <p>We may update these Terms from time to time. The date below shows the latest version. Continued use after a change means you accept the updated Terms.</p>
+        </section>
+        <section class="about-section">
+          <h2>11. Governing law</h2>
+          <p>These Terms are governed by the laws of Malaysia, and the courts of Malaysia have non-exclusive jurisdiction over any dispute.</p>
+        </section>
+        <section class="about-section">
+          <h2>12. Contact</h2>
+          <p>Questions about these Terms: <a href="mailto:llmrm2026@gmail.com">llmrm2026@gmail.com</a>.</p>
+        </section>
+        <section class="about-section">
+          <p class="about-note">Last updated: 12 December 2026.</p>
+        </section>
       </article>
     </section>
 
@@ -1046,7 +1179,7 @@
   </div>
 
   <!-- Accounts first so OAuth/recovery URL hashes are captured early; question banks lazy-load on demand -->
-  <script src="account.js?v=20261210b"></script>
+  <script src="account.js?v=20261212a"></script>
   <script src="definitions.js?v=20261101a"></script>
   <script src="anatomy.js?v=20261212a"></script>
 
@@ -1362,7 +1495,7 @@
 
     function render() {
       let r = location.hash.replace(/^#\/?/, '');
-      if (!['', 'qbank', 'cpg', 'quiz', 'results', 'reports', 'about', 'definitions', 'account', 'mix-match'].includes(r) && !BLANK_TITLES[r]) r = '';
+      if (!['', 'qbank', 'cpg', 'quiz', 'results', 'reports', 'about', 'definitions', 'account', 'mix-match', 'privacy', 'terms'].includes(r) && !BLANK_TITLES[r]) r = '';
 
       if (r !== 'quiz' && timerTickStart !== null) {
         stopQuizTimer();
@@ -1405,6 +1538,8 @@
       if (r === 'account' && window.Account) Account.render();
       if (BLANK_TITLES[r]) { $('#blank-title').textContent = BLANK_TITLES[r]; document.title = `${BLANK_TITLES[r]} · MRM 2026`; }
       else if (r === 'about') document.title = 'About · MRM 2026';
+      else if (r === 'privacy') document.title = 'Privacy Policy · MRM 2026';
+      else if (r === 'terms') document.title = 'Terms & Conditions · MRM 2026';
       else if (r === 'cpg') document.title = 'CPG-MCQs · MRM 2026';
       else if (r === 'definitions') document.title = 'Definitions · MRM 2026';
       else if (r === 'mix-match') document.title = 'MIX & MATCH · MRM 2026';

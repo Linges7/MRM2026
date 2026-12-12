@@ -421,6 +421,7 @@
       head.textContent = 'Create an account'; sub.textContent = 'Save your progress and pick up where you left off on any device.';
       h = `<form class="acct-form" data-form="signup">${field('acct-name', 'Name', 'text', 'name', 'maxlength="60"')}${field('acct-email', 'Email', 'email', 'username')}${field('acct-pw', 'Password', 'password', 'new-password', 'minlength="6"')}
         <p class="acct-note">At least 6 characters. Progress you have already made on this device as a guest will be added to your new account.</p>
+        <label class="acct-consent"><input type="checkbox" id="acct-agree" required> <span>I have read and agree to the <a href="#/terms">Terms &amp; Conditions</a> and <a href="#/privacy">Privacy Policy</a>, and consent to my data being processed as described.</span></label>
         ${msgHtml()}<button class="btn btn-primary btn-block" type="submit" ${busy ? 'disabled' : ''}>${busy ? 'Creating account…' : 'Create account'}</button></form>
         <p class="acct-switch">Already have an account? <button class="acct-link" type="button" data-mode="signin">Log in</button></p>`;
     } else if (mode === 'forgot') {
@@ -478,6 +479,7 @@
       if (kind === 'signin') run(() => signIn(v('acct-email'), raw('acct-pw')));
       if (kind === 'signup') run(async () => {
         if (!v('acct-name')) throw new Error('Please enter your name.');
+        if (!f.querySelector('#acct-agree') || !f.querySelector('#acct-agree').checked) throw new Error('Please agree to the Terms & Conditions and Privacy Policy to create an account.');
         const r = await signUp(v('acct-name'), v('acct-email'), raw('acct-pw'));
         if (r === 'confirm') mode = 'confirm';
       });
