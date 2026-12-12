@@ -9494,14 +9494,17 @@ const cpgBank = [
     "tag": "CPG Osteoarthritis 2013"
   },
   {
-    "question_text": "A 67-year-old man has 8 months of right groin pain on walking. ESR is 14 mm/hr. A standing pelvic radiograph shows femoral and acetabular osteophytes with preserved axial joint space. Adapted from CPG Table 2 (ACR 1991 criteria, hip OA): hip pain plus at least 2 of 3: (1) ESR <20 mm/hr; (2) femoral and acetabular osteophytes on X-ray; (3) axial joint space narrowing on X-ray. Sensitivity 89%, specificity 91%. Does he meet the criteria?",
-    "option_a": "No, as joint space narrowing is also required",
-    "option_b": "Yes, but only if an MRI also shows cartilage loss",
-    "option_c": "Yes, with hip pain plus ESR <20 mm/hr and osteophytes",
-    "option_d": "No, as ESR must be above 20 mm/hr to be diagnostic",
-    "correct_option": "C",
-    "explanation": "Rationale: The hip OA classification needs hip pain plus at least 2 of 3 features. He has hip pain, ESR below 20 mm/hr and osteophytes on both sides of the joint, which is two of three, so he meets the criteria (sensitivity 89%, specificity 91%). Joint space narrowing is one of the options, not a requirement. The criteria use ESR, not RF. Teaching point: Hip OA: hip pain plus any 2 of ESR <20 mm/hr, osteophytes, axial joint space narrowing.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 4.2b, Table 2.",
-    "tag": "CPG Osteoarthritis 2013"
+    "id": "cpg-q1qk3zep",
+    "question_text": "A 67-year-old man has 8 months of right groin pain on walking. ESR is 14 mm/hr. A standing pelvic radiograph shows femoral and acetabular osteophytes with preserved axial joint space. CPG Table 2 (ACR 1991 hip OA criteria): hip pain plus at least 2 of 3 features: (1) ESR <20 mm/hr; (2) femoral and acetabular osteophytes; (3) axial joint space narrowing. Which statements are correct?\n\nI. Hip pain plus at least 2 of the 3 features meets the classification criteria.\nII. He has two features: ESR below 20 mm/hr and osteophytes.\nIII. He meets the criteria for hip OA.\nIV. Joint space narrowing is mandatory for the diagnosis.\nV. An MRI showing cartilage loss is also required.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "II, IV and V only",
+    "option_c": "I, III and IV only",
+    "option_d": "III, IV and V only",
+    "option_e": "I, II and III only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ (sensitivity 89%, specificity 91%) · IV ✘ It is one of three options · V ✘.\nRationale: The hip OA classification needs hip pain plus at least 2 of 3 features. He has hip pain, ESR below 20 mm/hr and osteophytes on both sides of the joint, which is two of three, so he meets the criteria (sensitivity 89%, specificity 91%). Joint space narrowing is one of the options, not a requirement. The criteria use ESR, not RF. Teaching point: Hip OA: hip pain plus any 2 of ESR <20 mm/hr, osteophytes, axial joint space narrowing.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 4.2b, Table 2.",
+    "tag": "CPG Osteoarthritis 2013",
+    "format": "K"
   },
   {
     "question_text": "A 58-year-old woman presents with 1 year of right knee pain. Morning stiffness lasts 15 minutes. There is crepitus on movement and bony enlargement of the knee, with no palpable warmth. No bloods or radiographs have been done. She asks whether the diagnosis can be made today. Adapted from CPG Table 3 (ACR 1986 criteria, knee OA, clinical only): knee pain plus at least 3 of 6: age >50, stiffness <30 min, crepitus, bony tenderness, bony enlargement, no palpable warmth. Sensitivity 95% and specificity 69% with 3 of 6; sensitivity 84% and specificity 89% with 4 of 6.\n\nI. Requiring 4 of 6 features rather than 3 of 6 raises sensitivity from 84% to 95%.\nII. Laboratory tests are needed only to exclude other inflammatory joint disease.\nIII. She already fulfils 5 of the 6 features, with only bony tenderness not documented.\nIV. Radiographs showing osteophytes must be obtained before the diagnosis can be made.\nV. Knee pain plus at least 3 of the 6 clinical features allows a clinical-only diagnosis of knee OA.\n\nWhich of the following statements are correct?",
@@ -9536,12 +9539,13 @@ const cpgBank = [
     "tag": "CPG Osteoarthritis 2013"
   },
   {
+    "id": "cpg-qc74lir",
     "question_text": "A 60-year-old woman with typical knee OA has an ESR of 22 mm/hr and a normal CRP. Her GP wants to order rheumatoid factor, ANA and a full autoimmune screen \"to be sure\". Which statement is consistent with the CPG?",
-    "option_a": "No test is specific; tests are done only to exclude other disease",
-    "option_b": "A positive ANA with raised CRP is needed to confirm OA",
-    "option_c": "A raised ESR above 40 mm/hr is needed to confirm OA",
-    "option_d": "Synovial fluid analysis is needed in every case",
-    "correct_option": "A",
+    "option_a": "A positive ANA with raised CRP is needed to confirm the diagnosis of OA",
+    "option_b": "An ESR above 40 mm/hr is needed before OA can be confirmed",
+    "option_c": "No lab test is specific for OA; tests only exclude other disease",
+    "option_d": "Synovial fluid analysis is needed in every case of suspected OA",
+    "correct_option": "C",
     "explanation": "Rationale: There is no specific laboratory test for OA. ESR and CRP are normal or only mildly raised, and synovial fluid is essentially normal. Laboratory investigations may be done to exclude other inflammatory joint disease, and OA should be diagnosed clinically. Teaching point: OA is a clinical diagnosis. Lab tests only exclude inflammatory or crystal arthritis.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 5.1; Recommendation 1.",
     "tag": "CPG Osteoarthritis 2013"
   },
@@ -9569,12 +9573,13 @@ const cpgBank = [
     "image_url": "images/cpg_oa_hand_xray_fig4_5.png"
   },
   {
+    "id": "cpg-qbb8cjb",
     "question_text": "A 64-year-old woman has typical knee OA. Her GP is considering MRI of the knee and musculoskeletal ultrasound to \"confirm\" the diagnosis. Which statement fits the CPG?",
-    "option_a": "Weight-bearing plain radiographs; MRI and ultrasound are seldom needed",
-    "option_b": "Non-weight-bearing radiographs are the standard views for OA",
-    "option_c": "Ultrasound is the standard imaging modality for knee OA",
-    "option_d": "MRI is the standard imaging, with X-rays only if MRI is unavailable",
-    "correct_option": "A",
+    "option_a": "Non-weight-bearing radiographs are the standard views for OA assessment",
+    "option_b": "Ultrasound is the standard imaging modality for diagnosing knee OA",
+    "option_c": "MRI is the standard imaging, with X-rays only if MRI is unavailable",
+    "option_d": "Weight-bearing plain films; MRI and ultrasound are seldom needed",
+    "correct_option": "D",
     "explanation": "Rationale: Plain radiography remains the standard imaging for OA, and should be a weight-bearing standing AP view for hip and knee. MRI and musculoskeletal ultrasound are seldom indicated for diagnosis, though ultrasound may be useful in early hand arthritis (it visualises cartilage) and can show synovial inflammation in symptomatic hand and knee OA. Teaching point: Weight-bearing plain X-ray is the standard. MRI and ultrasound are seldom needed.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 5.2.",
     "tag": "CPG Osteoarthritis 2013"
   },
@@ -9609,32 +9614,37 @@ const cpgBank = [
     "tag": "CPG Osteoarthritis 2013"
   },
   {
-    "question_text": "A 57-year-old woman weighing 98 kg with a BMI of 36 kg/m2 has knee OA. She has 3 months of physiotherapy planned and asks how much weight loss helps. Which statement fits the CPG evidence?",
-    "option_a": "Weight loss should wait until pain is controlled with drugs first",
-    "option_b": "Each unit lost cuts load per step 4-fold, so emphasise weight loss in knee OA",
-    "option_c": "Each unit lost cuts load per step 4-fold, and the effect is proven in hip OA",
-    "option_d": "Weight loss helps only when it is more than 20% of body weight",
-    "correct_option": "B",
-    "explanation": "Rationale: Obesity is an important modifiable risk factor for development and progression of knee OA. In an RCT, each unit of weight loss reduced the load on the knee per step four-fold during daily activities. Weight reduction reduces pain and improves function (Grade A). There is no evidence on the effect of weight loss in hip OA. Teaching point: Emphasise weight loss in overweight knee OA. Each unit lost reduces knee load per step about 4-fold.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 6.1b(i); Recommendation 3.",
-    "tag": "CPG Osteoarthritis 2013"
+    "id": "cpg-q1k4plj7",
+    "question_text": "A 57-year-old woman weighing 98 kg with a BMI of 36 kg/m² has knee OA and 3 months of physiotherapy planned. She asks how much weight loss helps. Which statements fit the CPG evidence?\n\nI. Obesity is an important modifiable risk factor for knee OA progression.\nII. Each unit of weight lost reduces the load on the knee per step four-fold.\nIII. Weight loss helps only when it exceeds 20% of body weight.\nIV. Weight reduction reduces pain and improves function (Grade A).\nV. The benefit of weight loss is proven in hip OA.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and IV only",
+    "option_b": "I, III and V only",
+    "option_c": "II, III and IV only",
+    "option_d": "III, IV and V only",
+    "option_e": "I, IV and V only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✔ · V ✘ There is no evidence in hip OA.\nRationale: Obesity is an important modifiable risk factor for development and progression of knee OA. In an RCT, each unit of weight loss reduced the load on the knee per step four-fold during daily activities. Weight reduction reduces pain and improves function (Grade A). There is no evidence on the effect of weight loss in hip OA. Teaching point: Emphasise weight loss in overweight knee OA. Each unit lost reduces knee load per step about 4-fold.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 6.1b(i); Recommendation 3.",
+    "tag": "CPG Osteoarthritis 2013",
+    "format": "K"
   },
   {
+    "id": "cpg-q6kxirf",
     "question_text": "A 63-year-old woman with moderate knee OA, BMI 32 kg/m2 and hypertension is worried that exercise will \"wear out\" her joint. She has been inactive for a year. Her physiotherapist suggests an individualised programme. Which statement best reflects the CPG?",
-    "option_a": "Strengthening is the only proven exercise, and aerobic exercise is not advised",
-    "option_b": "Home exercise without supervision is preferred, with one type clearly best",
-    "option_c": "Exercise does not worsen OA, and it should be individualised, supervised and regular",
-    "option_d": "Exercise speeds cartilage loss, so it should be limited to short, light walks",
-    "correct_option": "C",
+    "option_a": "Exercise does not worsen OA; programmes should be individualised and supervised",
+    "option_b": "Strengthening is the only proven exercise, and aerobic exercise is not advised",
+    "option_c": "Unsupervised home exercise is preferred, with one type clearly the best",
+    "option_d": "Exercise speeds cartilage loss, so activity should be limited to short, light walks",
+    "correct_option": "A",
     "explanation": "Rationale: Exercise is effective at reducing pain in hip and knee OA. Regular non-competitive exercise does not exacerbate OA or increase the likelihood of joint replacement. Programmes should be individualised, supervised and done regularly (Grade C), with graded activity, goal setting, feedback and positive reinforcement to improve adherence. One type of exercise (strength, aerobic or mixed) has not been shown to be better than another. Land-based or aquatic exercise may be used for short-term benefit (Grade A). Teaching point: Exercise helps OA and does not harm joints. Individualise it, supervise it and keep it regular.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 6.1b(ii), 6.1c; Recommendation 4.",
     "tag": "CPG Osteoarthritis 2013"
   },
   {
+    "id": "cpg-qp3busi",
     "question_text": "A 68-year-old man with knee OA and obesity finds land-based exercise painful. His physiotherapist suggests hydrotherapy. What does the CPG say about aquatic exercise?",
-    "option_a": "Short-term pain and function improved, but not walking ability or stiffness",
-    "option_b": "Short-term pain, walking ability and stiffness all improved",
-    "option_c": "It is contraindicated in hip OA but helpful in knee OA",
-    "option_d": "It gave benefit lasting 5 years, with no effect on pain relief",
-    "correct_option": "A",
+    "option_a": "Short-term pain, walking ability and stiffness all improved significantly in the review",
+    "option_b": "Short-term pain and function gains, but no clear walking or stiffness benefit",
+    "option_c": "Contraindicated in hip OA, though helpful in knee OA when land exercise fails",
+    "option_d": "Benefit lasted 5 years, although it gave no pain relief at any point",
+    "correct_option": "B",
     "explanation": "Rationale: A Cochrane review found aquatic exercise gave short-term benefit for hip and knee OA (pain and function), with no statistically significant effect on walking ability and, in the comparison with land-based exercise, no effect on stiffness. Land-based or aquatic exercise may be used for short-term benefit (Grade A). Teaching point: Aquatic exercise helps pain and function short-term, but not walking ability or stiffness.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 6.1c(i); Recommendation 4.",
     "tag": "CPG Osteoarthritis 2013"
   },
@@ -9765,12 +9775,13 @@ const cpgBank = [
     "format": "K"
   },
   {
+    "id": "cpg-qnodunz",
     "question_text": "A 60-year-old man with knee OA asks about glucosamine. He is allergic to shellfish and has type 2 diabetes. His friend takes \"glucosamine HCl with chondroitin\" bought online. Which statement is consistent with the CPG?",
-    "option_a": "Glucosamine is contraindicated in all diabetic patients",
-    "option_b": "Glucosamine sulfate 1500 mg/day, reviewed at 3 months; avoid in shellfish allergy",
-    "option_c": "Glucosamine hydrochloride plus chondroitin as a proven first choice",
+    "option_a": "Glucosamine is contraindicated in every patient with diabetes mellitus",
+    "option_b": "Glucosamine hydrochloride with chondroitin is a proven first choice",
+    "option_c": "Glucosamine sulfate 1500 mg/day, reviewed at 3 months; avoid in shellfish allergy",
     "option_d": "Glucosamine sulfate 1500 mg/day, reviewed at 12 months; shellfish is irrelevant",
-    "correct_option": "B",
+    "correct_option": "C",
     "explanation": "Rationale: Glucosamine sulfate 1500 mg per day may be used for pain relief in knee OA (Grade C), with evaluation at 3 months before deciding on continuation. Glucosamine hydrochloride, or its combination with chondroitin, was not efficacious as a structure or symptom modifier. It is contraindicated in shellfish allergy and phenylketonuria, and needs special precaution in diabetes. Evidence came largely from pharmaceutical-sponsored studies. Teaching point: Glucosamine sulfate 1500 mg/day, review at 3 months. Avoid in shellfish allergy; caution in diabetes.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 6.2a(iv); Recommendation 10; Appendix 8.",
     "tag": "CPG Osteoarthritis 2013"
   },
@@ -9787,14 +9798,17 @@ const cpgBank = [
     "format": "K"
   },
   {
-    "question_text": "A 66-year-old woman with knee OA is prescribed diacerein. She has ulcerative colitis in remission and takes antacids daily. Two weeks later she notices dark yellow urine and loose stools. Which statement is most accurate?",
-    "option_a": "Contraindicated in IBD; antacids should be taken at the same time",
-    "option_b": "Safe in IBD; yellow urine means liver failure",
-    "option_c": "Safe in IBD at half dose; antacids increase absorption",
-    "option_d": "Contraindicated in IBD; yellow urine is benign; separate from antacids",
-    "correct_option": "D",
-    "explanation": "Rationale: Diacerein (50 mg twice daily; start at 25 mg daily in some cases) may be used in knee OA (Grade C), with modest efficacy and frequent diarrhoea, abdominal pain, nausea and vomiting. It is contraindicated in ulcerative colitis, Crohn's disease, intestinal obstruction, hypersensitivity to anthraquinones and severe liver failure. Intense yellow urine is a benign effect. Antacids decrease absorption, so they should be taken after an interval of two hours. Teaching point: Diacerein: avoid in IBD. Causes diarrhoea and yellow urine. Separate from antacids by 2 hours.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 6.2a(v); Appendix 8; Recommendation 11.",
-    "tag": "CPG Osteoarthritis 2013"
+    "id": "cpg-q14h5dve",
+    "question_text": "A 66-year-old woman with knee OA is prescribed diacerein. She has ulcerative colitis in remission and takes antacids daily. Two weeks later she notices dark yellow urine and loose stools. Which statements are correct?\n\nI. Diacerein is contraindicated in ulcerative colitis and Crohn's disease.\nII. Intense yellow urine is a benign effect of the drug.\nIII. Antacids should be taken at the same time to reduce diarrhoea.\nIV. Antacids decrease diacerein absorption, so doses should be separated.\nV. Diacerein is safe in inflammatory bowel disease at half dose.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and V only",
+    "option_b": "I, II and IV only",
+    "option_c": "II, III and IV only",
+    "option_d": "I, IV and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✔ · V ✘.\nRationale: Diacerein (50 mg twice daily; start at 25 mg daily in some cases) may be used in knee OA (Grade C), with modest efficacy and frequent diarrhoea, abdominal pain, nausea and vomiting. It is contraindicated in ulcerative colitis, Crohn's disease, intestinal obstruction, hypersensitivity to anthraquinones and severe liver failure. Intense yellow urine is a benign effect. Antacids decrease absorption, so they should be taken after an interval of two hours. Teaching point: Diacerein: avoid in IBD. Causes diarrhoea and yellow urine. Separate from antacids by 2 hours.\nReference: Malaysian CPG Management of Osteoarthritis (2013), Section 6.2a(v); Appendix 8; Recommendation 11.",
+    "tag": "CPG Osteoarthritis 2013",
+    "format": "K"
   },
   {
     "question_text": "A 69-year-old man with knee OA has a flare with a warm effusion, with pain not controlled by paracetamol and a topical NSAID. Aspiration shows non-inflammatory fluid with negative culture. He asks about an injection.\n\nI. Oral corticosteroids have no role in OA.\nII. It may be used in acute exacerbations, especially with an effusion (Grade A).\nIII. Intra-articular steroid is first line before paracetamol or exercise in all knee OA.\nIV. Intra-articular steroid is disease-modifying, with benefit lasting at least 12 months.\nV. Intra-articular corticosteroid gives short-term pain relief in knee OA (NNT 3-4 at one week).\n\nWhich of the following statements are correct?",
@@ -10413,12 +10427,13 @@ const cpgBank = [
     "tag": "CPG Head Injury 2015"
   },
   {
+    "id": "cpg-qnzuolx",
     "question_text": "A 34-year-old woman with a head injury after a fall has a GCS of 14. SpO2 on room air is 88%. Her airway is patent and she has no chest injury. What is the most appropriate immediate action?",
-    "option_a": "Give supplemental oxygen and correct the hypoxaemia immediately",
-    "option_b": "Observe for 15 minutes to see whether the saturation improves",
-    "option_c": "Intubate immediately because SpO2 is below 90%",
-    "option_d": "Hyperventilate to an ETCO2 of 25 mmHg",
-    "correct_option": "A",
+    "option_a": "Observe for 15 minutes to see whether the saturation recovers on its own",
+    "option_b": "Intubate immediately because the SpO2 is below 90% on room air",
+    "option_c": "Hyperventilate to an ETCO2 of 25 mmHg to reduce intracranial pressure",
+    "option_d": "Oxygen supplementation, correcting the hypoxaemia immediately",
+    "correct_option": "D",
     "explanation": "Rationale: Hypoxaemia (SpO2 below 90%) is the most important factor related to worse outcome in head injury and must be corrected immediately, with oxygen supplementation for all head injury patients. An airway is established for GCS ≤8, an inability to maintain the airway, or hypoxaemia not corrected by oxygen. Hyperventilation (ETCO2 below 35 mmHg) is avoided unless there are signs of cerebral herniation, and normal ETCO2 is 35-40 mmHg. Teaching point: SpO2 <90% in head injury: give oxygen at once. Intubate if it is not corrected, GCS ≤8 or the airway is not maintained.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Section 5.2; Recommendation 2.",
     "tag": "CPG Head Injury 2015"
   },
@@ -10454,14 +10469,17 @@ const cpgBank = [
     "tag": "CPG Head Injury 2015"
   },
   {
-    "question_text": "A 72-year-old woman fell from standing height and hit her head. She is alert, GCS 15, on warfarin, with BP 112/70 mmHg and a pulse of 96/min. A paramedic notes the mechanism as \"trivial\". Which statement fits the CPG triage algorithm?",
-    "option_a": "Only a fall over 6 metres triggers escalation",
-    "option_b": "Warfarin matters only if INR is above 5",
-    "option_c": "A ground-level fall is a green-zone mechanism",
-    "option_d": "Age ≥65 and anticoagulation raise the triage zone",
-    "correct_option": "D",
-    "explanation": "Rationale: Step 4 of the algorithm assesses special patients: older adults (risk of injury and death rises from age 65, SBP below 110 may represent shock, and low-impact mechanisms such as ground-level falls can cause severe injury) and anticoagulation or bleeding disorders. These raise the zone. Falls over 6 metres (about two storeys) are a mechanism criterion for the high-energy step, so a low fall alone would not. She also meets referral criteria (age ≥65 and anticoagulant) and CT criteria. Teaching point: Older and anticoagulated patients need escalation even with a trivial mechanism.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Algorithm 2 (step 4); Recommendation 3.",
-    "tag": "CPG Head Injury 2015"
+    "id": "cpg-q1tbqvsb",
+    "question_text": "A 72-year-old woman fell from standing height and hit her head. She is alert, GCS 15, on warfarin, with BP 112/70 mmHg and pulse 96/min. A paramedic notes the mechanism as \"trivial\". Which statements fit the CPG triage algorithm?\n\nI. Age ≥65 years raises the triage zone.\nII. Anticoagulation or a bleeding disorder raises the triage zone.\nIII. A ground-level fall is always a green-zone mechanism.\nIV. Low-impact mechanisms such as ground-level falls can cause severe injury in older adults.\nV. Warfarin matters only if the INR is above 5.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and V only",
+    "option_b": "II, III and V only",
+    "option_c": "I, II and IV only",
+    "option_d": "I, IV and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "C",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✔ · V ✘.\nRationale: Step 4 of the algorithm assesses special patients: older adults (risk of injury and death rises from age 65, SBP below 110 may represent shock, and low-impact mechanisms such as ground-level falls can cause severe injury) and anticoagulation or bleeding disorders. These raise the zone. Falls over 6 metres (about two storeys) are a mechanism criterion for the high-energy step, so a low fall alone would not. She also meets referral criteria (age ≥65 and anticoagulant) and CT criteria. Teaching point: Older and anticoagulated patients need escalation even with a trivial mechanism.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Algorithm 2 (step 4); Recommendation 3.",
+    "tag": "CPG Head Injury 2015",
+    "format": "K"
   },
   {
     "id": "cpg-qyk9xyl",
@@ -10488,21 +10506,23 @@ const cpgBank = [
     "format": "K"
   },
   {
+    "id": "cpg-q51r2qy",
     "question_text": "A 36-year-old woman with a mild head injury is awaiting CT in the ED. The nurse asks how often she should record observations. Which monitoring does the CPG recommend?",
-    "option_a": "Vital signs are unnecessary in mild head injury",
-    "option_b": "Observations only if the headache worsens",
-    "option_c": "GCS every 6 hours with no pupil examination",
-    "option_d": "Head chart with GCS, BP, pulse and pupils at least hourly",
-    "correct_option": "D",
+    "option_a": "A head chart (GCS, BP, pulse, pupils) recorded at least hourly",
+    "option_b": "Vital signs are unnecessary in a patient with mild head injury and GCS 15",
+    "option_c": "Observations only if the headache worsens while awaiting the scan",
+    "option_d": "GCS every 6 hours without pupil examination until the CT is reported",
+    "correct_option": "A",
     "explanation": "Rationale: A head chart including serial GCS, BP, pulse rate and pupil size should be recorded at least hourly in the ED, including while waiting for CT or transfer, and monitored for signs of intracranial hypertension (decreased pupillary response, hypertension with bradycardia, posturing, abnormal breathing). Any deterioration should prompt immediate re-evaluation by the attending doctor. Teaching point: Head chart (GCS, BP, pulse, pupils) at least hourly. Any deterioration means immediate review.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Recommendation 6; Recommendation 9.",
     "tag": "CPG Head Injury 2015"
   },
   {
+    "id": "cpg-q1798eza",
     "question_text": "Four patients with mild head injury, no CT indication and GCS 15, are being considered for observation in the ED for a minimum of six hours. Which patient can be safely observed in the ED?",
-    "option_a": "30-year-old who is drunk with an isolated head injury",
-    "option_b": "58-year-old, no deficit, no anticoagulant, sober, no other injury",
-    "option_c": "40-year-old on warfarin with a normal examination",
-    "option_d": "66-year-old on aspirin 100 mg, no deficit",
+    "option_a": "30-year-old who is intoxicated with alcohol, with an isolated head injury",
+    "option_b": "58-year-old with no deficit, not anticoagulated, sober, no other injury",
+    "option_c": "40-year-old on warfarin with a normal neurological examination and GCS 15",
+    "option_d": "66-year-old on aspirin 100 mg daily, no deficit and no other injury",
     "correct_option": "B",
     "explanation": "Rationale: Criteria for ED observation (minimum 6 hours): GCS 15 on arrival or 2 hours later, no neurological abnormality, age under 65, not on anticoagulant or antiplatelet therapy, no coagulopathy, no multiple injuries, not intoxicated and not under the influence of psychotropic drugs. Patients with mild head injury aged ≥65 or on antithrombotics should be admitted directly to the ward irrespective of CT findings. Teaching point: ED observation needs age <65, no antithrombotics, no intoxication, no other injuries and a normal examination.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Recommendation 7.",
     "tag": "CPG Head Injury 2015"
@@ -10519,14 +10539,17 @@ const cpgBank = [
     "tag": "CPG Head Injury 2015"
   },
   {
-    "question_text": "A 46-year-old man observed for 6 hours has GCS 15, and a normal CT, but vomited twice 3 hours ago. He lives alone in a remote area without transport. What should happen?",
-    "option_a": "Admit: vomiting ≥2 and a social problem",
-    "option_b": "Discharge with a leaflet only",
-    "option_c": "Observe at home with a neighbour",
-    "option_d": "Discharge, as the CT is normal",
-    "correct_option": "A",
-    "explanation": "Rationale: After 6 hours of ED observation, patients are admitted if they have clinically significant CT abnormalities, GCS <15, worrying signs (vomiting ≥2 times, seizure, diffuse headache, amnesia, abnormal behaviour, neurological deficit), other injuries needing admission, or a social problem (no supervision by a responsible adult, transport issue, remote area). He has two features. Discharge is for low-risk patients with a reliable carer. Teaching point: Admit after observation for CT abnormality, GCS <15, worrying symptoms, other injuries or social problems.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Recommendation 10.",
-    "tag": "CPG Head Injury 2015"
+    "id": "cpg-qjlqvl6",
+    "question_text": "A 46-year-old man observed in the ED for 6 hours has GCS 15 and a normal CT, but vomited twice 3 hours ago. He lives alone in a remote area without transport. Which statements are correct?\n\nI. Vomiting two or more times is a worrying sign that favours admission.\nII. A social problem such as living alone without transport is an admission criterion.\nIII. A normal CT allows discharge regardless of other findings.\nIV. Discharge with a leaflet only is appropriate.\nV. He should be admitted.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and IV only",
+    "option_b": "II, III and V only",
+    "option_c": "I, IV and V only",
+    "option_d": "I, II and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "D",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✘ · V ✔.\nRationale: After 6 hours of ED observation, patients are admitted if they have clinically significant CT abnormalities, GCS <15, worrying signs (vomiting ≥2 times, seizure, diffuse headache, amnesia, abnormal behaviour, neurological deficit), other injuries needing admission, or a social problem (no supervision by a responsible adult, transport issue, remote area). He has two features. Discharge is for low-risk patients with a reliable carer. Teaching point: Admit after observation for CT abnormality, GCS <15, worrying symptoms, other injuries or social problems.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Recommendation 10.",
+    "tag": "CPG Head Injury 2015",
+    "format": "K"
   },
   {
     "id": "cpg-q1jia4xh",
@@ -10561,12 +10584,13 @@ const cpgBank = [
     "tag": "CPG Head Injury 2015"
   },
   {
+    "id": "cpg-qaddu1b",
     "question_text": "A 35-year-old woman with a mild head injury (GCS 15, no CT indication) is being observed in the ED. At 3 hours she vomits twice and becomes irritable. What is the next step?",
-    "option_a": "Discharge with advice, as GCS is still 15",
-    "option_b": "Continue observation only, and re-examine in 6 hours",
-    "option_c": "Skull X-ray and discharge",
-    "option_d": "Head CT within 1-2 hours of the risk factor being identified",
-    "correct_option": "D",
+    "option_a": "Discharge with advice, as the GCS is still 15",
+    "option_b": "Continue observation alone and re-examine in 6 hours",
+    "option_c": "Head CT within 1–2 hours of the new risk factor",
+    "option_d": "Skull X-ray, then discharge if no fracture is seen",
+    "correct_option": "C",
     "explanation": "Rationale: For risk factors that arise during observation (GCS <15, post-traumatic seizure, focal neurological deficit, vomiting ≥2, worsening diffuse headache, abnormal behaviour, amnesia) the CPG's algorithm advises head CT within 1-2 hours of the risk factor being identified. A provisional verbal radiology report should be available within 1 hour. Her airway and haemodynamics should be secure before the scan. Teaching point: New risk factors during observation: CT within 1-2 hours.\nReference: Malaysian CPG Early Management of Head Injury in Adults (2015), Algorithm 3.",
     "tag": "CPG Head Injury 2015"
   },
