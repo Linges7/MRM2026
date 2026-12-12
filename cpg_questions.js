@@ -6931,14 +6931,17 @@ const cpgBank = [
     "format": "K"
   },
   {
-    "question_text": "A 47-year-old man diagnosed with T2DM a year ago has a negative urine protein dipstick. An early morning spot UACR is 4.2 mg/mmol. He has no fever, urinary symptoms or heart failure. BP is 128/78 mmHg off treatment and eGFR is 96 ml/min/1.73 m2. What is the most appropriate next step?",
-    "option_a": "Start an ACE inhibitor now",
-    "option_b": "Renal ultrasound",
-    "option_c": "Repeat UACR twice within 3-6 months",
-    "option_d": "24-hour urine protein collection",
-    "correct_option": "C",
-    "explanation": "Rationale: Albuminuria varies with hydration, exercise and infection. When microalbuminuria is detected, the CPG requires confirmation by repeating the test twice within 3-6 months, after excluding UTI and heart failure. DKD is diagnosed if 2 of 3 tests are positive. Starting treatment on a single result is premature. Ultrasound is for rapid decline or suspected obstruction. A 24-hour collection is less practical than UACR. Teaching point: One abnormal UACR is not DKD. Confirm with 2 of 3 positive tests over 3-6 months.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 5.2 (Assessment of albuminuria; Figure 5-1).",
-    "tag": "CPG Type 2 Diabetes 2020"
+    "id": "cpg-q56ujy5",
+    "question_text": "A 47-year-old man diagnosed with T2DM a year ago has a negative urine protein dipstick. An early morning spot UACR is 4.2 mg/mmol. He has no fever, urinary symptoms or heart failure. BP is 128/78 mmHg off treatment and eGFR is 96 ml/min/1.73 m2. Which statements about the next step are correct?\n\nI. Albuminuria varies with hydration, exercise and infection.\nII. A raised UACR should be confirmed by repeating the test twice within 3 to 6 months, after excluding UTI and heart failure.\nIII. Diabetic kidney disease is diagnosed if 2 of 3 tests are positive.\nIV. An ACE inhibitor should be started now on this single result.\nV. A 24-hour urine protein collection is preferred to UACR.\n\nWhich of the following statements are correct?",
+    "option_a": "I, IV and V only",
+    "option_b": "II, IV and V only",
+    "option_c": "I, II and IV only",
+    "option_d": "III, IV and V only",
+    "option_e": "I, II and III only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Premature on a single result · V ✘ Less practical than UACR.\nRationale: Albuminuria varies with hydration, exercise and infection. When microalbuminuria is detected, the CPG requires confirmation by repeating the test twice within 3-6 months, after excluding UTI and heart failure. DKD is diagnosed if 2 of 3 tests are positive. Starting treatment on a single result is premature. Ultrasound is for rapid decline or suspected obstruction. A 24-hour collection is less practical than UACR. Teaching point: One abnormal UACR is not DKD. Confirm with 2 of 3 positive tests over 3-6 months.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 5.2 (Assessment of albuminuria; Figure 5-1).",
+    "tag": "CPG Type 2 Diabetes 2020",
+    "format": "K"
   },
   {
     "question_text": "A 66-year-old woman with T2DM and DKD is on maximum-dose losartan and empagliflozin. Over 12 months her eGFR has fallen from 52 to 44 ml/min/1.73 m2 and her uPCR is stable at 0.5 g/day. BP is 128/76 mmHg and HbA1c is 7.1%. What is the most appropriate next step?",
@@ -6951,14 +6954,17 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
-    "question_text": "A 78-year-old woman with T2DM has burning pain in both feet that disturbs her sleep. Monofilament sensation is absent to the ankles. She has had two falls this year, lying-standing BP is 146/80 falling to 118/68 mmHg, and she lives alone. Which neuropathic pain drug is the least suitable for her?",
-    "option_a": "Pregabalin",
-    "option_b": "Duloxetine",
-    "option_c": "Gabapentin",
-    "option_d": "Amitriptyline",
-    "correct_option": "D",
-    "explanation": "Rationale: All four drug classes are CPG options for painful DSPN. However, tricyclic antidepressants carry a higher risk of sedation and orthostatic hypotension and should be used with caution in older people at risk of falls. She already has a postural drop of 28 mmHg and has had falls. If response is poor, switching class or combining two drugs is preferred to escalating one. Teaching point: Avoid tricyclics for painful neuropathy in fallers with postural hypotension.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 5.3 (Treatment of DSPN).",
-    "tag": "CPG Type 2 Diabetes 2020"
+    "id": "cpg-q1kawkbu",
+    "question_text": "A 78-year-old woman with T2DM has burning pain in both feet that disturbs her sleep. Monofilament sensation is absent to the ankles. She has had two falls this year, lying-standing BP is 146/80 falling to 118/68 mmHg, and she lives alone. Which statements about drug treatment for her painful neuropathy are correct?\n\nI. Pregabalin, gabapentin, duloxetine and tricyclic antidepressants are all CPG options for painful DSPN.\nII. Tricyclics carry a higher risk of sedation and orthostatic hypotension and need caution in older people at risk of falls.\nIII. With a postural drop of 28 mmHg and two falls, amitriptyline is the least suitable choice for her.\nIV. If response is poor, one drug should be escalated to its maximum dose before switching class or combining.\nV. Amitriptyline is the best first choice because it is the cheapest option.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and III only",
+    "option_b": "I, IV and V only",
+    "option_c": "II, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ · IV ✘ Switching class or combining two drugs is preferred to escalating one · V ✘.\nRationale: All four drug classes are CPG options for painful DSPN. However, tricyclic antidepressants carry a higher risk of sedation and orthostatic hypotension and should be used with caution in older people at risk of falls. She already has a postural drop of 28 mmHg and has had falls. If response is poor, switching class or combining two drugs is preferred to escalating one. Teaching point: Avoid tricyclics for painful neuropathy in fallers with postural hypotension.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 5.3 (Treatment of DSPN).",
+    "tag": "CPG Type 2 Diabetes 2020",
+    "format": "K"
   },
   {
     "question_text": "A 71-year-old man with T2DM for 20 years and CKD stage 4 has a non-healing ulcer on the right great toe. Foot pulses are difficult to feel. The ankle-brachial index is 1.42 on the right and 1.38 on the left. What is the most appropriate next step?",
@@ -6971,12 +6977,13 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
+    "id": "cpg-q1bw1q91",
     "question_text": "A 62-year-old man with T2DM and stable angina reports erectile dysfunction for a year. He takes metformin, atorvastatin, bisoprolol and isosorbide mononitrate 60 mg daily. Morning testosterone is normal. What is the most appropriate management?",
-    "option_a": "Sildenafil 50 mg as required",
-    "option_b": "Tadalafil 5 mg daily",
-    "option_c": "Testosterone replacement",
-    "option_d": "Urology referral for non-PDE5 therapy",
-    "correct_option": "D",
+    "option_a": "Sildenafil 50 mg as required, taken at least 4 hours after his nitrate dose",
+    "option_b": "Tadalafil 5 mg daily, as low-dose daily dosing is considered safe alongside nitrates",
+    "option_c": "Refer to urology for non-PDE5 options, since he takes a long-acting nitrate",
+    "option_d": "Testosterone replacement, since erectile dysfunction in diabetes is mainly hypogonadal",
+    "correct_option": "C",
     "explanation": "Rationale: PDE5 inhibitors are first line for ED but are contraindicated with nitrates, unstable angina or poor exercise tolerance. A daily low-dose PDE5 inhibitor is still a PDE5 inhibitor. Testosterone helps only symptomatic hypogonadal men, and his level is normal. The CPG advises urology referral when PDE5 inhibitors are contraindicated, for options such as intracavernosal therapy, intraurethral alprostadil or vacuum devices. Teaching point: Nitrates mean no PDE5 inhibitor at any dose. Refer to urology for other options.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 5.6.1 (Erectile dysfunction).",
     "tag": "CPG Type 2 Diabetes 2020"
   },
@@ -7011,14 +7018,17 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
-    "question_text": "A 64-year-old man with T2DM has ischaemic cardiomyopathy (LVEF 32%) and was admitted with decompensated heart failure 2 months ago. He takes metformin 1 g twice daily, sacubitril/valsartan, bisoprolol and spironolactone. HbA1c is 7.8% and eGFR is 58 ml/min/1.73 m2. Which glucose-lowering add-on is most appropriate?",
-    "option_a": "Saxagliptin",
-    "option_b": "Pioglitazone",
-    "option_c": "Dapagliflozin",
-    "option_d": "Glimepiride",
-    "correct_option": "C",
-    "explanation": "Rationale: SGLT2 inhibitors reduce CV death and heart failure hospitalisation in HFrEF (DAPA-HF, EMPEROR-Reduced), with or without diabetes. The CPG says they should be considered even when HbA1c is at target. Saxagliptin increased heart failure admissions and should be avoided in pre-existing heart failure. TZDs are contraindicated in CCF. Glimepiride is CV-neutral and gives no heart failure benefit. Teaching point: HFrEF plus T2DM: add an SGLT2 inhibitor. Avoid saxagliptin and TZDs.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 5.4A (CVD management); Section 3.6.1.",
-    "tag": "CPG Type 2 Diabetes 2020"
+    "id": "cpg-qfouk5d",
+    "question_text": "A 64-year-old man with T2DM has ischaemic cardiomyopathy (LVEF 32%) and was admitted with decompensated heart failure 2 months ago. He takes metformin 1 g twice daily, sacubitril/valsartan, bisoprolol and spironolactone. HbA1c is 7.8% and eGFR is 58 ml/min/1.73 m2. Which statements about his glucose-lowering add-on are correct?\n\nI. SGLT2 inhibitors reduce CV death and heart failure hospitalisation in HFrEF.\nII. The benefit of SGLT2 inhibitors in heart failure applies only when HbA1c is above target.\nIII. Saxagliptin increased heart failure admissions and should be avoided in pre-existing heart failure.\nIV. Thiazolidinediones are contraindicated in congestive cardiac failure.\nV. Glimepiride gives a heart failure benefit and is the preferred add-on.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and V only",
+    "option_b": "I, III and IV only",
+    "option_c": "II, III and V only",
+    "option_d": "II, IV and V only",
+    "option_e": "III, IV and V only",
+    "correct_option": "B",
+    "explanation": "Statement check: I ✔ (DAPA-HF, EMPEROR-Reduced) · II ✘ Consider even when HbA1c is at target · III ✔ · IV ✔ · V ✘ Glimepiride is CV-neutral.\nRationale: SGLT2 inhibitors reduce CV death and heart failure hospitalisation in HFrEF (DAPA-HF, EMPEROR-Reduced), with or without diabetes. The CPG says they should be considered even when HbA1c is at target. Saxagliptin increased heart failure admissions and should be avoided in pre-existing heart failure. TZDs are contraindicated in CCF. Glimepiride is CV-neutral and gives no heart failure benefit. Teaching point: HFrEF plus T2DM: add an SGLT2 inhibitor. Avoid saxagliptin and TZDs.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 5.4A (CVD management); Section 3.6.1.",
+    "tag": "CPG Type 2 Diabetes 2020",
+    "format": "K"
   },
   {
     "question_text": "A 58-year-old woman with T2DM had a non-ST-elevation MI a year ago. She takes metformin 1 g twice daily, and her HbA1c is 6.6%. BMI is 33 kg/m2 and eGFR 85 ml/min/1.73 m2. She is keen to lose weight and asks whether any change to her diabetes treatment is needed. What is the most appropriate change?",
@@ -7061,21 +7071,25 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
-    "question_text": "A 49-year-old man is diagnosed with T2DM on routine screening. He has no symptoms and no weight loss. HbA1c is 9.2% and fasting glucose 11.2 mmol/l. Urine ketones are negative. eGFR is 92 ml/min/1.73 m2 and he has no CVD. According to the CPG treatment algorithm, what is the most appropriate initial pharmacological approach?",
-    "option_a": "Metformin monotherapy",
-    "option_b": "Dual combination therapy",
-    "option_c": "Triple combination therapy",
-    "option_d": "Basal insulin with OGLD",
+    "id": "cpg-qyb1dte",
+    "question_text": "A 49-year-old man is diagnosed with T2DM on routine screening. He has no symptoms and no weight loss. HbA1c is 9.2% and fasting glucose 11.2 mmol/l. Urine ketones are negative. eGFR is 92 ml/min/1.73 m2 and he has no CVD. Which statements about the CPG treatment algorithm for him are correct?\n\nI. His HbA1c falls in the 8.5 to 10.0% band.\nII. Triple combination therapy is the recommended initial approach for this band.\nIII. Basal insulin is mandatory because his HbA1c exceeds 9%.\nIV. Metformin monotherapy is adequate.\nV. Dual combination therapy is the recommended approach for this band.\n\nWhich of the following statements are correct?",
+    "option_a": "I and III only",
+    "option_b": "II and IV only",
+    "option_c": "I and II only",
+    "option_d": "III and V only",
+    "option_e": "IV and V only",
     "correct_option": "C",
-    "explanation": "Rationale: The CPG algorithm for newly diagnosed T2DM uses HbA1c bands: <6.5% consider metformin; 6.5-7.4% mono or dual therapy; 7.5-8.4% dual; 8.5-10.0% (FPG 10.0-13.0) triple combination; >10.0% (FPG >13.0) or symptomatic, basal or premixed insulin with combination therapy. At 9.2% and asymptomatic, he is in the triple combination band. Teaching point: New T2DM by HbA1c: 6.5-7.4% mono/dual, 7.5-8.4% dual, 8.5-10% triple, >10% or symptomatic insulin.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 3.7, Figure 3-3.",
-    "tag": "CPG Type 2 Diabetes 2020"
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Insulin is for HbA1c >10% (FPG >13) or symptomatic patients · IV ✘ That is for <6.5% · V ✘ That is the 7.5–8.4% band.\nRationale: The CPG algorithm for newly diagnosed T2DM uses HbA1c bands: <6.5% consider metformin; 6.5-7.4% mono or dual therapy; 7.5-8.4% dual; 8.5-10.0% (FPG 10.0-13.0) triple combination; >10.0% (FPG >13.0) or symptomatic, basal or premixed insulin with combination therapy. At 9.2% and asymptomatic, he is in the triple combination band. Teaching point: New T2DM by HbA1c: 6.5-7.4% mono/dual, 7.5-8.4% dual, 8.5-10% triple, >10% or symptomatic insulin.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 3.7, Figure 3-3.",
+    "tag": "CPG Type 2 Diabetes 2020",
+    "format": "K"
   },
   {
+    "id": "cpg-q1ukbjx2",
     "question_text": "A 38-year-old woman presents with 6 weeks of thirst, polyuria and 5 kg weight loss. HbA1c is 11.8% and fasting glucose 15.6 mmol/l. Blood ketones are 0.4 mmol/l and venous pH 7.38. GAD antibodies are negative. BMI is 29 kg/m2. What is the most appropriate initial treatment?",
-    "option_a": "Metformin plus sitagliptin",
-    "option_b": "Triple oral combination",
-    "option_c": "GLP1-RA plus metformin",
-    "option_d": "Basal insulin plus metformin",
+    "option_a": "Metformin plus sitagliptin, with review of the HbA1c at 3 months",
+    "option_b": "Triple oral combination therapy, with early review of symptoms in 4 weeks",
+    "option_c": "A GLP1-RA with metformin, given her BMI of 29 kg/m2 and absence of ketoacidosis",
+    "option_d": "Start basal insulin (about 10 U, or 0.1–0.2 U/kg/day) with metformin",
     "correct_option": "D",
     "explanation": "Rationale: Symptomatic hyperglycaemia with catabolism (weight loss) and HbA1c above 10% or FPG above 13.0 mmol/l are CPG indications for insulin as initial therapy, combined with OGLDs. She is not in DKA, so this is outpatient basal insulin (10 U, or 0.1-0.2 U/kg/day) plus metformin. Oral combinations or a GLP1-RA are too slow for catabolic hyperglycaemia and are not a substitute for insulin. Teaching point: Weight loss with HbA1c >10% or FPG >13 mmol/l: start insulin from diagnosis.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 3.6.5; Figure 3-2; Figure 3-3.",
     "tag": "CPG Type 2 Diabetes 2020"
@@ -7111,14 +7125,17 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
-    "question_text": "A 55-year-old man with T2DM takes premixed insulin 30/70: 24 U before breakfast and 16 U before dinner. HbA1c is 7.2%. After a pre-Ramadan assessment he is judged at moderate risk and plans to fast. What is the most appropriate insulin adjustment?",
-    "option_a": "24 U at Iftar; 16 U reduced by 20-50% at Sahur",
-    "option_b": "16 U at Iftar; 24 U at Sahur",
-    "option_c": "24 U at Iftar; 16 U unchanged at Sahur",
-    "option_d": "40 U once daily at Sahur",
-    "correct_option": "A",
-    "explanation": "Rationale: For twice-daily premixed insulin, the doses are reversed: the usual morning dose is given at Iftar, and the evening dose at Sahur, reduced by 20-50% to prevent daytime hypoglycaemia (or a switch to short- or rapid-acting insulin). Giving the larger dose at Sahur, or not reducing the Sahur dose, exposes him to hypoglycaemia late in the fast. A single large Sahur dose is worse still. Teaching point: Premixed BD in Ramadan: morning dose at Iftar, and the evening dose at Sahur reduced by 20-50%.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 6.4, Table 6-6.",
-    "tag": "CPG Type 2 Diabetes 2020"
+    "id": "cpg-q15zypxx",
+    "question_text": "A 55-year-old man with T2DM takes premixed insulin 30/70: 24 U before breakfast and 16 U before dinner. HbA1c is 7.2%. After a pre-Ramadan assessment he is judged at moderate risk and plans to fast. Which statements about his insulin adjustment are correct?\n\nI. The usual morning dose (24 U) is given at Iftar.\nII. The evening dose is given at Sahur and reduced by 20 to 50%.\nIII. The doses are swapped: 16 U at Iftar and 24 U at Sahur.\nIV. The larger dose is given at Sahur without reduction.\nV. The total of 40 U is given once daily at Sahur.\n\nWhich of the following statements are correct?",
+    "option_a": "I and III only",
+    "option_b": "II and IV only",
+    "option_c": "III and V only",
+    "option_d": "I and II only",
+    "option_e": "IV and V only",
+    "correct_option": "D",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ · IV ✘ · V ✘ A single large Sahur dose risks hypoglycaemia late in the fast.\nRationale: For twice-daily premixed insulin, the doses are reversed: the usual morning dose is given at Iftar, and the evening dose at Sahur, reduced by 20-50% to prevent daytime hypoglycaemia (or a switch to short- or rapid-acting insulin). Giving the larger dose at Sahur, or not reducing the Sahur dose, exposes him to hypoglycaemia late in the fast. A single large Sahur dose is worse still. Teaching point: Premixed BD in Ramadan: morning dose at Iftar, and the evening dose at Sahur reduced by 20-50%.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 6.4, Table 6-6.",
+    "tag": "CPG Type 2 Diabetes 2020",
+    "format": "K"
   },
   {
     "question_text": "A 61-year-old woman on gliclazide MR 60 mg and metformin is fasting in Ramadan. Two hours after Imsak (dawn) she feels slightly shaky. Capillary glucose is 3.7 mmol/l. She would like to complete the fast if possible. What is the most appropriate advice?",
@@ -7131,22 +7148,24 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
+    "id": "cpg-q1pmpk9e",
     "question_text": "A 58-year-old man takes metformin 1 g twice daily and gliclazide MR 90 mg each morning. HbA1c is 7.0%. He is moderate risk and intends to fast. What is the most appropriate change to his gliclazide MR?",
-    "option_a": "Take at Iftar; consider a dose reduction",
-    "option_b": "Take at Sahur, same dose",
-    "option_c": "Split between Sahur and Iftar",
-    "option_d": "Stop for the whole month",
+    "option_a": "Take it at Iftar rather than Sahur, and consider reducing the dose a little",
+    "option_b": "Take it at Sahur at the same dose, since his risk category is only moderate",
+    "option_c": "Split the dose equally between Sahur and Iftar to even out the daily effect",
+    "option_d": "Stop it for the whole month and continue metformin alone to avoid any hypoglycaemia",
     "correct_option": "A",
     "explanation": "Rationale: Under the CPG's Ramadan adjustment table, gliclazide MR (and glimepiride) is switched to Iftar and the dose may need to be reduced. Taking a long-acting SU at Sahur puts its peak in the fasting day, when hypoglycaemia risk is highest. Splitting the dose is not the recommended approach. Stopping it is unnecessary at moderate risk. Metformin needs no change. Teaching point: In Ramadan, move gliclazide MR or glimepiride to Iftar and consider reducing the dose. Metformin is unchanged.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 6.4, Table 6-5.",
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
+    "id": "cpg-q1go5in2",
     "question_text": "A 50-year-old woman uses glargine 30 U at 07:00, with metformin. HbA1c is 6.6% and she has occasional pre-lunch readings of 4.2 mmol/l. She is moderate risk and plans to fast. What is the most appropriate glargine adjustment?",
-    "option_a": "Same dose at Sahur",
-    "option_b": "Same dose after Iftar",
-    "option_c": "Reduce 50%, give at Sahur",
-    "option_d": "Reduce 15-30%, give after Iftar",
-    "correct_option": "D",
+    "option_a": "Keep the same dose of glargine and give it at Sahur, before the fast begins",
+    "option_b": "Reduce the dose by 15 to 30% and give it after Iftar",
+    "option_c": "Keep the same dose of glargine and give it after Iftar, at the usual 30 U",
+    "option_d": "Reduce the dose by 50% and give it at Sahur, before the fast begins",
+    "correct_option": "B",
     "explanation": "Rationale: For basal insulin only, the dose is taken at bedtime or after Iftar. Patients who are well or tightly controlled should reduce the dose by 15-30% to avoid daytime hypoglycaemia. She is tightly controlled with low pre-lunch readings, so the dose should be both moved and reduced. Giving it at Sahur puts the most insulin into the fasting hours. A 50% cut is excessive. Teaching point: Basal insulin in Ramadan: give after Iftar or at bedtime, reduced by 15-30% if tightly controlled.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 6.4, Table 6-6.",
     "tag": "CPG Type 2 Diabetes 2020"
   },
@@ -7201,22 +7220,26 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
-    "question_text": "A 54-year-old man with T2DM has ALT 68 U/l and AST 52 U/l. Ultrasound shows a fatty liver with no focal lesion. Viral, autoimmune and iron studies are negative and he drinks no alcohol. Platelets are 168 x10^9/l. His FIB-4 score is in the indeterminate range. What is the most appropriate next step?",
-    "option_a": "Liver biopsy",
-    "option_b": "Repeat ALT in 1 year",
-    "option_c": "Liver stiffness measurement",
-    "option_d": "Start pioglitazone",
-    "correct_option": "C",
-    "explanation": "Rationale: For patients with indeterminate or high serum fibrosis markers, the CPG advises referral for liver stiffness measurement. Biopsy may be considered for a definitive diagnosis later, but it is not the next step. Annual repeat ALT ignores possible advanced fibrosis. For suspected NASH, the CPG favours a GLP1-RA and/or SGLT2 inhibitor, alongside lifestyle intervention as the mainstay. Teaching point: NAFLD with indeterminate fibrosis markers: elastography next.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 3.9.4 (Recommendations: Assessment and treatment of NAFLD).",
-    "tag": "CPG Type 2 Diabetes 2020"
+    "id": "cpg-qtrr17d",
+    "question_text": "A 54-year-old man with T2DM has ALT 68 U/l and AST 52 U/l. Ultrasound shows a fatty liver with no focal lesion. Viral, autoimmune and iron studies are negative and he drinks no alcohol. Platelets are 168 x10^9/l. His FIB-4 score is in the indeterminate range. Which statements are consistent with the CPG?\n\nI. Indeterminate fibrosis markers call for referral for liver stiffness measurement.\nII. Liver biopsy is not the next step, though it may be considered later for a definitive diagnosis.\nIII. Repeating ALT in one year is adequate.\nIV. Pioglitazone should be started now.\nV. For suspected NASH, a GLP1-RA and/or SGLT2 inhibitor is favoured alongside lifestyle intervention.\n\nWhich of the following statements are correct?",
+    "option_a": "I, III and IV only",
+    "option_b": "II, III and V only",
+    "option_c": "III, IV and V only",
+    "option_d": "I, IV and V only",
+    "option_e": "I, II and V only",
+    "correct_option": "E",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✘ Ignores possible advanced fibrosis · IV ✘ · V ✔.\nRationale: For patients with indeterminate or high serum fibrosis markers, the CPG advises referral for liver stiffness measurement. Biopsy may be considered for a definitive diagnosis later, but it is not the next step. Annual repeat ALT ignores possible advanced fibrosis. For suspected NASH, the CPG favours a GLP1-RA and/or SGLT2 inhibitor, alongside lifestyle intervention as the mainstay. Teaching point: NAFLD with indeterminate fibrosis markers: elastography next.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 3.9.4 (Recommendations: Assessment and treatment of NAFLD).",
+    "tag": "CPG Type 2 Diabetes 2020",
+    "format": "K"
   },
   {
+    "id": "cpg-quiitts",
     "question_text": "A 67-year-old man on a basal-bolus regimen has had three episodes in 2 months in which his wife found him confused, with glucose of 2.1-2.6 mmol/l. He no longer feels sweaty or shaky beforehand. HbA1c is 6.4%. He has a history of stable angina. What is the most appropriate strategy?",
-    "option_a": "Relax targets; avoid hypoglycaemia for 3 months",
-    "option_b": "Keep HbA1c ≤6.5%; add a bedtime snack",
-    "option_c": "Switch to premixed insulin twice daily",
-    "option_d": "Tighten targets to retrain awareness",
-    "correct_option": "A",
+    "option_a": "Keep HbA1c at or below 6.5% and add a bedtime snack to cover the nocturnal period",
+    "option_b": "Switch to premixed insulin twice daily to blunt the peaks that cause hypoglycaemia",
+    "option_c": "Relax glycaemic targets and avoid all hypoglycaemia for about 3 months, then review",
+    "option_d": "Tighten targets further so that hypoglycaemia awareness is retrained over time",
+    "correct_option": "C",
     "explanation": "Rationale: This is hypoglycaemia unawareness, which should trigger a re-evaluation of the regimen. Patients with unawareness or CVD should relax their glycaemic targets. Strictly avoiding hypoglycaemia for up to 3 months can restore warning symptoms and counter-regulation. Keeping tight targets with a snack, or tightening further, perpetuates the problem. Premixed insulin does not reduce hypoglycaemia risk. Teaching point: Hypoglycaemia unawareness: relax targets and avoid every hypo for 3 months.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 4.1 (Hypoglycaemia unawareness; Recommendations).",
     "tag": "CPG Type 2 Diabetes 2020"
   },
@@ -7231,14 +7254,17 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
-    "question_text": "A 34-year-old man with DKA has received 2 litres of 0.9% saline with KCl and has been on FRIII at 0.1 U/kg/h for 3 hours. His perfusion has improved. Venous pH was 6.82 on admission and is still 6.86. Potassium is 4.2 mmol/l. What is the most appropriate additional treatment?",
-    "option_a": "No bicarbonate; continue protocol",
-    "option_b": "50 ml 8.4% NaHCO3 in 200 ml 5% dextrose over 1 hour",
-    "option_c": "100 ml 8.4% NaHCO3 IV bolus",
-    "option_d": "500 ml 1.26% NaHCO3 over 30 minutes",
-    "correct_option": "B",
-    "explanation": "Rationale: IV bicarbonate is not routinely indicated in DKA because of paradoxical CSF acidosis, delayed ketone clearance and cerebral oedema risk. However, it may be considered if pH stays below 6.9 despite adequate fluids and insulin. The CPG regimen is one ampoule (50 ml) of 8.4% NaHCO3 in 200 ml of 5% dextrose over 1 hour, repeated every 1-2 hours until pH is 7.0 or above. Withholding bicarbonate is right only above 6.9. A bolus or isotonic litre is not the CPG regimen. Teaching point: In DKA, give bicarbonate only if pH stays below 6.9 despite treatment: 50 ml 8.4% in 200 ml D5% over 1 hour.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 4.2 (IV bicarbonate).",
-    "tag": "CPG Type 2 Diabetes 2020"
+    "id": "cpg-qt4b458",
+    "question_text": "A 34-year-old man with DKA has received 2 litres of 0.9% saline with KCl and has been on FRIII at 0.1 U/kg/h for 3 hours. His perfusion has improved. Venous pH was 6.82 on admission and is still 6.86. Potassium is 4.2 mmol/l. Which statements about bicarbonate are correct?\n\nI. IV bicarbonate is not routinely indicated in DKA because of paradoxical CSF acidosis and cerebral oedema risk.\nII. It may be considered if pH stays below 6.9 despite adequate fluids and insulin.\nIII. The CPG regimen is 50 ml of 8.4% NaHCO3 in 200 ml of 5% dextrose over 1 hour.\nIV. A 100 ml bolus of 8.4% NaHCO3 should be given.\nV. Bicarbonate should be withheld because the pH of 6.86 is above 6.9.\n\nWhich of the following statements are correct?",
+    "option_a": "I, II and III only",
+    "option_b": "I, IV and V only",
+    "option_c": "II, IV and V only",
+    "option_d": "I, II and IV only",
+    "option_e": "III, IV and V only",
+    "correct_option": "A",
+    "explanation": "Statement check: I ✔ · II ✔ · III ✔ Repeat every 1–2 hours until pH ≥7.0 · IV ✘ · V ✘ 6.86 is below 6.9.\nRationale: IV bicarbonate is not routinely indicated in DKA because of paradoxical CSF acidosis, delayed ketone clearance and cerebral oedema risk. However, it may be considered if pH stays below 6.9 despite adequate fluids and insulin. The CPG regimen is one ampoule (50 ml) of 8.4% NaHCO3 in 200 ml of 5% dextrose over 1 hour, repeated every 1-2 hours until pH is 7.0 or above. Withholding bicarbonate is right only above 6.9. A bolus or isotonic litre is not the CPG regimen. Teaching point: In DKA, give bicarbonate only if pH stays below 6.9 despite treatment: 50 ml 8.4% in 200 ml D5% over 1 hour.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 4.2 (IV bicarbonate).",
+    "tag": "CPG Type 2 Diabetes 2020",
+    "format": "K"
   },
   {
     "question_text": "A 40-year-old woman weighing 80 kg with BMI 34 kg/m2 and acanthosis nigricans has recovered from DKA (pH 7.36, ketones 0.3 mmol/l). She is eating and drinking. She was not on insulin before admission. A basal-bolus regimen is to be started. What is the most appropriate bedtime long-acting insulin dose?",
@@ -7291,12 +7317,13 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
+    "id": "cpg-ql3m4ov",
     "question_text": "A 72-year-old man takes glibenclamide 5 mg twice daily and metformin 500 mg twice daily. His eGFR has fallen to 38 ml/min/1.73 m2. He has had two episodes of hypoglycaemia overnight. HbA1c is 7.1%. What is the most appropriate change to his sulphonylurea?",
-    "option_a": "Halve the glibenclamide",
-    "option_b": "Switch to glimepiride 6 mg",
-    "option_c": "Switch to gliclazide, low dose",
-    "option_d": "Move glibenclamide to bedtime",
-    "correct_option": "C",
+    "option_a": "Halve the glibenclamide dose and keep it with the evening meal",
+    "option_b": "Switch to glimepiride 6 mg, which is the usual starting dose in older adults",
+    "option_c": "Move glibenclamide to bedtime so that its peak effect falls during sleep",
+    "option_d": "Switch to low-dose gliclazide, a shorter-acting sulphonylurea safer in CKD",
+    "correct_option": "D",
     "explanation": "Rationale: Glibenclamide's active metabolites are renally excreted, so it is contraindicated in renal impairment. The WHO also advises against it over 60, and it carries the highest hypoglycaemia risk. Gliclazide, glipizide and glimepiride can be used with caution in CKD. A low dose of gliclazide is safer, whereas 6 mg is the *maximum* glimepiride dose. Reducing glibenclamide or moving it to bedtime keeps a contraindicated drug (and the bedtime dose worsens nocturnal hypoglycaemia). Teaching point: Avoid glibenclamide in CKD and over 60. Switch to a low-dose shorter-acting SU.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 3.6.1 (Sulphonylureas, Table 3-9 note); Section 6.3.",
     "tag": "CPG Type 2 Diabetes 2020"
   },
@@ -7411,12 +7438,13 @@ const cpgBank = [
     "tag": "CPG Type 2 Diabetes 2020"
   },
   {
+    "id": "cpg-qs8c48",
     "question_text": "A 57-year-old man takes metformin 1 g three times daily with meals. He has persistent loose stools and bloating, and HbA1c is 7.6%. eGFR is 82 ml/min/1.73 m2. He is reluctant to start an injection. What is the most appropriate change to his metformin?",
-    "option_a": "Stop metformin",
-    "option_b": "Switch to metformin XR 2000 mg daily",
-    "option_c": "Reduce to 500 mg three times daily",
-    "option_d": "Take it 30 minutes before meals",
-    "correct_option": "B",
+    "option_a": "Switch to metformin XR 2000 mg once daily, keeping the full effective dose",
+    "option_b": "Stop metformin and start an injectable agent instead, to avoid further GI intolerance",
+    "option_c": "Reduce to 500 mg three times daily with meals, accepting a smaller glycaemic effect",
+    "option_d": "Take the tablets 30 minutes before meals to improve absorption and tolerance",
+    "correct_option": "A",
     "explanation": "Rationale: Metformin doses above 2000 mg/day give no further glycaemic benefit and significantly increase GI side effects. The extended-release formulation also reduces GI symptoms. Switching to XR 2000 mg once daily keeps the full effective dose with better tolerance. Halving the dose loses efficacy, and stopping metformin is unnecessary. Metformin should be taken with or after meals, not before. Teaching point: Metformin above 2 g/day adds side effects without benefit. Switch to XR 2 g for intolerance.\nReference: Malaysian CPG Management of Type 2 Diabetes Mellitus 2020 (6th Ed.), Section 3.6.1 (Metformin, Table 3-8).",
     "tag": "CPG Type 2 Diabetes 2020"
   },
