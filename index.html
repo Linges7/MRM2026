@@ -390,6 +390,87 @@
     .def-item .def { margin: 0; color: var(--ink-2); font-size: 15px; line-height: 1.65; }
     .def-empty { text-align: center; color: var(--ink-3); font-size: 14px; margin-top: 30px; }
 
+    /* ---------- MIX & MATCH ---------- */
+    .tile.t-mix { grid-column: 1 / -1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 8px 32px; align-items: center; }
+    .tile.t-mix::before { background: radial-gradient(circle, #F4B3AE 0%, transparent 70%); }
+    .tile.t-mix .tile-icon { color: #D23F47; }
+    .tile.t-mix .tile-body { margin-top: 18px; }
+    .tile.t-mix .tile-foot { grid-column: 1; }
+    .tile.t-mix .mix-preview { grid-column: 2; grid-row: 1 / span 3; width: 100%; height: auto; display: block; }
+    .chip.new { background: rgba(210,63,71,.12); border-color: transparent; color: #D23F47; }
+    @media (max-width: 760px) {
+      .tile.t-mix { grid-template-columns: minmax(0, 1fr); }
+      .tile.t-mix .mix-preview { grid-column: 1; grid-row: auto; max-height: 150px; }
+    }
+    .mm-boards { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .mm-boards button { height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.6);
+      font-family: var(--font-display); font-size: 13px; font-weight: 500; color: var(--ink-2); }
+    .mm-boards button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .mm-boards button:disabled { opacity: .55; cursor: default; border-style: dashed; }
+    #screen-mix-match.wrap { max-width: 1440px; }
+    .mm-game { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 22px; align-items: start; }
+    .mm-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px; }
+    .mm-tools .btn { height: 44px; padding: 0 20px; }
+    .mm-score { margin-left: auto; font-family: var(--font-display); font-size: 24px; font-weight: 500; }
+    .mm-score small { font-size: 13px; color: var(--ink-3); font-weight: 400; }
+    .mm-stage { padding: 18px; container-type: inline-size; }
+    .mm-board { position: relative; }
+    .mm-board img { display: block; width: 100%; height: auto; border-radius: var(--r-sm); background: #fff; user-select: none; -webkit-user-select: none; -webkit-user-drag: none; }
+    .mm-pin { position: absolute; z-index: 2; transform: translate(-50%, -50%); width: 26px; height: 26px; padding: 0; border-radius: 50%; border: 2px solid #fff;
+      background: var(--ink); color: #fff; font-family: var(--font-display); font-size: 11px; font-weight: 600; display: grid; place-items: center; box-shadow: 0 2px 6px rgba(21,32,59,.3); }
+    .mm-pin.full { background: var(--accent); }
+    .mm-pin.ok { background: var(--ok); } .mm-pin.bad { background: var(--bad); }
+    .mm-tag { position: absolute; z-index: 1; max-width: 22%; min-height: 24px; padding: 4px 8px; border-radius: 8px; cursor: pointer;
+      font-family: var(--font-display); font-weight: 500; font-size: clamp(10px, 1.3cqw, 13.5px); line-height: 1.2; color: var(--ink);
+      background: rgba(255,255,255,.92); border: 1.5px dashed #9AA3B8; }
+    .mm-tag.empty { width: 11%; }
+    .mm-tag.full { border-style: solid; border-color: var(--accent); }
+    .mm-tag.ok { background: #E3F4EA; border-color: var(--ok); color: #0E5E3A; }
+    .mm-tag.bad { background: #FBE6E7; border-color: var(--bad); color: #9B2128; }
+    .mm-tag .fix { display: block; font-weight: 400; font-size: .88em; color: var(--ok); }
+    .mm-tag.l { transform: translate(calc(-100% - 16px), -50%); }
+    .mm-tag.r { transform: translate(16px, -50%); }
+    .mm-tag.t { transform: translate(-50%, calc(-100% - 16px)); text-align: center; }
+    .mm-tag.b { transform: translate(-50%, 16px); text-align: center; }
+    .mm-hot { outline: 3px solid var(--bad); outline-offset: 2px; }
+    .mm-sheet { display: none; gap: 8px; margin-top: 16px; }
+    @container (max-width: 620px) { .mm-tag { display: none; } .mm-sheet { display: grid; } .mm-pin { width: 20px; height: 20px; font-size: 9.5px; border-width: 1.5px; } }
+    .mm-slot { display: flex; align-items: center; gap: 12px; min-height: 46px; padding: 8px 12px; border-radius: var(--r-sm); cursor: pointer;
+      border: 1.5px dashed var(--line); background: rgba(255,255,255,.6); font-size: 15px; }
+    .mm-slot b { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font-family: var(--font-display); font-size: 11px; }
+    .mm-slot .ph { color: var(--ink-3); }
+    .mm-slot.full { border-style: solid; border-color: var(--accent); }
+    .mm-slot.ok { background: var(--ok-soft); border-color: var(--ok); } .mm-slot.bad { background: var(--bad-soft); border-color: var(--bad); }
+    .mm-slot .fix { display: block; font-size: 13.5px; color: var(--ok); }
+    .mm-caption { margin: 12px 0 0; font-size: 14px; color: var(--ink-2); }
+    .mm-bank { position: sticky; top: 90px; padding: 20px; }
+    .mm-bank h2 { font-family: var(--font-display); font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+    .mm-bank p { margin: 0 0 14px; font-size: 14px; color: var(--ink-2); line-height: 1.45; }
+    .mm-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .mm-chip { touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; text-align: left; min-height: 40px; padding: 8px 12px;
+      border-radius: var(--r-sm); border: 1px solid var(--line); background: #fff; font-family: var(--font-display); font-size: 13px; font-weight: 500; line-height: 1.25; color: var(--ink); box-shadow: var(--shadow-sm); }
+    .mm-chip.sel { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .mm-done { font-size: 14px; color: var(--ink-3); }
+    .mm-ghost { position: fixed; z-index: 80; pointer-events: none; transform: translate(-50%, -130%); padding: 8px 12px; border-radius: var(--r-sm);
+      background: var(--accent); color: #fff; font-family: var(--font-display); font-size: 13px; font-weight: 500; box-shadow: var(--shadow-lg); }
+    .mm-notes { margin-top: 40px; }
+    .mm-notes > h2 { font-family: var(--font-display); font-size: clamp(26px, 3.4vw, 34px); font-weight: 500; margin: 0 0 6px; }
+    .mm-notes > p { margin: 0 0 18px; color: var(--ink-2); }
+    .mm-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 12px; margin-bottom: 18px; }
+    .mm-group { border-radius: var(--r); padding: 16px 18px; color: #fff; }
+    .mm-group h3 { font-family: var(--font-display); font-size: 16px; font-weight: 600; margin: 0 0 4px; }
+    .mm-group p { margin: 0; font-size: 14.5px; line-height: 1.5; }
+    .mm-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 12px; }
+    .mm-note { padding: 18px 20px; }
+    .mm-note h3 { display: flex; gap: 10px; align-items: center; font-family: var(--font-display); font-size: 16px; font-weight: 600; margin: 0 0 6px; }
+    .mm-note h3 b { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font-size: 11px; }
+    .mm-note.ok h3 b { background: var(--ok); } .mm-note.bad h3 b { background: var(--bad); }
+    .mm-note p { margin: 0 0 6px; font-size: 15px; color: var(--ink); line-height: 1.55; }
+    .mm-note .ex { color: var(--ink-2); font-size: 14.5px; margin: 0; }
+    .mm-pin:focus-visible, .mm-tag:focus-visible, .mm-slot:focus-visible, .mm-chip:focus-visible, .mm-boards button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    @media (max-width: 920px) { .mm-game { grid-template-columns: minmax(0, 1fr); } .mm-bank { position: static; } }
+    @media (max-width: 640px) { .mm-stage { padding: 10px; } .mm-tools .btn { flex: 1; } .mm-score { width: 100%; margin-left: 0; } }
+
     /* ---------- Responsive ---------- */
     @media (max-width: 1100px) {
       .tiles { grid-template-columns: repeat(2, 1fr); }
@@ -494,7 +575,8 @@
     <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h8A2.5 2.5 0 0 1 17 6.5v5a2.5 2.5 0 0 1-2.5 2.5H9l-4 3v-3.2A2.5 2.5 0 0 1 4 11.5z"/><path d="M17 9h.5A2.5 2.5 0 0 1 20 11.5v4a2.5 2.5 0 0 1-1 2V20l-3-2h-4a2.5 2.5 0 0 1-2.2-1.3"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H12v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H12v16h6.5a1.5 1.5 0 0 0 1.5-1.5z"/><path d="M12 4v16"/></symbol>
     <symbol id="i-cpg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="16" rx="2.5"/><path d="M9 4.5V3.8c0-.4.3-.8.8-.8h4.4c.5 0 .8.4.8.8v.7"/><path d="M9 12.5l2 2 4-4.5"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-match" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="3"/><path d="M9.5 9.5l5 3"/><rect x="14" y="11" width="7" height="4" rx="1.5"/><circle cx="8" cy="17" r="2"/><path d="M10 17h3"/></symbol>
+    <symbol id="i-menu"viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   </svg>
 
   <header class="topnav">
@@ -585,6 +667,32 @@
             <span class="chip accent" id="home-defcount">— terms</span>
             <span class="tile-arrow"><svg><use href="#i-arrow"/></svg></span>
           </div>
+        </a>
+
+        <a class="tile glass t-mix" href="#/mix-match">
+          <div class="tile-top">
+            <span class="tile-icon"><svg><use href="#i-match"/></svg></span>
+            <span class="tile-num">05</span>
+          </div>
+          <div class="tile-body">
+            <h2 class="display">MIX &amp; MATCH</h2>
+            <p>Drag the terms onto the right parts of an anatomy diagram, then check your answers and read the exam notes.</p>
+          </div>
+          <div class="tile-foot">
+            <span class="chip new" id="home-mixcount">New</span>
+            <span class="tile-arrow"><svg><use href="#i-arrow"/></svg></span>
+          </div>
+          <svg class="mix-preview" viewBox="0 0 360 170" aria-hidden="true">
+            <ellipse cx="130" cy="88" rx="86" ry="72" fill="#F6DCC8" stroke="#F0A9A4" stroke-width="3"/>
+            <path d="M78 50 Q112 20 150 32 L140 84 Q104 92 86 80 Z" fill="#4F73B5"/>
+            <path d="M62 92 Q64 70 80 62 L110 88 Q98 116 72 114 Z" fill="#58AD35"/>
+            <path d="M118 96 Q150 80 178 92 Q170 112 140 118 Q118 112 118 96Z" fill="#F7CFAA"/>
+            <path d="M80 126 Q140 106 206 112 Q198 146 136 156 Q96 152 80 126Z" fill="#E58C8C"/>
+            <ellipse cx="160" cy="54" rx="16" ry="22" fill="#F1F1F1"/>
+            <path d="M160 54 L236 30" stroke="#15203B" stroke-width="2"/><rect x="238" y="18" width="104" height="26" rx="8" fill="#fff" stroke="#1F6F78" stroke-width="2"/><text x="248" y="36" font-family="Montserrat, sans-serif" font-size="13" font-weight="500" fill="#15203B">Tibia</text>
+            <path d="M160 132 L236 120" stroke="#15203B" stroke-width="2"/><rect x="238" y="106" width="104" height="26" rx="8" fill="#fff" stroke="#9AA3B8" stroke-width="2" stroke-dasharray="5 4"/>
+            <path d="M98 70 L236 76" stroke="#15203B" stroke-width="2"/><rect x="238" y="62" width="104" height="26" rx="8" fill="#1F6F78"/><text x="248" y="80" font-family="Montserrat, sans-serif" font-size="12" font-weight="500" fill="#fff">Tibialis ant.</text>
+          </svg>
         </a>
       </div>
 
@@ -856,6 +964,39 @@
       <div class="def-list" id="definitions-list"></div>
       <p class="def-empty" id="def-empty" hidden>No definitions match your search.</p>
     </section>
+
+    <!-- MIX & MATCH -->
+    <section id="screen-mix-match" class="screen wrap" hidden>
+      <div class="page-head">
+        <a class="link-btn" href="#/"><svg><use href="#i-back"/></svg>Home</a>
+        <h1 class="display">MIX &amp; MATCH</h1>
+        <p>Drag each term onto its numbered label, or tap a term and then tap a label. Press Check to mark the board.</p>
+        <div class="mm-boards" id="mm-boards" role="group" aria-label="Boards"></div>
+      </div>
+
+      <div class="mm-game">
+        <div>
+          <div class="mm-tools">
+            <button class="btn btn-primary" id="mm-check" type="button">Check</button>
+            <button class="btn btn-ghost" id="mm-reveal" type="button">Show answers</button>
+            <button class="btn btn-ghost" id="mm-reset" type="button">Reset</button>
+            <span class="mm-score" id="mm-score" aria-live="polite"></span>
+          </div>
+          <div class="glass mm-stage">
+            <div class="mm-board" id="mm-board"></div>
+            <div class="mm-sheet" id="mm-sheet" aria-label="Answer sheet"></div>
+            <p class="mm-caption" id="mm-caption"></p>
+          </div>
+        </div>
+        <aside class="glass mm-bank" aria-label="Terms">
+          <h2>Terms</h2>
+          <p>Drag a term to a label. Tap a filled label to send its term back.</p>
+          <div class="mm-chips" id="mm-chips"></div>
+        </aside>
+      </div>
+
+      <div class="mm-notes" id="mm-notes"></div>
+    </section>
   </main>
 
   <div id="drawer-root" hidden>
@@ -896,6 +1037,7 @@
   <script src="questions.js?v=20261210a"></script>
   <script src="cpg_questions.js?v=20261102d"></script>
   <script src="definitions.js?v=20261101a"></script>
+  <script src="anatomy.js?v=20261212a"></script>
   <script src="account.js?v=20261209b"></script>
 
   <script>
@@ -979,7 +1121,7 @@
       let r = location.hash.replace(/^#\/?/, '');
       if (r === 'quiz' && !session) return go('qbank');
       if (r === 'results' && !(session && session.finished)) return go(session ? bankOf(session).route : 'qbank');
-      if (!['', 'qbank', 'cpg', 'quiz', 'results', 'reports', 'about', 'definitions', 'account'].includes(r) && !BLANK_TITLES[r]) r = '';
+      if (!['', 'qbank', 'cpg', 'quiz', 'results', 'reports', 'about', 'definitions', 'account', 'mix-match'].includes(r) && !BLANK_TITLES[r]) r = '';
 
       closeDrawer();
       closeMenu();
@@ -1001,11 +1143,13 @@
       if (r === 'results') renderResults();
       if (r === 'reports') renderReports();
       if (r === 'definitions') renderDefinitions();
+      if (r === 'mix-match') renderMix();
       if (r === 'account' && window.Account) Account.render();
       if (BLANK_TITLES[r]) { $('#blank-title').textContent = BLANK_TITLES[r]; document.title = `${BLANK_TITLES[r]} · MRM 2026`; }
       else if (r === 'about') document.title = 'About · MRM 2026';
       else if (r === 'cpg') document.title = 'CPG-MCQs · MRM 2026';
       else if (r === 'definitions') document.title = 'Definitions · MRM 2026';
+      else if (r === 'mix-match') document.title = 'MIX & MATCH · MRM 2026';
       else if (r === 'account') document.title = 'Account · MRM 2026';
       else document.title = 'MRM 2026 · Rehab Medicine Review';
       window.scrollTo(0, 0);
@@ -1016,6 +1160,7 @@
     function renderHome() {
       $('#home-qcount').textContent = `${questionsBank.length.toLocaleString()} questions`;
       $('#home-defcount').textContent = `${definitions.length.toLocaleString()} terms`;
+      $('#home-mixcount').textContent = `New · ${mixBoards.length} board${mixBoards.length === 1 ? '' : 's'}`;
       $('#home-cpgcount').textContent = cpgQuestions.length ? `${cpgQuestions.length.toLocaleString()} questions` : 'Coming soon';
       $('#home-cpgcount').classList.toggle('accent', cpgQuestions.length > 0);
     }
@@ -1423,6 +1568,108 @@
       $('#def-empty').hidden = visible !== 0;
     }
     $('#def-search').addEventListener('input', filterDefinitions);
+
+    // ---------- MIX & MATCH ----------
+    const mixBoards = typeof anatomyBank !== 'undefined' ? anatomyBank : [];
+    const MIX_SOON = ['Brachial plexus', 'Spinal cord tracts', 'Stroke territories'];
+    const mixEsc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const mix = { b: mixBoards[0], placed: {}, sel: null, checked: false, revealed: false, order: [] };
+    const mixKey = () => 'mixmatch_' + mix.b.id;
+    function mixLoad() {
+      try { const d = JSON.parse(localStorage.getItem(mixKey()) || '{}'); mix.placed = d.placed || {}; mix.checked = !!d.checked; }
+      catch (e) { mix.placed = {}; mix.checked = false; }
+      mix.revealed = false; mix.sel = null;
+      // one chip per label; labels that share a term (e.g. two heads of gastrocnemius) are interchangeable
+      mix.order = mix.b.labels.map((_, i) => i).sort(() => Math.random() - 0.5);
+      $('#mm-reveal').textContent = 'Show answers';
+    }
+    function mixSave() { try { localStorage.setItem(mixKey(), JSON.stringify({ placed: mix.placed, checked: mix.checked })); } catch (e) { /* storage unavailable */ } }
+    const chipText = c => mix.b.labels[c].term;
+    function mixStatus(i) {
+      if (!mix.checked && !mix.revealed) return '';
+      const c = mix.placed[i];
+      if (c === undefined) return mix.revealed ? 'bad' : '';
+      return chipText(c) === mix.b.labels[i].term ? 'ok' : 'bad';
+    }
+
+    function renderMix() {
+      if (!mix.b) { $('#mm-board').innerHTML = '<p class="muted">No boards yet.</p>'; return; }
+      if (!mix.order.length) mixLoad();
+      $('#mm-boards').innerHTML = mixBoards.map(b => `<button type="button" data-board="${mixEsc(b.id)}" aria-pressed="${b === mix.b}">${mixEsc(b.title)}</button>`).join('')
+        + MIX_SOON.map(s => `<button type="button" disabled>${mixEsc(s)} · soon</button>`).join('');
+      mixDraw();
+    }
+    function mixDraw() {
+      const b = mix.b, used = new Set(Object.values(mix.placed));
+      $('#mm-board').innerHTML = `<img src="${mixEsc(b.image_url)}" alt="${mixEsc(b.title)} with numbered blank labels" draggable="false">`
+        + b.labels.map((l, i) => {
+          const st = mixStatus(i), c = mix.placed[i], x = (l.x / b.W * 100).toFixed(2), y = (l.y / b.H * 100).toFixed(2);
+          const fix = st === 'bad' ? `<span class="fix">${mixEsc(l.term)}</span>` : '';
+          const cls = c !== undefined ? 'full' : (st ? '' : 'empty');
+          return `<button type="button" class="mm-pin ${c !== undefined ? 'full' : ''} ${st}" data-slot="${i}" style="left:${x}%;top:${y}%" aria-label="Label ${i + 1}${c !== undefined ? ': ' + mixEsc(chipText(c)) : ''}">${i + 1}</button>`
+            + `<div class="mm-tag ${l.side} ${cls} ${st}" data-slot="${i}" style="left:${x}%;top:${y}%">${c !== undefined ? mixEsc(chipText(c)) : '&nbsp;'}${fix}</div>`;
+        }).join('');
+      $('#mm-sheet').innerHTML = b.labels.map((l, i) => {
+        const st = mixStatus(i), c = mix.placed[i];
+        return `<div class="mm-slot ${c !== undefined ? 'full' : ''} ${st}" data-slot="${i}" role="button" tabindex="0"><b>${i + 1}</b><span>${c !== undefined ? mixEsc(chipText(c)) : '<span class="ph">Tap a term, then here</span>'}${st === 'bad' ? `<span class="fix">${mixEsc(l.term)}</span>` : ''}</span></div>`;
+      }).join('');
+      const left = mix.order.filter(c => !used.has(c));
+      $('#mm-chips').innerHTML = left.length
+        ? left.map(c => `<button type="button" class="mm-chip ${mix.sel === c ? 'sel' : ''}" data-chip="${c}">${mixEsc(chipText(c))}</button>`).join('')
+        : '<span class="mm-done">All terms placed. Press Check.</span>';
+      const ok = b.labels.filter((_, i) => mixStatus(i) === 'ok').length;
+      $('#mm-score').innerHTML = (mix.checked || mix.revealed) ? `${ok}/${b.labels.length} <small>correct</small>` : `${used.size}/${b.labels.length} <small>placed</small>`;
+      $('#mm-caption').textContent = b.sub || '';
+      const open = mix.checked || mix.revealed;
+      $('#mm-notes').innerHTML = `<h2>Exam notes</h2><p>${open ? 'Function, supply and the clinical example for each label.' : 'Press Check to mark your board and open the notes for each label.'}</p>`
+        + `<div class="mm-groups">${(b.groups || []).map(g => `<div class="mm-group" style="background:${mixEsc(g.color)}"><h3>${mixEsc(g.name)}</h3><p>${mixEsc(g.text)}</p></div>`).join('')}</div>`
+        + (open ? `<div class="mm-list">${b.labels.map((l, i) => `<article class="glass mm-note ${mixStatus(i)}"><h3><b>${i + 1}</b>${mixEsc(l.term)}</h3><p>${mixEsc(l.note)}</p><p class="ex">${mixEsc(l.ex)}</p></article>`).join('')}</div>` : '');
+    }
+    function mixPlace(slot, chip) {
+      for (const k in mix.placed) if (mix.placed[k] === chip) delete mix.placed[k];
+      mix.placed[slot] = chip; mix.sel = null; mix.checked = false; mixSave(); mixDraw();
+    }
+    function mixSlotClick(slot) {
+      if (mix.sel !== null) return mixPlace(slot, mix.sel);
+      if (mix.placed[slot] !== undefined) { delete mix.placed[slot]; mix.checked = false; mixSave(); mixDraw(); }
+    }
+
+    // Drag with pointer events (mouse, pen and touch); a short press without moving selects the term instead.
+    let mixDrag = null;
+    $('#mm-chips').addEventListener('pointerdown', e => {
+      const c = e.target.closest('.mm-chip'); if (!c) return;
+      mixDrag = { chip: +c.dataset.chip, x: e.clientX, y: e.clientY, moved: false, ghost: null, over: null };
+      try { c.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    });
+    document.addEventListener('pointermove', e => {
+      const d = mixDrag; if (!d) return;
+      if (!d.moved && Math.hypot(e.clientX - d.x, e.clientY - d.y) > 6) {
+        d.moved = true; d.ghost = document.createElement('div'); d.ghost.className = 'mm-ghost'; d.ghost.textContent = chipText(d.chip); document.body.appendChild(d.ghost);
+      }
+      if (!d.moved) return;
+      d.ghost.style.left = e.clientX + 'px'; d.ghost.style.top = e.clientY + 'px';
+      const t = document.elementFromPoint(e.clientX, e.clientY)?.closest('#screen-mix-match [data-slot]') || null;
+      if (d.over && d.over !== t) d.over.classList.remove('mm-hot');
+      if (t) t.classList.add('mm-hot'); d.over = t;
+    });
+    document.addEventListener('pointerup', e => {
+      const d = mixDrag; if (!d) return; mixDrag = null;
+      if (d.ghost) d.ghost.remove(); if (d.over) d.over.classList.remove('mm-hot');
+      if (d.moved) { const t = document.elementFromPoint(e.clientX, e.clientY)?.closest('#screen-mix-match [data-slot]'); if (t) mixPlace(+t.dataset.slot, d.chip); }
+      else { mix.sel = mix.sel === d.chip ? null : d.chip; mixDraw(); }
+    });
+    document.addEventListener('pointercancel', () => { if (mixDrag) { mixDrag.ghost?.remove(); mixDrag.over?.classList.remove('mm-hot'); mixDrag = null; } });
+    const mixSlotEvt = e => { const t = e.target.closest('[data-slot]'); if (t) mixSlotClick(+t.dataset.slot); };
+    $('#mm-board').addEventListener('click', mixSlotEvt);
+    $('#mm-sheet').addEventListener('click', mixSlotEvt);
+    $('#mm-sheet').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mixSlotEvt(e); } });
+    $('#mm-check').onclick = () => { mix.checked = true; mixSave(); mixDraw(); };
+    $('#mm-reveal').onclick = () => { mix.revealed = !mix.revealed; $('#mm-reveal').textContent = mix.revealed ? 'Hide answers' : 'Show answers'; mixDraw(); };
+    $('#mm-reset').onclick = () => { mix.placed = {}; mix.checked = false; mixSave(); mixLoad(); mixDraw(); };
+    $('#mm-boards').addEventListener('click', e => {
+      const btn = e.target.closest('[data-board]'); if (!btn) return;
+      mix.b = mixBoards.find(b => b.id === btn.dataset.board); mixLoad(); renderMix();
+    });
 
     // ---------- Results ----------
     function renderResults() {
